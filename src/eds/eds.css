@@ -1,0 +1,37 @@
+/* EDS case study — zone rhythm on top of the shared shell (ebixcash/ebixcash.css).
+   Figma frame "EDS - Case Study" (956:64777): sections are 100px apart;
+   "Design Tokens & Foundations" sits on a full-width #f8fafc band (y=3410–4209);
+   the frame ends 198px below Other Works. */
+
+.eds-zone {
+  gap: 100px;
+  background: #fff;
+}
+
+.eds-zone--band {
+  background: var(--ebix-pale);
+}
+
+.eds-zone--last {
+  padding-bottom: 198px;
+}
+
+@media (max-width: 1179px) {
+  .eds-zone {
+    gap: 80px;
+  }
+
+  .eds-zone--last {
+    padding-bottom: 120px;
+  }
+}
+
+@media (max-width: 680px) {
+  .eds-zone {
+    gap: 56px;
+  }
+
+  .eds-zone--last {
+    padding-bottom: 72px;
+  }
+}

@@ -1,0 +1,6 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lucide/arrow-left-right">
+<path d="M0 25C0 11.1929 11.1929 0 25 0V0C38.8071 0 50 11.1929 50 25V25C50 38.8071 38.8071 50 25 50V50C11.1929 50 0 38.8071 0 25V25Z" fill="#F0F8F2"/>
+<path id="Vector" d="M21 24L17 20L21 16M17 20H33M29 26L33 30L29 34M33 30H17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#09A34B"/>
+</g>
+</svg>

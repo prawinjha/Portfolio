@@ -1,0 +1,183 @@
+/* Understanding the Business — Figma 624:304 */
+.inc-business {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.inc-business__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.inc-business__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-business__text {
+  color: var(--ebix-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Stats card (624:44156) */
+.inc-business__stats {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  border-radius: 10px;
+  background: var(--ebix-pale);
+}
+
+.inc-business__stat {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+  height: 170px;
+  padding: 20px;
+  border-right: 1px solid var(--ebix-line);
+}
+
+.inc-business__stat:last-child {
+  border-right: 0;
+}
+
+.inc-business__stat img {
+  display: block;
+  flex-shrink: 0;
+}
+
+.inc-business__stat-value {
+  color: #0a5cc7;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-business__stat-label {
+  color: var(--ebix-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* A Diverse Ecosystem (627:44281) */
+.inc-business__eco {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.inc-business__eco-title {
+  color: var(--ebix-blue);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-business__eco-list {
+  display: flex;
+  align-items: stretch;
+}
+
+.inc-business__eco-item {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 0 10px;
+  border-right: 1px solid var(--ebix-line);
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.inc-business__eco-item:last-child {
+  border-right: 0;
+}
+
+.inc-business__eco-item img {
+  display: block;
+  flex-shrink: 0;
+}
+
+.inc-business__eco-item h4 {
+  color: #fd6322;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-business__eco-item p {
+  color: var(--ebix-body);
+}
+
+@media (max-width: 1179px) {
+  .inc-business__stat {
+    flex: 1 0 33.333%;
+    height: auto;
+    min-height: 150px;
+  }
+
+  .inc-business__stat:nth-child(3n) {
+    border-right: 0;
+  }
+
+  .inc-business__eco-list {
+    flex-wrap: wrap;
+    row-gap: 30px;
+  }
+
+  .inc-business__eco-item {
+    flex: 0 0 25%;
+  }
+
+  .inc-business__eco-item:nth-child(4n) {
+    border-right: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .inc-business__title {
+    font-size: 26px;
+  }
+
+  .inc-business__stats {
+    padding: 10px;
+  }
+
+  .inc-business__stat {
+    flex-basis: 50%;
+    min-height: 0;
+    padding: 16px;
+  }
+
+  .inc-business__stat:nth-child(3n) {
+    border-right: 1px solid var(--ebix-line);
+  }
+
+  .inc-business__stat:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .inc-business__eco-item {
+    flex-basis: 50%;
+  }
+
+  .inc-business__eco-item:nth-child(4n) {
+    border-right: 1px solid var(--ebix-line);
+  }
+
+  .inc-business__eco-item:nth-child(2n),
+  .inc-business__eco-item:last-child {
+    border-right: 0;
+  }
+}

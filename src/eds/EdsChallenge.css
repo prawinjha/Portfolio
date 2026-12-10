@@ -1,0 +1,88 @@
+/* Figma "The Challenge" (956:64831): 1132px column, 30px gaps. */
+.eds-challenge {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.eds-challenge__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  line-height: 1.5;
+}
+
+.eds-challenge__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.eds-challenge__text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--ebix-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.eds-challenge__lead {
+  font-weight: 700;
+}
+
+/* 956:64839 — four equal white cards, 20px apart. */
+.eds-challenge__cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.eds-challenge__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px 40px;
+  border: 1px solid var(--ebix-line);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.eds-challenge__card img {
+  display: block;
+  flex-shrink: 0;
+}
+
+.eds-challenge__card h3 {
+  width: 100%;
+  color: var(--ebix-ink);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 1179px) {
+  .eds-challenge__cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 680px) {
+  .eds-challenge__title {
+    font-size: 26px;
+  }
+
+  .eds-challenge__cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .eds-challenge__card {
+    padding: 20px 24px;
+  }
+}

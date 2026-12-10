@@ -1,0 +1,6 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lucide/calendar">
+<rect width="50" height="50" rx="25" fill="#E3F2E6"/>
+<path id="Vector" d="M21 15.5V18.5M29 15.5V18.5M16 22.5H34M18 16.5H32C33.1046 16.5 34 17.3954 34 18.5V32.5C34 33.6046 33.1046 34.5 32 34.5H18C16.8954 34.5 16 33.6046 16 32.5V18.5C16 17.3954 16.8954 16.5 18 16.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#339954"/>
+</g>
+</svg>

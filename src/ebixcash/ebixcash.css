@@ -1,0 +1,104 @@
+/* EbixCash case study — page shell, tokens and background zones.
+   Values come from Figma frame "EbixCash" (279:1047): 1440px canvas,
+   1132px content column at x=154, #f8fafc band from y=3393 to y=15364. */
+
+.ebix-case-page {
+  --ebix-blue: #2563eb;
+  --ebix-ink: #111827;
+  --ebix-body: #4b5563;
+  --ebix-line: #e5e7eb;
+  --ebix-pale: #f8fafc;
+  --ebix-content: 1132px;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  overflow: clip;
+  color: var(--ebix-ink);
+  background: #fff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  text-align: left;
+}
+
+.ebix-case-page *,
+.ebix-case-page *::before,
+.ebix-case-page *::after {
+  box-sizing: border-box;
+}
+
+:where(.ebix-case-page) :where(img) {
+  max-width: 100%;
+}
+
+/* Zero-specificity resets so any section class overrides them. */
+:where(.ebix-case-page) :where(h1, h2, h3, h4, p, ul, ol, figure) {
+  margin: 0;
+  padding: 0;
+}
+
+:where(.ebix-case-page) :where(ul, ol) {
+  list-style: none;
+}
+
+/* Every section uses the 1132px content column. */
+.ebix-section {
+  width: min(var(--ebix-content), calc(100% - 48px));
+  margin-inline: auto;
+}
+
+/* Background zones and the vertical rhythm between sections. */
+.ebix-zone {
+  display: flex;
+  flex-direction: column;
+  padding-block: 100px;
+}
+
+.ebix-zone--intro,
+.ebix-zone--outro {
+  gap: 100px;
+  background: #fff;
+}
+
+.ebix-zone--band {
+  gap: 40px;
+  background: var(--ebix-pale);
+}
+
+/* Numbered stages 01–05 end with a 1px rule, 40px below their content. */
+.ebix-section--ruled {
+  padding-bottom: 39px; /* + 1px rule = Figma's line 40px below the content */
+  border-bottom: 1px solid var(--ebix-line);
+}
+
+@media (max-width: 1179px) {
+  .ebix-zone {
+    padding-block: 80px;
+  }
+
+  .ebix-zone--intro,
+  .ebix-zone--outro {
+    gap: 80px;
+  }
+}
+
+@media (max-width: 680px) {
+  .ebix-section {
+    width: calc(100% - 40px);
+  }
+
+  .ebix-zone {
+    padding-block: 56px;
+  }
+
+  .ebix-zone--intro,
+  .ebix-zone--outro {
+    gap: 56px;
+  }
+
+  .ebix-zone--band {
+    gap: 32px;
+  }
+
+  .ebix-section--ruled {
+    padding-bottom: 32px;
+  }
+}

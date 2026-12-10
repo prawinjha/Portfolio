@@ -1,0 +1,388 @@
+/* 05 — Design & Validate (Figma 279:1333). Children are 44px apart. */
+.ebix-validate {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+/* 279:1335 */
+.ebix-validate__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* 279:1336 */
+.ebix-validate__intro {
+  color: var(--ebix-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* 376:2928 */
+.ebix-validate__approach {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.ebix-validate__subtitle {
+  color: var(--ebix-blue);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.ebix-validate__steps {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.ebix-validate__step {
+  position: relative;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding-block: 20px;
+}
+
+.ebix-validate__step > img {
+  display: block;
+  width: 100px;
+  height: 100px;
+}
+
+.ebix-validate__step-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.ebix-validate__step-copy h4 {
+  color: var(--ebix-ink);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.ebix-validate__step-copy p {
+  color: var(--ebix-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* Connector lines sit 3.25px right of each step, centred on y=148.5. */
+.ebix-validate__arrow {
+  position: absolute;
+  top: 144.5px;
+  left: calc(100% + 3.25px);
+  display: block;
+}
+
+/* 382:3026 / 392:3552 — content, then a centred CTA 30px below. */
+.ebix-validate__block {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.ebix-validate__label {
+  width: 100%;
+  color: var(--ebix-blue);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 2;
+}
+
+.ebix-validate__shot {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 390:3331 */
+.ebix-validate__web {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.ebix-validate__web-col {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+/* 385:3036 */
+.ebix-validate__mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.ebix-validate__screens {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.ebix-validate__screen-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* 390:3332 / 390:3348 */
+.ebix-validate__cta {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: var(--ebix-blue);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 2;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ebix-validate__cta img {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.ebix-validate__cta:hover {
+  background: #1d4ed8;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+  transform: translateY(-2px);
+}
+
+.ebix-validate__cta:focus-visible {
+  outline: 2px solid var(--ebix-blue);
+  outline-offset: 3px;
+}
+
+/* 392:3509 Validation Insights strip */
+.ebix-validate__insights {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--ebix-line);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.ebix-validate__insights-label {
+  display: flex;
+  flex-shrink: 0;
+  gap: 10px;
+  align-items: center;
+  align-self: stretch;
+  width: 220px;
+  margin: -1px 0 -1px -1px; /* Figma strokes sit inside the 109px frame */
+  padding: 20px;
+  background: #6435b5;
+}
+
+.ebix-validate__insights-label img {
+  display: block;
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+}
+
+.ebix-validate__insights-label h3 {
+  flex: 1 0 0;
+  min-width: 0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.ebix-validate .ebix-validate__stats {
+  display: flex;
+  flex: 1 0 0;
+  gap: 40px;
+  align-items: flex-start;
+  min-width: 0;
+  margin-right: -1px;
+  padding-block: 9px; /* 10px in Figma, minus the inside 1px stroke */
+}
+
+.ebix-validate__stat {
+  position: relative;
+  display: flex;
+  flex: 1 0 0;
+  gap: 10px;
+  align-items: center;
+  min-width: 0;
+}
+
+/* Divider lines (Line 45–47): 1px #e5e7eb, full height, centred in the 40px gap. */
+.ebix-validate__stat + .ebix-validate__stat::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -20.5px;
+  width: 1px;
+  background: var(--ebix-line);
+  content: '';
+}
+
+.ebix-validate__stat:last-child {
+  padding-right: 10px;
+}
+
+.ebix-validate__stat img {
+  display: block;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+}
+
+.ebix-validate__stat div {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: center;
+  min-width: 0;
+  color: var(--ebix-body);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.ebix-validate__stat-value {
+  color: var(--ebix-ink);
+  font-weight: 700;
+}
+
+/* Tablet */
+@media (max-width: 1179px) {
+  .ebix-validate__steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 10px;
+  }
+
+  .ebix-validate__arrow {
+    display: none;
+  }
+
+  /* Tablet keeps the two wireframe columns side by side, as in Figma
+     (stacking them full width made this section ~10,000px tall). */
+  .ebix-validate__web {
+    gap: 20px;
+  }
+
+  .ebix-validate__screens {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ebix-validate__insights {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .ebix-validate__insights-label {
+    width: auto;
+    margin: -1px -1px 0;
+  }
+
+  .ebix-validate .ebix-validate__stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 40px;
+    margin-right: 0;
+    padding: 20px;
+  }
+
+  .ebix-validate__stat + .ebix-validate__stat::before {
+    display: none;
+  }
+
+  .ebix-validate__stat + .ebix-validate__stat:nth-child(even)::before {
+    display: block;
+  }
+}
+
+/* Phone */
+@media (max-width: 680px) {
+  .ebix-validate {
+    gap: 36px;
+  }
+
+  .ebix-validate__web {
+    flex-direction: column;
+    gap: 36px;
+  }
+
+  .ebix-validate__web-col {
+    flex: none;
+    width: 100%;
+  }
+
+  .ebix-validate__title {
+    font-size: 26px;
+  }
+
+  .ebix-validate__intro {
+    font-size: 18px;
+  }
+
+  .ebix-validate__steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 16px;
+  }
+
+  .ebix-validate__step-copy h4 {
+    font-size: 18px;
+  }
+
+  .ebix-validate__step-copy p {
+    font-size: 15px;
+  }
+
+  .ebix-validate__screens {
+    gap: 12px;
+  }
+
+  .ebix-validate__screen-col {
+    gap: 12px;
+  }
+
+  .ebix-validate .ebix-validate__stats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ebix-validate__stat + .ebix-validate__stat:nth-child(even)::before {
+    display: none;
+  }
+}

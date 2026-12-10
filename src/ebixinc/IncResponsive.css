@@ -1,0 +1,206 @@
+/* Ebix Inc — "Responsive Design" (Figma 663:46466, 1132 × 2853). */
+
+.inc-responsive {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* 663:46467 — header + devices, 30px apart */
+.inc-responsive__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* 663:46468 */
+.inc-responsive__header {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  line-height: 1.5;
+}
+
+/* 663:46469 */
+.inc-responsive__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* 663:46470 */
+.inc-responsive__lead {
+  color: var(--ebix-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* 670:46859 — 1128 × 609 stage; device canvases overflow it (transparent padding) */
+.inc-responsive__devices {
+  position: relative;
+  width: min(1128px, 100%);
+  aspect-ratio: 1128 / 609;
+}
+
+.inc-responsive__device {
+  position: absolute;
+  display: block;
+  max-width: none;
+  height: auto;
+  pointer-events: none;
+}
+
+/* 670:46855 — x0 y-63.66 943.74 × 707.80 */
+.inc-responsive__device--laptop {
+  left: 0;
+  top: -10.4525%;
+  width: 83.6646%;
+}
+
+/* 670:46856 — x608.95 y227.02 518.58 × 388.82 */
+.inc-responsive__device--tablet {
+  left: 53.9846%;
+  top: 37.2768%;
+  width: 45.9737%;
+}
+
+/* 670:46857 — x415.48 y308.18 486.73 × 365.23 */
+.inc-responsive__device--phone {
+  left: 36.8334%;
+  top: 50.6038%;
+  width: 43.15%;
+}
+
+.inc-responsive__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* 670:46947 — wrap, 20px gap, centred: 3 + 2 */
+.inc-responsive__features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* 670:46948 … — 350px white card, 20px padding, 20px gap */
+.inc-responsive__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  width: 350px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.inc-responsive__icon {
+  display: block;
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+}
+
+.inc-responsive__copy {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 1px;
+  color: var(--ebix-ink);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.inc-responsive__feature-title {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-responsive__feature-text {
+  font-weight: 400;
+}
+
+/* 673:47008 — 4 × 275.5px columns, 10px gaps */
+.inc-responsive__shots {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.inc-responsive__shot-col {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 1px;
+}
+
+.inc-responsive__shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--ebix-line);
+  object-fit: cover; /* Figma ratio applies to the bordered box */
+}
+
+@media (max-width: 1179px) {
+  .inc-responsive__lead {
+    font-size: 18px;
+  }
+
+  /* 2 per row, last card centred (flex-wrap is centred, as on desktop). */
+  .inc-responsive__feature {
+    width: calc(50% - 10px);
+  }
+
+  /* Screenshots stay as Figma's 4 columns: a 2×2 grid left gaps under the
+     shorter columns and made the section ~5,000px tall. */
+}
+
+@media (max-width: 680px) {
+  .inc-responsive {
+    gap: 32px;
+  }
+
+  .inc-responsive__intro,
+  .inc-responsive__header {
+    gap: 20px;
+  }
+
+  .inc-responsive__title {
+    font-size: 24px;
+  }
+
+  .inc-responsive__lead {
+    font-size: 16px;
+  }
+
+  .inc-responsive__features {
+    gap: 12px;
+  }
+
+  .inc-responsive__feature {
+    width: 100%;
+    padding: 16px 0;
+  }
+
+  .inc-responsive__shots {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .inc-responsive__icon {
+    width: 64px;
+    height: 64px;
+  }
+}

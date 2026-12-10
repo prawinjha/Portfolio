@@ -1,0 +1,135 @@
+/* Design Strategy (646:45364) */
+.inc-strategy {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  line-height: 1.5;
+}
+
+.inc-strategy__head {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.inc-strategy__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-strategy__lead {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inc-strategy__subtitle {
+  color: var(--ebix-ink);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-strategy__text {
+  color: var(--ebix-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.inc-strategy__principles {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.inc-strategy__principles-title {
+  color: var(--ebix-blue);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* Cards (646:45673…): #0c5ecc, 20px padding/gap, radius 10, equal heights */
+.inc-strategy__cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.inc-strategy__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #0c5ecc;
+  color: #fff;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.inc-strategy__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(12, 94, 204, 0.2);
+}
+
+.inc-strategy__card > img {
+  display: block;
+  flex-shrink: 0;
+}
+
+/* Number: centred at x 37.75, top 20 */
+.inc-strategy__num {
+  position: absolute;
+  top: 20px;
+  left: 37.75px;
+  transform: translateX(-50%);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.inc-strategy__card-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.inc-strategy__card-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-strategy__card-text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1179px) {
+  .inc-strategy__cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .inc-strategy__cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .inc-strategy__card {
+    transition: none;
+  }
+
+  .inc-strategy__card:hover {
+    transform: none;
+  }
+}

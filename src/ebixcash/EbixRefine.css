@@ -1,0 +1,200 @@
+/* 06 — Refine & Deliver (Figma 279:1849). */
+.ebix-refine {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.ebix-refine__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.ebix-refine__intro {
+  color: var(--ebix-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.ebix-refine__group {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Design System & Handoff — white card, 30px padding (395:1275). */
+.ebix-refine__group--card {
+  gap: 20px;
+  padding: 30px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.ebix-refine__label {
+  color: var(--ebix-blue);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.ebix-refine__row {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.ebix-refine__item {
+  position: relative;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  padding-block: 20px;
+  border-radius: 10px;
+}
+
+.ebix-refine__icon {
+  display: block;
+  flex-shrink: 0;
+  width: 100px;
+  height: 100px;
+}
+
+.ebix-refine__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.ebix-refine__item-title {
+  color: var(--ebix-ink);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* Figma sets the two-word titles as explicit lines ("Visual / Consistency"). */
+.ebix-refine__item-title > span {
+  display: block;
+}
+
+.ebix-refine__item-text {
+  color: var(--ebix-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* Dashed arrow connectors (395:1132 …): 3.25px after each step, centred on
+   the first title line (y 148.5 in the row). */
+.ebix-refine__connector {
+  position: absolute;
+  top: 144.5px;
+  left: calc(100% + 3.25px);
+  display: block;
+  width: 25px;
+  height: 8px;
+}
+
+/* Impact & Outcomes — 30px | 1px #e5e7eb rule | 30px between columns (400:31407). */
+.ebix-refine__row--impact {
+  justify-content: center;
+  gap: 60px;
+}
+
+.ebix-refine__row--impact > .ebix-refine__item + .ebix-refine__item::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -30px;
+  width: 0;
+  border-left: 1px solid var(--ebix-line);
+  content: '';
+}
+
+.ebix-refine__row--impact > .ebix-refine__item {
+  align-self: stretch;
+}
+
+@media (max-width: 1179px) {
+  .ebix-refine {
+    gap: 36px;
+  }
+
+  .ebix-refine__row {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 24px;
+  }
+
+  .ebix-refine__item {
+    flex: 0 0 calc((100% - 60px) / 3);
+  }
+
+  .ebix-refine__connector {
+    display: none;
+  }
+
+  .ebix-refine__row--impact {
+    gap: 24px;
+  }
+
+  .ebix-refine__row--impact > .ebix-refine__item {
+    flex-basis: calc((100% - 48px) / 3);
+  }
+
+  .ebix-refine__row--impact > .ebix-refine__item + .ebix-refine__item::before {
+    display: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .ebix-refine {
+    gap: 28px;
+  }
+
+  .ebix-refine__title {
+    font-size: 24px;
+  }
+
+  .ebix-refine__intro {
+    font-size: 17px;
+  }
+
+  .ebix-refine__group {
+    gap: 20px;
+  }
+
+  .ebix-refine__group--card {
+    padding: 20px;
+  }
+
+  .ebix-refine__row,
+  .ebix-refine__row--impact {
+    gap: 8px;
+  }
+
+  .ebix-refine__item,
+  .ebix-refine__row--impact > .ebix-refine__item {
+    flex-basis: 100%;
+  }
+
+  .ebix-refine__row--impact > .ebix-refine__item + .ebix-refine__item::before {
+    display: block;
+    top: -4px;
+    bottom: auto;
+    left: 15%;
+    width: 70%;
+    height: 0;
+    border-top: 1px solid var(--ebix-line);
+    border-left: 0;
+  }
+}

@@ -1,0 +1,110 @@
+/* Governance & Contribution — Figma 956:65105 */
+.eds-governance {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.eds-governance__head {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.eds-governance__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.eds-governance__intro {
+  color: var(--ebix-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.eds-governance__steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.eds-governance__step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.eds-governance__icon {
+  display: block;
+  flex-shrink: 0;
+}
+
+.eds-governance__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  line-height: 1.5;
+}
+
+.eds-governance__step-title {
+  color: var(--ebix-ink);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.eds-governance__step-text {
+  color: var(--ebix-body);
+  font-size: 16px;
+}
+
+.eds-governance__checklist {
+  display: flex;
+  flex-direction: column;
+}
+
+.eds-governance__check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 10px;
+  color: var(--ebix-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.eds-governance__check img {
+  display: block;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1179px) {
+  .eds-governance__steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .eds-governance__title {
+    font-size: 24px;
+  }
+
+  .eds-governance__step {
+    padding: 24px 16px;
+  }
+
+  .eds-governance__step-title {
+    font-size: 18px;
+  }
+
+  .eds-governance__step-text {
+    font-size: 15px;
+  }
+}

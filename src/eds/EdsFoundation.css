@@ -1,0 +1,29 @@
+/* One shared foundation — Figma 956:65002 */
+.eds-foundation {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.eds-foundation__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.eds-foundation__text {
+  color: var(--ebix-body);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+@media (max-width: 680px) {
+  .eds-foundation__title {
+    font-size: 24px;
+  }
+
+  .eds-foundation__text {
+    font-size: 18px;
+  }
+}

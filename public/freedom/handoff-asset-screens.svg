@@ -1,0 +1,6 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lucide/panels-top-left">
+<path d="M0 7.5C0 3.35786 3.35786 0 7.5 0H52.5C56.6421 0 60 3.35786 60 7.5V52.5C60 56.6421 56.6421 60 52.5 60H7.5C3.35786 60 0 56.6421 0 52.5V7.5Z" fill="#EEF4FD"/>
+<path id="Vector" d="M16.5 25.5H43.5M25.5 43.5V25.5M19.5 16.5H40.5C42.1569 16.5 43.5 17.8431 43.5 19.5V40.5C43.5 42.1569 42.1569 43.5 40.5 43.5H19.5C17.8431 43.5 16.5 42.1569 16.5 40.5V19.5C16.5 17.8431 17.8431 16.5 19.5 16.5Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#2168E5"/>
+</g>
+</svg>

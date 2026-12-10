@@ -1,0 +1,7 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lucide/maximize-2">
+<path d="M40 0.5C61.8152 0.5 79.5 18.1848 79.5 40C79.5 61.8152 61.8152 79.5 40 79.5C18.1848 79.5 0.5 61.8152 0.5 40C0.5 18.1848 18.1848 0.5 40 0.5Z" fill="#F8FAFC"/>
+<path d="M40 0.5C61.8152 0.5 79.5 18.1848 79.5 40C79.5 61.8152 61.8152 79.5 40 79.5C18.1848 79.5 0.5 61.8152 0.5 40C0.5 18.1848 18.1848 0.5 40 0.5Z" stroke="#E5E7EB"/>
+<path id="Vector" d="M58 34V22H46M58 22L44 36M22 58L36 44M22 46V58H34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0A5CC7"/>
+</g>
+</svg>

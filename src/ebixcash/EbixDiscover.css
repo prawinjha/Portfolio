@@ -1,0 +1,313 @@
+/* 03 — Discover Competitors & Users (Figma 342:2147) */
+.ebix-discover {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.ebix-discover__head {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.ebix-discover__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.ebix-discover__intro {
+  color: var(--ebix-body);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.ebix-discover__group {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.ebix-discover__label {
+  color: var(--ebix-blue);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* Key User Persona (353:1021) */
+.ebix-discover__personas {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ebix-discover__persona {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 20px;
+  border: 1px solid var(--ebix-line);
+  border-radius: 10px;
+  background: #fff;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.ebix-discover__persona-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 113px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--ebix-line);
+}
+
+.ebix-discover__persona-head img {
+  display: block;
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.ebix-discover__persona-head div {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.ebix-discover__persona-head h4 {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.ebix-discover__persona-head p,
+.ebix-discover__persona-rows dd {
+  color: var(--ebix-body);
+}
+
+.ebix-discover__persona-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+}
+
+.ebix-discover__persona-rows div {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.ebix-discover__persona-rows dt {
+  flex-shrink: 0;
+  width: 85px;
+  color: var(--ebix-ink);
+  font-weight: 700;
+}
+
+.ebix-discover__persona-rows dd {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+}
+
+/* Competitors (359:1547) */
+.ebix-discover__scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ebix-discover__table {
+  display: grid;
+  grid-template-columns: 205px repeat(4, 100px) minmax(167px, 1fr);
+  grid-template-rows: 55px repeat(4, 30px);
+  column-gap: 60px;
+  row-gap: 30px;
+  min-width: 1132px;
+  padding: 59.5px 30px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.ebix-discover__row {
+  display: contents;
+}
+
+.ebix-discover__row > * {
+  grid-row: var(--row);
+}
+
+/* Purple "EbixCash Opportunity" column panel (359:1682). */
+.ebix-discover__ebix-bg {
+  grid-column: 6;
+  grid-row: 1 / -1;
+  margin: -30px 0 -30px -30px;
+  border-radius: 10px;
+  background: #f6f4fe;
+}
+
+.ebix-discover__param {
+  color: var(--ebix-body);
+  font-size: 16px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.ebix-discover__param--head {
+  color: var(--ebix-ink);
+  font-weight: 700;
+}
+
+.ebix-discover__cell {
+  display: block;
+}
+
+.ebix-discover__brand {
+  position: relative;
+  display: block;
+  width: 100px;
+}
+
+.ebix-discover__brand--paytm {
+  height: 31px;
+  overflow: hidden;
+}
+
+.ebix-discover__brand--gpay {
+  height: 37px;
+  overflow: hidden;
+}
+
+/* Parts keep their intrinsic SVG size; the inset's top/left place them. */
+.ebix-discover__brand--paytm img,
+.ebix-discover__brand--gpay > img {
+  position: absolute;
+  display: block;
+  max-width: none;
+}
+
+.ebix-discover__flip {
+  transform: scaleY(-1);
+}
+
+.ebix-discover__gpay-g {
+  position: absolute;
+  top: -4.191px;
+  left: -1.411px;
+  width: 36.925px;
+  height: 38.416px;
+  mask-mode: luminance;
+  mask-repeat: no-repeat;
+  mask-position: 4.215px 4.191px;
+  mask-size: 30.438px 30.833px;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: 4.215px 4.191px;
+  -webkit-mask-size: 30.438px 30.833px;
+}
+
+.ebix-discover__gpay-g img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ebix-discover__ebix {
+  grid-column: 6;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-left: -30px;
+  padding-inline: 30px;
+}
+
+.ebix-discover__ebix--head {
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  height: 54px;
+  margin-top: 11.5px; /* Figma render places the overflowing 76px stack 11px lower inside its 54px frame */
+  color: var(--ebix-body);
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.ebix-discover__ebix-logo {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+  width: 70px;
+  height: 24px;
+  overflow: hidden;
+}
+
+.ebix-discover__ebix-logo img {
+  position: absolute;
+  top: -80.2%;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 294.78%;
+  max-width: none;
+}
+
+/* 5-dot rating: 10px dots, 5px apart, centred in a 30px-tall cell. */
+.ebix-discover__dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 30px;
+  padding: 10px;
+}
+
+.ebix-discover__dots span {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #d9d9d9;
+}
+
+.ebix-discover__dots span.is-on {
+  background: #591fcd;
+}
+
+@media (max-width: 1179px) {
+  .ebix-discover__personas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ebix-discover__scroll {
+    border-radius: 10px;
+  }
+}
+
+@media (max-width: 680px) {
+  .ebix-discover__head {
+    gap: 24px;
+  }
+
+  .ebix-discover__title {
+    font-size: 24px;
+  }
+
+  .ebix-discover__intro {
+    font-size: 17px;
+  }
+
+  .ebix-discover__personas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ebix-discover__persona-head {
+    min-height: 0;
+  }
+}

@@ -1,0 +1,65 @@
+/* The Final Takeaway (Figma 412:124357). */
+.ebix-takeaway {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.ebix-takeaway__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.ebix-takeaway__body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ebix-takeaway__text {
+  color: var(--ebix-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.ebix-takeaway__text strong {
+  font-weight: 700;
+}
+
+/* Quote block 412:124495 — #f5f2fd fill, 6px #530fdd left border. */
+.ebix-takeaway__quote {
+  margin: 0;
+  padding: 20px;
+  border-left: 6px solid #530fdd;
+  border-radius: 10px;
+  background: #f5f2fd;
+}
+
+.ebix-takeaway__quote p {
+  color: #530fdd;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+@media (max-width: 680px) {
+  .ebix-takeaway {
+    gap: 20px;
+  }
+
+  .ebix-takeaway__title {
+    font-size: 24px;
+  }
+
+  .ebix-takeaway__text,
+  .ebix-takeaway__quote p {
+    font-size: 17px;
+  }
+
+  .ebix-takeaway__quote {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,456 @@
+/* Hero — Figma group 824:258 (1440 × 1080, #f8fafc). */
+
+.ebix-hero {
+  position: relative;
+  min-height: 1080px;
+  background: var(--ebix-pale);
+}
+
+.ebix-hero__inner {
+  position: relative;
+  padding: 149px 0 177px;
+}
+
+.ebix-hero__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 647px;
+}
+
+.ebix-hero__kicker {
+  color: var(--ebix-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.4px;
+}
+
+.ebix-hero__logo {
+  display: block;
+  width: 212px;
+  height: 63px;
+  object-fit: cover;
+}
+
+.ebix-hero__title {
+  color: var(--ebix-blue);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.64px;
+}
+
+.ebix-hero__intro {
+  color: var(--ebix-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.ebix-hero__highlights {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 642px;
+}
+
+.ebix-hero__highlight {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  width: 300px;
+}
+
+.ebix-hero__highlight > img {
+  flex: none;
+  width: 80px;
+  height: 80px;
+}
+
+.ebix-hero__highlight > div {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  line-height: 1.5;
+}
+
+.ebix-hero__highlight h2 {
+  color: var(--ebix-ink);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.ebix-hero__highlight p {
+  color: var(--ebix-body);
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* Vertical #e5e7eb rule centred between the two highlights (Line 34). */
+.ebix-hero__highlight-rule {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: var(--ebix-line);
+}
+
+/* Device mockup: 789.77 × 454.78 at x=859.61, y=173 on the 1440 canvas.
+   It runs past the right edge of the page, as in Figma. */
+.ebix-hero__visual {
+  position: absolute;
+  top: 173px;
+  left: 705.61px; /* 859.61 − 154 */
+}
+
+.ebix-hero-art {
+  position: relative;
+  width: 789.774px;
+  height: 454.778px;
+}
+
+.ebix-hero-art img {
+  display: block;
+  max-width: none;
+}
+
+.ebix-mac {
+  position: absolute;
+  inset: 0;
+}
+
+.ebix-mac > img,
+.ebix-mac > span,
+.ebix-mac > div {
+  position: absolute;
+}
+
+.ebix-mac__shadow {
+  top: 441.38px;
+  left: 29.83px;
+  width: 730.51px;
+  height: 15.8px;
+}
+
+.ebix-mac__casing {
+  top: -0.53px;
+  left: 73.94px;
+  width: 641.89px;
+  height: 441.2px;
+}
+
+.ebix-mac__edging {
+  inset: 0.35% 9.7% 3.8% 9.7%;
+  width: 80.6%;
+  height: 95.85%;
+}
+
+.ebix-mac__border {
+  inset: 0.69% 9.9% 4.14% 9.9%;
+  width: 80.2%;
+  height: 95.17%;
+}
+
+.ebix-mac__bar {
+  inset: 91.28% 9.9% 6.13% 9.9%;
+  background: #262c2d;
+}
+
+.ebix-mac__screen {
+  top: 25.92px;
+  left: 91.5px;
+  width: 606.763px;
+  height: 379.374px;
+  overflow: hidden;
+}
+
+.ebix-mac__shot-top {
+  position: absolute;
+  top: -48.606px;
+  left: -2.117px;
+  width: 606.49px;
+  height: 393.898px;
+  object-fit: cover;
+}
+
+.ebix-mac__shot-bottom {
+  position: absolute;
+  top: 244.01px;
+  left: -2.117px;
+  width: 606.49px;
+  height: 312.07px;
+  overflow: hidden;
+}
+
+.ebix-mac__shot-bottom > img {
+  position: absolute;
+  top: -26.22%;
+  left: 0;
+  width: 100%;
+  height: 126.22%;
+}
+
+.ebix-mac__camera {
+  inset: 2.94% 49.73% 96.11% 49.73%;
+  width: 0.54%;
+  height: 0.95%;
+}
+
+.ebix-mac__base {
+  inset: 93.87% 0 1.04% 0;
+  width: 100%;
+  height: 5.09%;
+}
+
+/* Phone: 162.70 × 335.86 at x=894.06, y=264.32 (34.44, 91.32 inside the art). */
+.ebix-phone {
+  position: absolute;
+  top: 91.322px;
+  left: 34.443px;
+  width: 162.699px;
+  height: 335.857px;
+}
+
+.ebix-phone > * {
+  position: absolute;
+}
+
+.ebix-phone__rect5 {
+  inset: 0 0.98% 0 0;
+  width: 99.02%;
+  height: 100%;
+}
+
+.ebix-phone__rect4 {
+  inset: 0.47% 1.95% 0.47% 0.98%;
+  width: 97.07%;
+  height: 99.06%;
+}
+
+.ebix-phone__rect8 {
+  inset: 0.95% 2.93% 0.95% 1.95%;
+  width: 95.12%;
+  height: 98.1%;
+}
+
+/* Screen image clipped by the Figma screen mask (image 130). */
+.ebix-phone__screen {
+  inset: 1.39% 2.92% -61.88% 1.81%;
+  mask-image: url('/ebixcash/hero-phone-mask.png');
+  mask-mode: alpha;
+  mask-position: 5.007px 3.268px;
+  mask-repeat: no-repeat;
+  mask-size: 145.21px 319.965px;
+}
+
+.ebix-phone__screen > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ebix-phone__e1 {
+  inset: 3.79% 84.04% 92.74% 8.8%;
+  width: 7.16%;
+  height: 3.47%;
+}
+
+.ebix-phone__e2 {
+  inset: 4.42% 85.34% 93.38% 10.1%;
+  width: 4.56%;
+  height: 2.2%;
+}
+
+.ebix-phone__e3 {
+  inset: 4.73% 85.99% 93.69% 10.75%;
+  width: 3.26%;
+  height: 1.58%;
+}
+
+.ebix-phone__btn {
+  left: 99.02%;
+  right: 0;
+  border-radius: 0 0.79px 0.79px 0;
+  background: #f56468;
+}
+
+.ebix-phone__btn--a {
+  top: 36.28%;
+  bottom: 51.1%;
+}
+
+.ebix-phone__btn--b {
+  top: 23.34%;
+  bottom: 70.35%;
+}
+
+.ebix-phone__notch {
+  inset: 0.95% 40.72% 98.58% 39.74%;
+  border-radius: 0 0 0.79px 0.79px;
+  background: #242424;
+}
+
+/* Role card — 1132 × 200 at y=703, white, 30px padding, 10px radius. */
+.ebix-hero__role {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin: 117px 0 0;
+  padding: 30px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.ebix-hero__role-item {
+  display: flex;
+  flex: 1 0 0;
+  gap: 15px;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.ebix-hero__role-item > img {
+  flex: none;
+  width: 50px;
+  height: 50px;
+}
+
+.ebix-hero__role-item > div {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.ebix-hero__role dt {
+  color: var(--ebix-ink);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.ebix-hero__role dd {
+  margin: 0;
+  color: var(--ebix-body);
+  font-weight: 400;
+}
+
+.ebix-hero__role dd > span {
+  display: block;
+}
+
+.ebix-hero__role .ebix-hero__role-lead {
+  font-weight: 500;
+}
+
+/* Tablet: the mockup moves under the copy and scales down. */
+@media (max-width: 1179px) {
+  .ebix-hero {
+    min-height: 0;
+  }
+
+  .ebix-hero__inner {
+    padding: 72px 0 80px;
+  }
+
+  .ebix-hero__copy,
+  .ebix-hero__highlights {
+    width: min(647px, 100%);
+  }
+
+  .ebix-hero__visual {
+    position: relative;
+    top: auto;
+    left: auto;
+    margin-top: 48px;
+    zoom: 0.8;
+  }
+
+  .ebix-hero__role {
+    flex-wrap: wrap;
+    margin-top: 56px;
+    row-gap: 24px;
+  }
+
+  .ebix-hero__role-item {
+    flex: 1 1 calc(50% - 10px);
+  }
+}
+
+@media (max-width: 680px) {
+  .ebix-hero__inner {
+    padding: 48px 0 56px;
+  }
+
+  .ebix-hero__copy {
+    gap: 22px;
+  }
+
+  .ebix-hero__kicker {
+    font-size: 16px;
+  }
+
+  .ebix-hero__logo {
+    width: 170px;
+    height: auto;
+  }
+
+  .ebix-hero__title {
+    font-size: 26px;
+    letter-spacing: 0.4px;
+  }
+
+  .ebix-hero__intro {
+    font-size: 17px;
+  }
+
+  .ebix-hero__highlights {
+    flex-direction: column;
+    gap: 20px;
+    align-items: stretch;
+  }
+
+  .ebix-hero__highlight {
+    width: 100%;
+  }
+
+  .ebix-hero__highlight-rule {
+    display: none;
+  }
+
+  .ebix-hero__highlight > img {
+    width: 64px;
+    height: 64px;
+  }
+
+  .ebix-hero__highlight h2 {
+    font-size: 18px;
+  }
+
+  .ebix-hero__visual {
+    margin-top: 36px;
+    zoom: 0.44;
+  }
+
+  .ebix-hero__role {
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 40px;
+    padding: 22px 20px;
+  }
+
+  .ebix-hero__role-item {
+    flex: none;
+    width: 100%;
+  }
+}

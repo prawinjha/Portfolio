@@ -1,0 +1,6 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lucide/banknote">
+<rect width="60" height="60" rx="30" fill="#FDEBF0"/>
+<path id="Vector" d="M24 30H24.01M36 30H36.01M22 24H38C39.1046 24 40 24.8954 40 26V34C40 35.1046 39.1046 36 38 36H22C20.8954 36 20 35.1046 20 34V26C20 24.8954 20.8954 24 22 24ZM32 30C32 31.1046 31.1046 32 30 32C28.8954 32 28 31.1046 28 30C28 28.8954 28.8954 28 30 28C31.1046 28 32 28.8954 32 30Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#DD3955"/>
+</g>
+</svg>

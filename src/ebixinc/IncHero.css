@@ -1,0 +1,411 @@
+/* Hero — Figma 595:30156 (1440 × 1080, #f8fafc). Copy block 595:30157 at x154 y149. */
+
+.inc-hero {
+  position: relative;
+  min-height: 1080px;
+  background: var(--ebix-pale);
+}
+
+.inc-hero__inner {
+  position: relative;
+  padding: 149px 0 181px;
+}
+
+.inc-hero__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 647px;
+}
+
+.inc-hero__kicker {
+  color: var(--ebix-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.4px;
+}
+
+.inc-hero__logo {
+  display: block;
+  width: 75px;
+  height: 63.225px;
+}
+
+.inc-hero__title {
+  color: var(--ebix-blue);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.64px;
+}
+
+.inc-hero__intro {
+  color: var(--ebix-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* Stats row (608:48579): 4 columns, 20px gaps either side of 1px #e5e7eb rules. */
+.inc-hero__stats {
+  display: flex;
+  gap: 40px;
+  align-items: stretch;
+}
+
+.inc-hero__stat {
+  position: relative;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  text-align: center;
+}
+
+.inc-hero__stat:last-child {
+  flex: none;
+}
+
+.inc-hero__stat + .inc-hero__stat::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -20.5px;
+  width: 1px;
+  background: var(--ebix-line);
+}
+
+.inc-hero__stat > img {
+  display: block;
+  flex: none;
+}
+
+.inc-hero__stat > p {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+}
+
+.inc-hero__stat strong {
+  color: var(--ebix-ink);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.inc-hero__stat span {
+  color: var(--ebix-body);
+  font-size: 16px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+/* MacBook mockup: 789.78 × 454.78 at x=859.61, y=173 — runs off the right edge. */
+.inc-hero__visual {
+  position: absolute;
+  top: 173px;
+  left: 705.61px; /* 859.61 − 154 */
+}
+
+.inc-hero-mac {
+  position: relative;
+  width: 789.778px;
+  height: 454.78px;
+}
+
+.inc-hero-mac > * {
+  position: absolute;
+}
+
+.inc-hero-mac img {
+  display: block;
+  max-width: none;
+}
+
+.inc-hero-mac__shadow {
+  top: 439.47px;
+  left: 27.87px;
+  width: 734.403px;
+  height: 19.636px;
+}
+
+.inc-hero-mac__casing {
+  top: -0.79px;
+  left: 73.43px;
+  width: 642.897px;
+  height: 442.213px;
+}
+
+.inc-hero-mac__edging {
+  inset: 0.35% 9.7% 3.8% 9.7%;
+  width: 80.6%;
+  height: 95.85%;
+}
+
+.inc-hero-mac__border {
+  inset: 0.69% 9.9% 4.14% 9.9%;
+  width: 80.2%;
+  height: 95.17%;
+}
+
+.inc-hero-mac__bar {
+  inset: 91.28% 9.9% 6.13% 9.9%;
+  background: #262c2d;
+}
+
+/* Screen (606:39338): the screenshot is clipped by the 606.77 × 379.38 screen shape. */
+.inc-hero-mac__screen {
+  top: 25.92px;
+  left: 91.5px;
+  width: 606.766px;
+  height: 379.376px;
+  overflow: hidden;
+}
+
+.inc-hero-mac__shot {
+  position: absolute;
+  top: -47.981px;
+  left: -0.319px;
+  width: 607.408px;
+  height: 436.804px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.inc-hero-mac__shot > img {
+  position: absolute;
+  top: -0.04%;
+  left: 0;
+  width: 100%;
+  height: 90.31%;
+}
+
+.inc-hero-mac__camera {
+  inset: 2.94% 49.73% 96.11% 49.73%;
+  width: 0.54%;
+  height: 0.95%;
+}
+
+.inc-hero-mac__base {
+  inset: 93.87% 0 1.04% 0;
+  width: 100%;
+  height: 5.09%;
+}
+
+/* About the Project card (609:48646): 1132 × 196 at y=703, white, 30px padding. */
+.inc-hero__about {
+  display: flex;
+  gap: 68px; /* 34px either side of the 1px rules */
+  align-items: stretch;
+  margin-top: 47.775px;
+  padding: 30px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.inc-hero__about-main,
+.inc-hero__fact {
+  position: relative;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.inc-hero__about-main {
+  flex: none;
+  width: 528px;
+}
+
+.inc-hero__fact {
+  flex: none;
+  width: 164px;
+}
+
+.inc-hero__fact:last-child {
+  flex: 1 0 0;
+  width: auto;
+  min-width: 0;
+}
+
+.inc-hero__fact::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -34.5px;
+  width: 1px;
+  background: var(--ebix-line);
+}
+
+.inc-hero__about img {
+  display: block;
+  flex: none;
+}
+
+.inc-hero__about-main > div,
+.inc-hero__fact > div {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.5;
+}
+
+.inc-hero__about-main > div {
+  gap: 10px;
+}
+
+.inc-hero__about-main h2 {
+  color: var(--ebix-ink);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.4px;
+}
+
+.inc-hero__about-main p {
+  color: var(--ebix-body);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.32px;
+}
+
+.inc-hero__fact > div {
+  gap: 2px;
+  color: var(--ebix-ink);
+  font-size: 16px;
+  letter-spacing: 0.32px;
+}
+
+.inc-hero__fact h3 {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-hero__fact p {
+  font-weight: 400;
+}
+
+/* Tablet: the mockup moves under the copy and scales down; card columns wrap. */
+@media (max-width: 1179px) {
+  .inc-hero {
+    min-height: 0;
+  }
+
+  .inc-hero__inner {
+    padding: 72px 0 80px;
+  }
+
+  .inc-hero__copy {
+    width: min(647px, 100%);
+  }
+
+  .inc-hero__visual {
+    position: relative;
+    top: auto;
+    left: auto;
+    margin-top: 48px;
+    zoom: 0.8;
+  }
+
+  .inc-hero__about {
+    flex-wrap: wrap;
+    gap: 24px 68px;
+    margin-top: 56px;
+  }
+
+  .inc-hero__about-main {
+    flex: 1 1 100%;
+    width: auto;
+  }
+
+  .inc-hero__fact,
+  .inc-hero__fact:last-child {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+  }
+
+  .inc-hero__fact:nth-child(2)::before {
+    display: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .inc-hero__inner {
+    padding: 48px 0 56px;
+  }
+
+  .inc-hero__copy {
+    gap: 22px;
+  }
+
+  .inc-hero__kicker {
+    font-size: 16px;
+  }
+
+  .inc-hero__title {
+    font-size: 26px;
+    letter-spacing: 0.4px;
+  }
+
+  .inc-hero__intro {
+    font-size: 17px;
+  }
+
+  .inc-hero__stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 0;
+  }
+
+  .inc-hero__stat + .inc-hero__stat::before {
+    display: none;
+  }
+
+  .inc-hero__stat:nth-child(even) {
+    border-left: 1px solid var(--ebix-line);
+  }
+
+  .inc-hero__stat span {
+    white-space: normal;
+  }
+
+  .inc-hero__visual {
+    margin-top: 36px;
+    zoom: 0.44;
+  }
+
+  .inc-hero__about {
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 40px;
+    padding: 22px 20px;
+  }
+
+  .inc-hero__about-main,
+  .inc-hero__fact,
+  .inc-hero__fact:last-child {
+    flex: none;
+    width: 100%;
+  }
+
+  .inc-hero__fact::before {
+    display: none;
+  }
+
+  .inc-hero__fact {
+    padding-top: 22px;
+    border-top: 1px solid var(--ebix-line);
+  }
+
+  .inc-hero__about-main > img {
+    width: 64px;
+    height: 64px;
+  }
+}

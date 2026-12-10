@@ -1,0 +1,6 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lucide/target">
+<rect width="120" height="120" rx="60" fill="#ECE5FB"/>
+<path id="Vector" d="M100 60C100 82.0914 82.0914 100 60 100C37.9086 100 20 82.0914 20 60C20 37.9086 37.9086 20 60 20C82.0914 20 100 37.9086 100 60ZM84 60C84 73.2548 73.2548 84 60 84C46.7452 84 36 73.2548 36 60C36 46.7452 46.7452 36 60 36C73.2548 36 84 46.7452 84 60ZM68 60C68 64.4183 64.4183 68 60 68C55.5817 68 52 64.4183 52 60C52 55.5817 55.5817 52 60 52C64.4183 52 68 55.5817 68 60Z" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#5A20BC"/>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lucide/bed-double">
+<rect width="60" height="60" rx="30" fill="#DEF5E7"/>
+<path id="Vector" d="M20 38V36M20 36V30C20 29.4696 20.2107 28.9609 20.5858 28.5858C20.9609 28.2107 21.4696 28 22 28M20 36H40M22 28H30M22 28V24C22 23.4696 22.2107 22.9609 22.5858 22.5858C22.9609 22.2107 23.4696 22 24 22H30M30 28H38M30 28V22M38 28C38.5304 28 39.0391 28.2107 39.4142 28.5858C39.7893 28.9609 40 29.4696 40 30V36M38 28V24C38 23.4696 37.7893 22.9609 37.4142 22.5858C37.0391 22.2107 36.5304 22 36 22H30M40 36V38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#36B27A"/>
+</g>
+</svg>

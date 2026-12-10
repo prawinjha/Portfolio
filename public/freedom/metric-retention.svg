@@ -1,0 +1,6 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lucide/repeat-2">
+<path d="M0 10C0 4.47715 4.47715 0 10 0H70C75.5228 0 80 4.47715 80 10V70C80 75.5228 75.5228 80 70 80H10C4.47715 80 0 75.5228 0 70V10Z" fill="#E8F6F3"/>
+<path id="Vector" d="M32 34L26 28L20 34M26 28V48C26 49.0609 26.4214 50.0783 27.1716 50.8284C27.9217 51.5786 28.9391 52 30 52H42M48 46L54 52L60 46M54 52V32C54 30.9391 53.5786 29.9217 52.8284 29.1716C52.0783 28.4214 51.0609 28 50 28H38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#149B7C"/>
+</g>
+</svg>

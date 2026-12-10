@@ -1,0 +1,1950 @@
+/* Oakstone CME case study page */
+
+.oakstone-case-page {
+  --oakstone-primary: #2c63b5;
+  --oakstone-heading: #111827;
+  --oakstone-text: #4b5563;
+  --oakstone-border: #e5e7eb;
+  max-width: none;
+  background: #fff;
+}
+
+.oakstone-canvas {
+  position: relative;
+  width: 100%;
+  height: 19663px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.oakstone-canvas::before {
+  position: absolute;
+  z-index: 0;
+  top: 2883px;
+  right: 0;
+  left: 0;
+  height: 15816px;
+  background: #f8fafc;
+  content: '';
+}
+
+.oakstone-canvas > * {
+  z-index: 1;
+}
+
+.oakstone-positioned {
+  position: absolute;
+  left: 50%;
+  width: min(1132px, calc(100% - 48px));
+  transform: translateX(-50%);
+}
+
+.oakstone-hero {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  height: 1080px;
+  overflow: hidden;
+  background: #f8fafc;
+}
+
+.oakstone-hero-copy {
+  position: absolute;
+  top: 149px;
+  left: calc(50% - 566px);
+  width: 647px;
+}
+
+.oakstone-kicker {
+  margin: 0;
+  color: var(--oakstone-text);
+  font-size: 16px;
+  line-height: 30px;
+}
+
+.oakstone-home-link {
+  display: block;
+  width: 444px;
+  height: 78px;
+  margin-top: 30px;
+  background: #f8fafc;
+}
+
+.oakstone-home-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: multiply;
+  object-fit: contain;
+}
+
+.oakstone-hero h1 {
+  margin: 30px 0 0;
+  color: var(--oakstone-primary);
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 48px;
+}
+
+.oakstone-intro {
+  max-width: 647px;
+  margin: 30px 0 0;
+  color: var(--oakstone-text);
+  font-size: 16px;
+  line-height: 30px;
+}
+
+.oakstone-device-art {
+  position: absolute;
+  top: 173px;
+  left: calc(50% + 139px);
+  display: block;
+  width: 581px;
+  height: 458px;
+  max-width: none;
+  object-fit: fill;
+  /* The PNG has an opaque white backdrop; multiply lets it take on the hero's #f8fafc */
+  mix-blend-mode: multiply;
+}
+
+.oakstone-overview {
+  top: 582px;
+  height: 355px;
+}
+
+.oakstone-overview h2 {
+  height: 36px;
+  margin: 0;
+  color: var(--oakstone-heading);
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 36px;
+}
+
+.oakstone-overview dl {
+  margin: 20px 0 0;
+}
+
+.oakstone-overview dl > div {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  min-height: 55px;
+  padding: 15px 0 16px;
+  border-bottom: 1px solid var(--oakstone-border);
+  color: var(--oakstone-text);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.oakstone-overview dl > div:last-child {
+  min-height: 79px;
+}
+
+.oakstone-overview dt,
+.oakstone-overview dd {
+  margin: 0;
+}
+
+.oakstone-overview dt {
+  font-weight: 700;
+}
+
+.oakstone-about {
+  top: 1180px;
+  min-height: 281px;
+  padding: 32px;
+  border-radius: 10px;
+  background: #2861e9;
+  color: #fff;
+}
+
+.oakstone-about h2 {
+  margin: 0 0 30px;
+  font-size: 30px;
+  line-height: 1.35;
+}
+
+.oakstone-about p {
+  margin: 0 0 22px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.oakstone-about p:last-child {
+  margin-bottom: 0;
+}
+
+.oakstone-about strong {
+  font-weight: 700;
+}
+
+.oakstone-stage-image {
+  margin: 0;
+  background: #f8fafc;
+}
+
+.oakstone-stage-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+.oakstone-challenge {
+  top: 1521px;
+  height: 613px;
+}
+
+.oakstone-challenge-copy {
+  position: absolute;
+  top: 81px;
+  left: 0;
+  width: 629px;
+}
+
+.oakstone-challenge-copy h2,
+.oakstone-goals-copy h2,
+.oakstone-design-process h2,
+.oakstone-stage-intro h2 {
+  margin: 0;
+  color: var(--oakstone-primary);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 45px;
+}
+
+.oakstone-challenge-copy p,
+.oakstone-goals-copy p,
+.oakstone-stage-intro p {
+  margin: 30px 0 0;
+  color: var(--oakstone-text);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.oakstone-feature-art {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: block;
+  width: 492px;
+  height: 328px;
+  object-fit: cover;
+}
+
+.oakstone-feature-divider {
+  position: absolute;
+  top: 268px;
+  right: 0;
+  left: 0;
+  height: 1px;
+  background: var(--oakstone-border);
+}
+
+.oakstone-challenge-grid,
+.oakstone-goals-grid {
+  position: absolute;
+  top: 308px;
+  right: 0;
+  left: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.oakstone-problem-card,
+.oakstone-goal-card {
+  min-width: 0;
+  color: var(--oakstone-heading);
+}
+
+.oakstone-icon-circle {
+  display: grid;
+  width: 100px;
+  height: 100px;
+  flex: 0 0 100px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--oakstone-icon-tint);
+  color: var(--oakstone-icon-color);
+}
+
+.oakstone-icon-circle svg {
+  width: 40px;
+  height: 40px;
+}
+
+.oakstone-problem-card h3,
+.oakstone-goal-card h3 {
+  margin: 15px 0 0;
+  color: var(--oakstone-heading);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.oakstone-problem-card p,
+.oakstone-goal-card p {
+  margin: 10px 0 0;
+  color: var(--oakstone-text);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.oakstone-goals {
+  top: 2194px;
+  height: 589px;
+}
+
+.oakstone-goals .oakstone-feature-art {
+  right: auto;
+  left: 0;
+}
+
+.oakstone-goals-copy {
+  position: absolute;
+  top: 96px;
+  right: 0;
+  width: 629px;
+}
+
+.oakstone-goals-grid {
+  top: 308px;
+}
+
+.oakstone-goal-card h3 {
+  min-height: 60px;
+}
+
+.oakstone-design-process {
+  top: 2883px;
+  height: 455px;
+  background: #f8fafc;
+}
+
+.oakstone-design-process h2 {
+  position: absolute;
+  top: 141px;
+  left: 0;
+}
+
+.oakstone-process-art {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: block;
+  width: 492px;
+  height: 328px;
+  mix-blend-mode: multiply;
+  object-fit: cover;
+}
+
+.oakstone-process-grid {
+  position: absolute;
+  top: 268px;
+  right: 0;
+  left: 0;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.oakstone-process-step {
+  position: relative;
+  display: flex;
+  height: 187px;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding-top: 20px;
+  border: 1px solid var(--oakstone-border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--oakstone-heading);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.oakstone-process-step .oakstone-icon-circle {
+  width: 100px;
+  height: 100px;
+}
+
+.oakstone-process-arrow {
+  position: absolute;
+  top: 79px;
+  right: -25px;
+  color: #2463f6;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.oakstone-understand {
+  top: 3438px;
+  height: 780px;
+}
+
+.oakstone-identify {
+  top: 4258px;
+  height: 1894px;
+}
+
+.oakstone-research-stage > h2,
+.oakstone-research-stage h3,
+.oakstone-journey h3 {
+  margin: 0;
+  color: #2563eb;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.oakstone-research-intro {
+  margin: 42px 0 30px;
+  color: #4b5563;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.oakstone-understand-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.oakstone-research-panel {
+  min-width: 0;
+  padding: 40px;
+  border: 1px solid #e0e5ef;
+  border-radius: 10px;
+  background: #f5f7fc;
+}
+
+.oakstone-research-panel h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: #2563eb;
+  font-size: 20px;
+}
+
+.oakstone-panel-icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
+  place-items: center;
+  border: 1px solid #e0e5ef;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 25px;
+}
+
+.oakstone-panel-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.oakstone-panel-title {
+  color: #2563eb;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.oakstone-research-panel ol {
+  counter-reset: research-list;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.oakstone-research-panel li {
+  counter-increment: research-list;
+  display: flex;
+  min-height: 57px;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #dfe4ed;
+  color: #4b5563;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.oakstone-interview-panel li::before,
+.oakstone-ux-research li::before {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  place-items: center;
+  border-radius: 50%;
+  background: #dce8ff;
+  color: #526174;
+  content: counter(research-list, decimal-leading-zero);
+  font-size: 13px;
+}
+
+.oakstone-interview-panel h3 {
+  margin-bottom: 22px;
+}
+
+.oakstone-deliverables-panel {
+  background: #fff;
+}
+
+.oakstone-deliverables-panel h3 {
+  color: #06a9c5;
+}
+
+.oakstone-deliverables-panel li {
+  min-height: 55px;
+  justify-content: space-between;
+  margin: 0 0 10px;
+  padding: 0 12px;
+  border: 1px solid #e0e5ef;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.oakstone-deliverables-panel li span {
+  color: #2563eb;
+}
+
+.oakstone-deliverables-panel .oakstone-deliverable-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #4b5563;
+}
+
+.oakstone-deliverable-label svg {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  color: #2563eb;
+}
+
+.oakstone-deliverables-panel .oakstone-deliverable-index {
+  color: #2563eb;
+}
+
+.oakstone-identify .oakstone-research-intro {
+  margin-bottom: 30px;
+}
+
+.oakstone-identify-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 30px;
+}
+
+.oakstone-ux-research {
+  padding: 40px;
+}
+
+.oakstone-ux-research > p {
+  margin: 18px 0;
+  color: #4b5563;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.oakstone-insight-stack {
+  display: grid;
+  gap: 10px;
+}
+
+.oakstone-insight-card {
+  display: flex;
+  min-height: 126px;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 22px 30px;
+  border-radius: 10px;
+}
+
+.oakstone-insight-card > span {
+  display: grid;
+  width: 60px;
+  height: 60px;
+  flex: 0 0 60px;
+  place-items: center;
+  border-radius: 50%;
+  background: #2670f7;
+  color: #fff;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.oakstone-insight-card > span svg {
+  width: 28px;
+  height: 28px;
+}
+
+.oakstone-insight-card h3 {
+  color: #111827;
+  font-size: 20px;
+}
+
+.oakstone-insight-card p {
+  margin: 8px 0 0;
+  color: #4b5563;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.insight-users {
+  background: #e8f0ff;
+}
+
+.insight-pains {
+  background: #f0ebff;
+}
+
+.insight-pains > span {
+  background: #7048f5;
+}
+
+.insight-opportunities {
+  background: #e3fafc;
+}
+
+.insight-opportunities > span {
+  background: #00aebc;
+}
+
+.oakstone-persona {
+  margin-top: 60px;
+}
+
+.oakstone-persona > h3,
+.oakstone-journey > h3 {
+  margin-bottom: 28px;
+  font-size: 20px;
+}
+
+.oakstone-persona-profile {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: 24px;
+  align-items: center;
+  padding: 20px 30px;
+  border-bottom: 1px solid #dfe4ed;
+}
+
+.oakstone-persona-avatar {
+  display: grid;
+  width: 170px;
+  height: 170px;
+  place-items: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff2c6, #f8cc64 65%, #d89c35);
+  color: #805c1e;
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.oakstone-persona-details {
+  padding-right: 22px;
+  border-right: 1px solid #dfe4ed;
+}
+
+.oakstone-persona-details h4 {
+  margin: 0;
+  color: #111827;
+  font-size: 23px;
+}
+
+.oakstone-persona-details em {
+  display: block;
+  margin: 4px 0 18px;
+  color: #4b5563;
+}
+
+.oakstone-persona-details p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+  color: #4b5563;
+  font-size: 15px;
+}
+
+.oakstone-persona-details p svg {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+}
+
+.oakstone-persona-needs h4 {
+  margin: 4px 0 10px;
+  color: #2563eb;
+}
+
+.oakstone-persona-needs ul {
+  margin: 0 0 18px;
+  padding-left: 22px;
+  color: #4b5563;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.oakstone-persona-details blockquote {
+  margin: 18px 0 0;
+  padding: 18px;
+  border-radius: 9px;
+  background: #f5f7fc;
+  color: #4b5563;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.oakstone-journey {
+  height: 545px;
+  margin-top: 60px;
+}
+
+.oakstone-journey > h3 {
+  height: 30px;
+  margin: 0 0 30px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.oakstone-journey-table-wrap {
+  overflow-x: auto;
+}
+
+.oakstone-journey-table {
+  display: block;
+  width: 1110px;
+  border-collapse: separate;
+  color: #4b5563;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.oakstone-journey-table thead,
+.oakstone-journey-table tbody {
+  display: block;
+}
+
+.oakstone-journey-table thead tr {
+  display: grid;
+  width: 1120px;
+  height: 49px;
+  grid-template-columns: 185px repeat(5, 187px);
+}
+
+.oakstone-journey-table thead th {
+  display: block;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+.oakstone-journey-table thead th > span {
+  display: grid;
+  width: 187px;
+  height: 49px;
+  place-items: center;
+  margin-left: 12px;
+  clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 50%, calc(100% - 24px) 100%, 0 100%, 24px 50%);
+  color: #087e9d;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.oakstone-journey-table thead th:nth-child(2) > span {
+  clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 50%, calc(100% - 24px) 100%, 0 100%);
+  background: #e8f7f8;
+}
+
+.oakstone-journey-table thead th:nth-child(3) > span {
+  background: #e4edff;
+  color: #2563eb;
+}
+
+.oakstone-journey-table thead th:nth-child(4) > span {
+  background: #eee9ff;
+  color: #5436e8;
+}
+
+.oakstone-journey-table thead th:nth-child(5) > span {
+  background: #fff0e5;
+  color: #ea4f12;
+}
+
+.oakstone-journey-table thead th:nth-child(6) > span {
+  background: #ddf5f2;
+  color: #009b91;
+}
+
+.oakstone-journey-table tbody {
+  display: block;
+  margin-top: 20px;
+}
+
+.oakstone-journey-table tbody tr {
+  display: grid;
+  width: 1110px;
+  grid-template-columns: 185px repeat(5, 185px);
+  border-bottom: 1px solid #dfe4ed;
+  line-height: 24px;
+}
+
+.oakstone-journey-table tbody th,
+.oakstone-journey-table tbody td {
+  display: flex;
+  min-width: 0;
+  margin: 0;
+  padding: 10px 21px;
+  border-right: 1px solid #dfe4ed;
+  text-align: left;
+  vertical-align: top;
+}
+
+.oakstone-journey-table tbody th {
+  padding-left: 0;
+  color: #111827;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.oakstone-journey-table .journey-actions-row {
+  height: 92px;
+}
+
+.oakstone-journey-table .journey-actions-row td {
+  align-items: center;
+}
+
+.oakstone-journey-table .journey-emotions-row {
+  height: 115px;
+}
+
+.oakstone-journey-table .journey-emotions-row > td {
+  display: block;
+  grid-column: span 5;
+  padding: 0;
+  border-right: 0;
+}
+
+.oakstone-journey-emotions {
+  position: relative;
+  display: grid;
+  width: 925px;
+  height: 114px;
+  grid-template-columns: repeat(5, 185px);
+}
+
+.oakstone-journey-emotions > svg {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  width: 925px;
+  height: 114px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.oakstone-journey-emotions > svg path {
+  fill: none;
+  stroke: url(#journey-emotion-gradient);
+  stroke-width: 3px;
+  stroke-dasharray: 6 4;
+  stroke-linecap: round;
+}
+
+.oakstone-journey-emotion {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding-top: 10px;
+  border-right: 1px solid #dfe4ed;
+  color: #4b5563;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.oakstone-journey-face {
+  position: relative;
+  display: block;
+  width: 70px;
+  height: 70px;
+  flex: 0 0 70px;
+  border-radius: 50%;
+  background: #ffd85d;
+}
+
+.oakstone-journey-face-motivated {
+  background: #18c891;
+}
+
+.journey-face-eye {
+  position: absolute;
+  top: 21px;
+  left: 23px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #263650;
+}
+
+.journey-face-eye + .journey-face-eye {
+  left: 41px;
+}
+
+.journey-face-mouth {
+  position: absolute;
+  top: 41px;
+  left: 23px;
+  width: 24px;
+  height: 12px;
+  border-top: 4px solid #263650;
+  border-radius: 50% 50% 0 0;
+}
+
+.oakstone-journey-face-engaged .journey-face-mouth,
+.oakstone-journey-face-confident .journey-face-mouth,
+.oakstone-journey-face-motivated .journey-face-mouth {
+  top: 37px;
+  border-top: 0;
+  border-bottom: 4px solid #263650;
+  border-radius: 0 0 50% 50%;
+}
+
+.oakstone-journey-table .journey-pain-row {
+  height: 117px;
+}
+
+.oakstone-journey-table .journey-opportunity-row {
+  height: 92px;
+}
+
+.oakstone-journey-table .journey-pain-row,
+.oakstone-journey-table .journey-opportunity-row {
+  line-height: 24px;
+}
+
+.oakstone-journey-table .journey-opportunity-row {
+  border-bottom: 0;
+}
+
+.oakstone-research-stage > h2 {
+  line-height: 45px;
+}
+
+.oakstone-research-intro {
+  min-height: 60px;
+  margin: 44px 0 30px;
+}
+
+.oakstone-identify-grid {
+  min-height: 488px;
+}
+
+.oakstone-persona > h3 {
+  height: 30px;
+  margin-bottom: 30px;
+  line-height: 30px;
+}
+
+.oakstone-persona-profile {
+  min-height: 462px;
+}
+
+.oakstone-stage-intro {
+  height: 149px;
+}
+
+.oakstone-stage-intro p {
+  margin-top: 44px;
+}
+
+.oakstone-stage-intro.oakstone-define-heading {
+  top: 6192px;
+}
+
+.oakstone-sitemap {
+  top: 6371px;
+  height: 627px;
+  padding-top: 0;
+}
+
+.oakstone-sitemap-home {
+  display: flex;
+  width: 118px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 auto 55px;
+  padding: 12px;
+  border: 1px solid #dfe4ed;
+  border-radius: 6px;
+  color: #2563eb;
+  text-align: center;
+}
+
+.oakstone-sitemap-home span {
+  color: #111827;
+}
+
+.oakstone-sitemap-home svg {
+  width: 22px;
+  height: 22px;
+}
+
+.oakstone-sitemap-columns {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.oakstone-sitemap-branch h3 {
+  display: flex;
+  min-height: 72px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin: 0 0 30px;
+  padding: 8px;
+  border: 1px solid #dfe4ed;
+  border-radius: 6px;
+  background: #f8fafc;
+  color: #111827;
+  font-size: 14px;
+  text-align: center;
+}
+
+.oakstone-sitemap-branch h3 svg {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  color: #2563eb;
+}
+
+.oakstone-sitemap-branch ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.oakstone-sitemap-branch li {
+  display: grid;
+  min-height: 42px;
+  place-items: center;
+  padding: 6px;
+  border: 1px solid #dfe4ed;
+  border-radius: 5px;
+  background: #fff;
+  color: #4b5563;
+  font-size: 11px;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.oakstone-purpose {
+  top: 7028px;
+  display: grid;
+  height: 160px;
+  grid-template-columns: 60px minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+  padding: 31px;
+  border: 1px solid var(--oakstone-border);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.oakstone-purpose-icon {
+  position: relative;
+  display: grid;
+  width: 60px;
+  height: 60px;
+  place-items: center;
+  border-radius: 50%;
+  background: #eff6ff;
+  color: var(--oakstone-primary);
+}
+
+.oakstone-purpose-icon svg:first-child {
+  width: 34px;
+  height: 34px;
+}
+
+.oakstone-purpose-icon svg:last-child {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  padding: 2px;
+  border-radius: 50%;
+  background: #eff6ff;
+}
+
+.oakstone-purpose h2 {
+  margin: 0;
+  color: var(--oakstone-heading);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 40px;
+}
+
+.oakstone-purpose p {
+  margin: 10px 0 0;
+  color: var(--oakstone-text);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.oakstone-ideate-heading {
+  top: 7268px;
+}
+
+.oakstone-wireframe-stage {
+  top: 7447px;
+}
+
+.oakstone-screen-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 34px;
+  background: #f8fafc;
+}
+
+.oakstone-screen-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+.oakstone-wireframe-gallery {
+  top: 9285px;
+}
+
+.oakstone-design-heading {
+  top: 11224px;
+  height: 119px;
+}
+
+.oakstone-design-heading p {
+  margin-top: 44px;
+}
+
+.oakstone-final-design-stage {
+  top: 11373px;
+}
+
+.oakstone-final-gallery {
+  top: 14286px;
+}
+
+.oakstone-outcome {
+  top: 17666px;
+  display: grid;
+  height: 102px;
+  grid-template-columns: 220px repeat(4, minmax(0, 1fr));
+  align-items: center;
+  border: 1px solid #e0e5ef;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.oakstone-outcome h2 {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 18px;
+  background: #e4edff;
+  color: #2563eb;
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.oakstone-outcome h2 span {
+  display: grid;
+  width: 60px;
+  height: 60px;
+  flex: 0 0 60px;
+  place-items: center;
+  border-radius: 50%;
+  background: #f5f8ff;
+}
+
+.oakstone-outcome h2 span svg {
+  width: 34px;
+  height: 34px;
+}
+
+.oakstone-outcome p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 12px 10px;
+  color: #4b5563;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.oakstone-outcome p svg {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  color: #4b5563;
+}
+
+.oakstone-analyze-heading {
+  top: 17846px;
+}
+
+.oakstone-metrics {
+  top: 18025px;
+  height: 272px;
+}
+
+.oakstone-metrics > h3,
+.oakstone-insights > h3 {
+  margin: 0;
+  color: #2563eb;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+}
+
+.oakstone-metrics > h3 {
+  margin-bottom: 10px;
+}
+
+.oakstone-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.oakstone-metrics-grid article {
+  display: flex;
+  min-height: 232px;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+  text-align: center;
+}
+
+.oakstone-metrics-grid article > span {
+  display: grid;
+  width: 50px;
+  height: 50px;
+  flex: 0 0 50px;
+  place-items: center;
+  border-radius: 50%;
+  background: #f6f8fb;
+  color: #2563eb;
+}
+
+.oakstone-metrics-grid article > span svg {
+  width: 24px;
+  height: 24px;
+}
+
+.oakstone-metrics-grid strong {
+  margin-top: 10px;
+  color: #2563eb;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.oakstone-metrics-grid strong span {
+  color: #4b5563;
+  font-size: 16px;
+}
+
+.oakstone-metrics-grid p {
+  margin: 5px 0 0;
+  color: #4b5563;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.oakstone-metric-change {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 5px;
+  color: #0c9652;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+}
+
+.oakstone-metric-change img {
+  display: block;
+  width: 12px;
+  height: 10px;
+}
+
+.oakstone-insights {
+  top: 18327px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 272px;
+}
+
+.oakstone-insights > h3 {
+  flex: 0 0 30px;
+}
+
+.oakstone-insights-grid {
+  display: grid;
+  height: 232px;
+  grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
+  align-items: stretch;
+  gap: 20px;
+  padding: 30px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.oakstone-insights-grid section {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.oakstone-insights-divider {
+  width: 1px;
+  height: 170px;
+  background: #dfe4ed;
+}
+
+.oakstone-insights-grid h4 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: #4b5563;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.oakstone-insights-grid h4 span {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  place-items: center;
+  color: #008f4c;
+}
+
+.oakstone-insights-grid h4 span svg {
+  width: 40px;
+  height: 40px;
+}
+
+.oakstone-insights-grid section:nth-of-type(2) h4 span {
+  color: #ea580c;
+}
+
+.oakstone-insights-grid ul {
+  margin: 0;
+  padding-left: 24px;
+  color: #4b5563;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.oakstone-ai-process {
+  top: 18699px;
+  height: 259px;
+  margin-top: 100px;
+  padding: 40px 30px 24px;
+  border: 1px solid #e0e5ef;
+  border-radius: 10px;
+}
+
+.oakstone-ai-process h2 {
+  margin: 0;
+  color: #2563eb;
+  font-size: 30px;
+  line-height: 1.4;
+}
+
+.oakstone-ai-process h2 span {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.oakstone-ai-process h2 svg {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.oakstone-ai-process > p {
+  margin: 26px 0 20px;
+  color: #4b5563;
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.oakstone-ai-process ul {
+  margin: 0;
+  padding-left: 24px;
+  color: #4b5563;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.oakstone-other-works {
+  top: 19158px;
+  width: min(1131px, calc(100% - 48px));
+  height: 405px;
+  text-align: center;
+}
+
+.oakstone-other-works h2 {
+  margin: 0;
+  color: var(--oakstone-heading);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 36px;
+}
+
+@media (max-width: 1179px) {
+  .oakstone-case-page {
+    max-width: none;
+    overflow: visible;
+  }
+
+  .oakstone-canvas {
+    height: auto;
+    overflow: visible;
+    padding: 0 24px 60px;
+  }
+
+  .oakstone-canvas::before {
+    display: none;
+  }
+
+  .oakstone-positioned {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 48px;
+    transform: none;
+  }
+
+  .oakstone-hero {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    padding: 90px 0 28px;
+  }
+
+  .oakstone-hero-copy {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(647px, 100%);
+    margin: 0 auto;
+  }
+
+  .oakstone-device-art {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(100%, 581px);
+    height: auto;
+    margin: 32px auto 0;
+    object-fit: contain;
+  }
+
+  .oakstone-overview {
+    margin-top: 8px;
+  }
+
+  .oakstone-about {
+    margin-bottom: 48px;
+  }
+
+  .oakstone-challenge,
+  .oakstone-goals,
+  .oakstone-design-process {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .oakstone-challenge-copy,
+  .oakstone-goals-copy,
+  .oakstone-feature-art,
+  .oakstone-feature-divider,
+  .oakstone-challenge-grid,
+  .oakstone-goals-grid,
+  .oakstone-design-process h2,
+  .oakstone-process-art,
+  .oakstone-process-grid {
+    position: relative;
+    inset: auto;
+    width: 100%;
+  }
+
+  .oakstone-feature-art,
+  .oakstone-process-art {
+    height: auto;
+    max-width: 492px;
+    align-self: center;
+    object-fit: contain;
+  }
+
+  .oakstone-challenge-copy p,
+  .oakstone-goals-copy p {
+    margin-top: 18px;
+  }
+
+  .oakstone-feature-divider {
+    height: 1px;
+    flex: 0 0 1px;
+  }
+
+  .oakstone-challenge-grid,
+  .oakstone-goals-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 24px;
+  }
+
+  .oakstone-design-process h2 {
+    top: auto;
+  }
+
+  .oakstone-process-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .oakstone-process-arrow {
+    display: none;
+  }
+
+  .oakstone-stage-intro {
+    margin-bottom: 28px;
+  }
+
+  .oakstone-stage-intro p {
+    margin-top: 18px;
+  }
+
+  .oakstone-purpose {
+    display: grid;
+    margin-bottom: 48px;
+  }
+
+  .oakstone-about {
+    min-height: 0;
+  }
+
+  .oakstone-identify {
+    gap: 0;
+  }
+
+  .oakstone-understand-grid,
+  .oakstone-identify-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .oakstone-persona-profile {
+    grid-template-columns: 140px minmax(0, 1fr) minmax(0, 1fr);
+    gap: 18px;
+    padding: 18px 0;
+    min-height: 0;
+  }
+
+  .oakstone-persona-avatar {
+    width: 130px;
+    height: 130px;
+  }
+
+  .oakstone-sitemap-columns {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .oakstone-outcome {
+    height: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .oakstone-outcome h2 {
+    grid-row: span 2;
+  }
+
+  .oakstone-metrics {
+    height: auto;
+  }
+
+  .oakstone-metrics-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .oakstone-insights {
+    height: auto;
+  }
+
+  .oakstone-insights-grid {
+    height: auto;
+    min-height: 232px;
+  }
+
+  .oakstone-ai-process {
+    height: auto;
+  }
+
+  .oakstone-screen-gallery {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 28px;
+  }
+
+  .oakstone-screen-gallery img {
+    width: min(100%, 520px);
+  }
+
+  .oakstone-other-works {
+    text-align: center;
+  }
+}
+
+@media (max-width: 680px) {
+  .oakstone-canvas {
+    padding: 0 20px 48px;
+  }
+
+  .oakstone-hero {
+    padding-top: 90px;
+  }
+
+  .oakstone-kicker {
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  .oakstone-home-link {
+    width: min(100%, 360px);
+    height: auto;
+    margin-top: 22px;
+  }
+
+  .oakstone-home-link img {
+    height: auto;
+  }
+
+  .oakstone-hero h1 {
+    margin-top: 22px;
+    font-size: clamp(28px, 8vw, 34px);
+    line-height: 1.28;
+  }
+
+  .oakstone-intro {
+    margin-top: 18px;
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .oakstone-overview h2 {
+    font-size: 25px;
+  }
+
+  .oakstone-overview dl > div {
+    grid-template-columns: 100px minmax(0, 1fr);
+    gap: 14px;
+    font-size: 13px;
+    line-height: 20px;
+  }
+
+  .oakstone-challenge-copy h2,
+  .oakstone-goals-copy h2,
+  .oakstone-design-process h2,
+  .oakstone-stage-intro h2 {
+    font-size: 27px;
+    line-height: 36px;
+  }
+
+  .oakstone-challenge-copy p,
+  .oakstone-goals-copy p,
+  .oakstone-stage-intro p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .oakstone-challenge-grid,
+  .oakstone-goals-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .oakstone-problem-card,
+  .oakstone-goal-card {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    column-gap: 16px;
+  }
+
+  .oakstone-icon-circle {
+    width: 64px;
+    height: 64px;
+    grid-row: span 2;
+  }
+
+  .oakstone-icon-circle svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .oakstone-problem-card h3,
+  .oakstone-goal-card h3 {
+    min-height: 0;
+    margin: 0;
+    font-size: 17px;
+    line-height: 24px;
+  }
+
+  .oakstone-problem-card p,
+  .oakstone-goal-card p {
+    margin-top: 6px;
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .oakstone-process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .oakstone-process-step {
+    height: 154px;
+    gap: 10px;
+    padding-top: 14px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .oakstone-process-step .oakstone-icon-circle {
+    width: 84px;
+    height: 84px;
+    flex-basis: 84px;
+  }
+
+  .oakstone-purpose {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 14px;
+    padding: 20px;
+  }
+
+  .oakstone-purpose-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .oakstone-purpose-icon svg:first-child {
+    width: 30px;
+    height: 30px;
+  }
+
+  .oakstone-purpose h2 {
+    font-size: 18px;
+  }
+
+  .oakstone-purpose p {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .oakstone-about {
+    padding: 24px;
+  }
+
+  .oakstone-about h2 {
+    margin-bottom: 18px;
+    font-size: 24px;
+  }
+
+  .oakstone-about p {
+    font-size: 14px;
+  }
+
+  .oakstone-research-stage > h2 {
+    font-size: 25px;
+  }
+
+  .oakstone-research-intro {
+    margin: 18px 0 22px;
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .oakstone-understand-grid,
+  .oakstone-identify-grid,
+  .oakstone-persona-profile,
+  .oakstone-insights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .oakstone-insights-grid section:nth-of-type(2) {
+    padding-top: 16px;
+    border-top: 1px solid #dfe4ed;
+  }
+
+  .oakstone-insights-divider {
+    display: none;
+  }
+
+  .oakstone-research-panel,
+  .oakstone-ux-research {
+    padding: 24px;
+  }
+
+  .oakstone-deliverables-panel {
+    min-height: 0;
+  }
+
+  .oakstone-insight-card {
+    padding: 18px;
+  }
+
+  .oakstone-persona {
+    margin-top: 40px;
+  }
+
+  .oakstone-persona-profile {
+    justify-items: start;
+    padding: 0;
+  }
+
+  .oakstone-persona-avatar {
+    width: 110px;
+    height: 110px;
+    font-size: 30px;
+  }
+
+  .oakstone-persona-details {
+    width: 100%;
+    padding: 0 0 18px;
+    border-right: 0;
+    border-bottom: 1px solid #dfe4ed;
+  }
+
+  .oakstone-persona-needs {
+    width: 100%;
+  }
+
+  .oakstone-journey {
+    margin-top: 44px;
+    height: auto;
+  }
+
+  .oakstone-journey-table {
+    min-width: 1110px;
+  }
+
+  .oakstone-research-stage > h2 {
+    line-height: 36px;
+  }
+
+  .oakstone-research-intro {
+    min-height: 0;
+  }
+
+  .oakstone-sitemap {
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+
+  .oakstone-sitemap-home,
+  .oakstone-sitemap-columns {
+    min-width: 680px;
+  }
+
+  .oakstone-sitemap-home {
+    margin-bottom: 28px;
+  }
+
+  .oakstone-sitemap-columns {
+    grid-template-columns: repeat(4, minmax(130px, 1fr));
+  }
+
+  .oakstone-outcome {
+    grid-template-columns: 1fr;
+  }
+
+  .oakstone-outcome h2 {
+    min-height: 84px;
+    grid-row: auto;
+  }
+
+  .oakstone-outcome p {
+    font-size: 14px;
+  }
+
+  .oakstone-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .oakstone-metrics-grid article {
+    min-height: 232px;
+  }
+
+  .oakstone-insights-grid {
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .oakstone-ai-process {
+    padding: 32px 22px 22px;
+  }
+
+  .oakstone-ai-process h2 {
+    font-size: 24px;
+  }
+
+  .oakstone-ai-process > p {
+    margin: 18px 0 14px;
+    font-size: 16px;
+  }
+
+  .oakstone-ai-process ul {
+    font-size: 14px;
+  }
+}

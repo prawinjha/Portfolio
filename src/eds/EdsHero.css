@@ -1,0 +1,270 @@
+/* Hero — Figma 956:64778 (1440 × 1080, #f8fafc). */
+
+.eds-hero {
+  position: relative;
+  min-height: 1080px;
+  background: var(--ebix-pale);
+}
+
+.eds-hero__inner {
+  position: relative;
+  padding: 149px 0 120px;
+}
+
+/* Frame 10323 — 647 wide, 30px gaps. */
+.eds-hero__copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 647px;
+}
+
+.eds-hero__kicker {
+  color: var(--ebix-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.4px;
+}
+
+.eds-hero__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.eds-hero__logo {
+  display: block;
+  width: 75px;
+  height: 63.2253px;
+}
+
+.eds-hero__title {
+  color: var(--ebix-blue);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.64px;
+}
+
+.eds-hero__intro {
+  color: var(--ebix-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.eds-hero__intro > strong,
+.eds-hero__intro > span {
+  display: block;
+}
+
+.eds-hero__intro > strong {
+  font-weight: 700;
+}
+
+/* Hero architecture strip — 647 × 155, 10px radius, clipped. */
+.eds-hero__strip {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  border-radius: 10px;
+  line-height: normal;
+}
+
+.eds-hero__tile {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  padding: 24px 22px;
+  overflow-wrap: break-word;
+}
+
+.eds-hero__tile-num {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.eds-hero__tile-title {
+  color: var(--ebix-ink);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.eds-hero__tile-text {
+  color: var(--ebix-body);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.eds-hero__tile--core { background: #eaf2ff; }
+.eds-hero__tile--core .eds-hero__tile-num { color: #2563eb; }
+.eds-hero__tile--enterprise { background: #eaf8f3; }
+.eds-hero__tile--enterprise .eds-hero__tile-num { color: #059669; }
+.eds-hero__tile--domains { background: #f3eeff; }
+.eds-hero__tile--domains .eds-hero__tile-num { color: #7c3aed; }
+.eds-hero__tile--products { background: #fff4e8; }
+.eds-hero__tile--products .eds-hero__tile-num { color: #d97706; }
+
+/* UI cards image: x=725, y=149 on the 1440 canvas (571px into the column). */
+.eds-hero__visual {
+  position: absolute;
+  top: 149px;
+  left: 571px;
+  width: 1062px;
+  height: 531px;
+}
+
+.eds-hero__visual > img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Role card — 1132 × 190 at y=737.2, white, 30px padding, 10px radius. */
+.eds-hero__role {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin: 52px 0 0;
+  padding: 30px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.eds-hero__role-item {
+  display: flex;
+  flex: 1 0 0;
+  gap: 15px;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.eds-hero__role-item > img {
+  flex: none;
+  width: 50px;
+  height: 50px;
+}
+
+.eds-hero__role-item > div {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.eds-hero__role dt {
+  color: var(--ebix-ink);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.eds-hero__role dd {
+  margin: 0;
+  color: var(--ebix-body);
+  font-weight: 400;
+}
+
+/* Tablet: image moves under the copy and scales to the column. */
+@media (max-width: 1179px) {
+  .eds-hero {
+    min-height: 0;
+  }
+
+  .eds-hero__inner {
+    padding: 72px 0 80px;
+  }
+
+  .eds-hero__copy {
+    width: min(647px, 100%);
+  }
+
+  .eds-hero__visual {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: auto;
+    margin-top: 48px;
+  }
+
+  .eds-hero__visual > img {
+    height: auto;
+    aspect-ratio: 2 / 1;
+  }
+
+  .eds-hero__role {
+    flex-wrap: wrap;
+    margin-top: 48px;
+    row-gap: 24px;
+  }
+
+  .eds-hero__role-item {
+    flex: 1 1 calc(50% - 10px);
+  }
+}
+
+@media (max-width: 680px) {
+  .eds-hero__inner {
+    padding: 48px 0 56px;
+  }
+
+  .eds-hero__copy,
+  .eds-hero__heading {
+    gap: 22px;
+  }
+
+  .eds-hero__kicker {
+    font-size: 16px;
+  }
+
+  .eds-hero__logo {
+    width: 60px;
+    height: auto;
+  }
+
+  .eds-hero__title {
+    font-size: 26px;
+    letter-spacing: 0.4px;
+  }
+
+  .eds-hero__intro {
+    font-size: 17px;
+  }
+
+  .eds-hero__strip {
+    flex-wrap: wrap;
+  }
+
+  .eds-hero__tile {
+    flex: 1 1 50%;
+    padding: 20px 18px;
+  }
+
+  .eds-hero__visual {
+    margin-top: 36px;
+  }
+
+  .eds-hero__role {
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 36px;
+    padding: 22px 20px;
+  }
+
+  .eds-hero__role-item {
+    flex: none;
+    width: 100%;
+  }
+}

@@ -1,0 +1,6 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lucide/grid-2x2">
+<path d="M0 25C0 11.1929 11.1929 0 25 0V0C38.8071 0 50 11.1929 50 25V25C50 38.8071 38.8071 50 25 50V50C11.1929 50 0 38.8071 0 25V25Z" fill="#EBF5FD"/>
+<path id="Vector" d="M25 16V34M16 25H34M18 16H32C33.1046 16 34 16.8954 34 18V32C34 33.1046 33.1046 34 32 34H18C16.8954 34 16 33.1046 16 32V18C16 16.8954 16.8954 16 18 16Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#046CF4"/>
+</g>
+</svg>

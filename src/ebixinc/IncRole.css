@@ -1,0 +1,203 @@
+/* My Role — Figma group 595:30251 (1132px column, y1180–2017). */
+
+.inc-role {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.inc-role__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.inc-role__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-role__lead {
+  color: var(--ebix-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* What I Did (609:48784). */
+.inc-role__did {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.inc-role__subtitle {
+  color: var(--ebix-blue);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-role__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Cells: 377.33px wide, 20px padding; #e5e7eb rules between columns and rows. */
+.inc-role__item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px;
+  border-color: var(--ebix-line);
+  border-style: solid;
+  border-width: 0;
+}
+
+.inc-role__item:nth-child(-n + 3) {
+  border-bottom-width: 1px;
+}
+
+.inc-role__item:not(:nth-child(3n)) {
+  border-right-width: 1px;
+}
+
+.inc-role__item > img {
+  display: block;
+  flex: none;
+}
+
+.inc-role__item > div {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.inc-role__item h4 {
+  color: var(--ebix-ink);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-role__item p {
+  color: var(--ebix-body);
+  font-weight: 400;
+}
+
+/* The Challenge / My Approach (613:48914): #f8fafc cards, 30px padding, 10px radius. */
+.inc-role__cards {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.inc-role__card {
+  display: flex;
+  flex: 1 0 0;
+  gap: 10px;
+  align-items: flex-start;
+  min-width: 0;
+  padding: 30px;
+  border-radius: 10px;
+  background: var(--ebix-pale);
+}
+
+.inc-role__card > img {
+  display: block;
+  flex: none;
+}
+
+.inc-role__card > div {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+  line-height: 1.5;
+}
+
+.inc-role__card h3 {
+  color: var(--ebix-ink);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-role__card p {
+  min-height: 101px;
+  color: var(--ebix-body);
+  font-size: 16px;
+  font-weight: 400;
+}
+
+@media (max-width: 1179px) {
+  .inc-role__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .inc-role__item,
+  .inc-role__item:nth-child(-n + 3),
+  .inc-role__item:not(:nth-child(3n)) {
+    border-width: 0;
+  }
+
+  .inc-role__item:nth-child(-n + 4) {
+    border-bottom-width: 1px;
+  }
+
+  .inc-role__item:nth-child(odd) {
+    border-right-width: 1px;
+  }
+
+  .inc-role__cards {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .inc-role__card p {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .inc-role__title {
+    font-size: 26px;
+  }
+
+  .inc-role__lead {
+    font-size: 17px;
+  }
+
+  .inc-role__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .inc-role__item:nth-child(odd) {
+    border-right-width: 0;
+  }
+
+  .inc-role__item:not(:last-child) {
+    border-bottom-width: 1px;
+  }
+
+  .inc-role__item {
+    padding: 20px 0;
+  }
+
+  .inc-role__item > img {
+    width: 64px;
+    height: 64px;
+  }
+
+  .inc-role__card {
+    padding: 22px 20px;
+  }
+}

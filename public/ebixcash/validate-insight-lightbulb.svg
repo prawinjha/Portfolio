@@ -1,0 +1,6 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lucide/lightbulb">
+<rect width="60" height="60" rx="30" fill="#F2F6FF"/>
+<path id="Vector" d="M33 32C33.2 31 33.7 30.3 34.5 29.5C35.5 28.6 36 27.3 36 26C36 24.4087 35.3679 22.8826 34.2426 21.7574C33.1174 20.6321 31.5913 20 30 20C28.4087 20 26.8826 20.6321 25.7574 21.7574C24.6321 22.8826 24 24.4087 24 26C24 27 24.2 28.2 25.5 29.5C26.2 30.2 26.8 31 27 32M27 36H33M28 40H32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#6435B5"/>
+</g>
+</svg>

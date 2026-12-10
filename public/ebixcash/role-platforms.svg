@@ -1,0 +1,6 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lucide/tablet-smartphone">
+<rect width="50" height="50" rx="25" fill="#E9F2FE"/>
+<path id="Vector" d="M18 17C18 16.4696 18.2107 15.9609 18.5858 15.5858C18.9609 15.2107 19.4696 15 20 15H32C32.5304 15 33.0391 15.2107 33.4142 15.5858C33.7893 15.9609 34 16.4696 34 17V33C34 33.5304 33.7893 34.0391 33.4142 34.4142C33.0391 34.7893 32.5304 35 32 35H29.6M21 31H21.01M18 21H24C25.1046 21 26 21.8954 26 23V33C26 34.1046 25.1046 35 24 35H18C16.8954 35 16 34.1046 16 33V23C16 21.8954 16.8954 21 18 21Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0B7AD5"/>
+</g>
+</svg>

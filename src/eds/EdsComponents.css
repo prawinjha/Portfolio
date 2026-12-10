@@ -1,0 +1,338 @@
+/* Components & Patterns — Figma frame 956:65051 (1132 × 670). */
+
+.eds-comp {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.eds-comp__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.eds-comp__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.eds-comp__text {
+  color: var(--ebix-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.eds-comp__body {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.eds-comp__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* 956:65058 — three component cards, 20px apart. */
+.eds-comp__cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.eds-comp__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  min-width: 0;
+  padding: 30px;
+  border: 1px solid #dce5f2;
+  border-radius: 20px;
+  background: #fff;
+}
+
+.eds-comp__card-title {
+  color: var(--ebix-ink);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* EDS component typography (Poppins). */
+.eds-comp__demo {
+  font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
+  color: #141414;
+  user-select: none;
+}
+
+/* Buttons — Button / Primary, Secondary, Tertiary (Large, Radius Full). */
+.eds-comp__buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.eds-comp__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 20px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+  white-space: nowrap;
+}
+
+.eds-comp__btn--primary {
+  border-color: #c74412;
+  background: #c74412;
+  color: #fff;
+}
+
+.eds-comp__btn--secondary {
+  border-color: #266dd4;
+  background: #fff;
+  color: #266dd4;
+}
+
+.eds-comp__btn--tertiary {
+  color: #266dd4;
+}
+
+/* Input / Text Field. */
+.eds-comp__input {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.eds-comp__textfield {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.eds-comp__field-label {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.eds-comp__field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 48px;
+  padding: 0 20px;
+  border: 1px solid #707070;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 14px;
+  line-height: 21px;
+  white-space: nowrap;
+}
+
+.eds-comp__states-label {
+  color: var(--ebix-body);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.eds-comp__states {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.eds-comp__field--hover {
+  border-color: #2d80f9;
+}
+
+/* Focus: Focus Ring (4px, outside) under Focus Offset (2px, outside) —
+   2px light offset then 2px blue ring around the 1px border. */
+.eds-comp__field--focus {
+  box-shadow: 0 0 0 2px #eaf2fe, 0 0 0 4px #2d80f9;
+}
+
+.eds-comp__field--disabled {
+  border-color: #ebebeb;
+  background: #ebebeb;
+}
+
+/* Select / Single — open trigger + menu. */
+.eds-comp__select {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.eds-comp__trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 20px;
+  border: 2px solid #2d80f9;
+  border-radius: 8px;
+  background: #fff;
+  color: #707070;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.eds-comp__trigger span {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.eds-comp__trigger img,
+.eds-comp__option img {
+  display: block;
+  flex: none;
+}
+
+.eds-comp__menu {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgb(2 6 23 / 6%), 0 4px 12px rgb(2 6 23 / 12%);
+}
+
+.eds-comp__option {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.eds-comp__option--hover {
+  background: #ebebeb;
+}
+
+.eds-comp__option--focus {
+  font-weight: 600;
+}
+
+.eds-comp__option--focus::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 2px solid #2d80f9;
+}
+
+.eds-comp__option--selected {
+  background: #f4f9ff;
+}
+
+/* 956:65079 — five pattern cards. */
+.eds-comp__patterns {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.eds-comp__pattern {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  min-width: 0;
+  min-height: 135px;
+  padding: 20px 40px;
+  border: 1px solid var(--ebix-line);
+  border-radius: 10px;
+  background: var(--ebix-pale);
+}
+
+.eds-comp__pattern img {
+  display: block;
+  flex: none;
+}
+
+.eds-comp__pattern h3 {
+  color: var(--ebix-ink);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 1179px) {
+  .eds-comp__cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .eds-comp__card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  /* 3 + 2 */
+  .eds-comp__patterns {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .eds-comp__pattern {
+    grid-column: span 2;
+  }
+
+  .eds-comp__pattern:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 680px) {
+  .eds-comp__title {
+    font-size: 24px;
+  }
+
+  .eds-comp__cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .eds-comp__card {
+    padding: 24px 20px;
+  }
+
+  /* 2 + 2 + 1 */
+  .eds-comp__patterns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .eds-comp__pattern,
+  .eds-comp__pattern:nth-child(n + 4) {
+    grid-column: auto;
+    min-height: 0;
+    padding: 20px 12px;
+  }
+
+  .eds-comp__pattern:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .eds-comp__pattern h3 {
+    font-size: 18px;
+  }
+}

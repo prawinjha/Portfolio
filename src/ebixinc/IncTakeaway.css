@@ -1,0 +1,61 @@
+/* The Final Takeaway (Figma frame 595:31575, y 11835–12140). */
+.inc-takeaway {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.inc-takeaway__title {
+  color: var(--ebix-blue);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-takeaway__body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inc-takeaway__lead {
+  color: var(--ebix-ink);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.inc-takeaway__text {
+  color: var(--ebix-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* #f8fafc fill, 6px #0a5cc7 left border, radius 10, 20px padding. */
+.inc-takeaway__quote {
+  margin: 0;
+  padding: 20px;
+  border-left: 6px solid #0a5cc7;
+  border-radius: 10px;
+  background: var(--ebix-pale);
+}
+
+.inc-takeaway__quote p {
+  color: var(--ebix-blue);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+@media (max-width: 680px) {
+  .inc-takeaway__title {
+    font-size: 26px;
+  }
+
+  .inc-takeaway__lead,
+  .inc-takeaway__text,
+  .inc-takeaway__quote p {
+    font-size: 18px;
+  }
+}
