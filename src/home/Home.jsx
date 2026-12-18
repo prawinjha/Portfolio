@@ -5,10 +5,10 @@ import './Home.css'
 // Project colours from the live site, darkened just enough to read as large text.
 const work = [
   { slug: 'oakstone', color: '#d4691c', name: 'Oakstone CME', field: 'Healthcare · Web & mobile', line: 'From MVP to a scalable learning platform for physicians.' },
-  { slug: 'freedom', color: '#2e9466', name: 'Freedom', field: 'Mental health · Mobile', line: 'A counselling experience people can trust from the first tap.' },
+  { slug: 'freedom', color: '#2e9466', name: 'Freedom', field: 'Mental health · Mobile', line: 'A counseling experience people can trust from the first tap.' },
   { slug: 'ebixcash', color: '#6435b5', name: 'EbixCash', field: 'Fintech · Web & mobile', line: 'Payments, travel and finance unified under one brand.' },
   { slug: 'ebix', color: '#2563eb', name: 'Ebix', field: 'Enterprise · Website', line: 'A global enterprise, explained as one connected story.' },
-  { slug: 'eds', color: '#1d4ed8', name: 'Ebix EDS', field: 'Design system', line: 'One shared foundation for every Ebix product.' },
+  { slug: 'eds', color: '#1d4ed8', name: 'Ebix EDS', field: 'Design system', line: 'A shared design system for Ebix products.' },
 ]
 
 const steps = [
@@ -21,10 +21,10 @@ const steps = [
 ]
 
 const metrics = [
-  ['68%', 'more content discovered'],
-  ['42%', 'more courses completed'],
-  ['33%', 'longer sessions'],
-  ['57%', 'more saves to playlist'],
+  ['82', 'components'],
+  ['53', 'usage guidelines'],
+  ['52', 'token collections'],
+  ['6,152', 'component tokens'],
 ]
 
 const YEAR = new Date().getFullYear()
@@ -33,8 +33,15 @@ const prefersReduced = () => window.matchMedia('(prefers-reduced-motion: reduce)
 
 function Media({ slot, className = '' }) {
   const m = media[slot]
+  if (m.src && m.frame) {
+    return (
+      <div className={`ut-media ut-shot ut-shot--${m.frame} ${className}`} style={{ aspectRatio: m.ratio, background: m.bg }}>
+        <img src={m.src} alt={m.alt} loading="lazy" decoding="async" />
+      </div>
+    )
+  }
   if (m.src) {
-    return <img className={`ut-media ${className}`} src={m.src} alt={m.alt} style={{ aspectRatio: m.ratio }} loading="lazy" />
+    return <img className={`ut-media ${className}`} src={m.src} alt={m.alt} style={{ aspectRatio: m.ratio }} loading="lazy" decoding="async" />
   }
   return (
     <div className={`ut-media ut-ph ${className}`} style={{ aspectRatio: m.ratio }} role="img" aria-label={`Placeholder: ${m.alt}`}>
@@ -99,7 +106,7 @@ function Hero() {
           <span className="ut-hero__two" ref={lineTwo}>made clear.</span>
         </h1>
         <p className="ut-hero__lead">
-          Prawin Jha, Product Design Lead at Zinnia. 17 years untangling healthcare, fintech and enterprise products.
+          Prawin Jha, Product Design Lead at Zinnia. Over 17 years designing digital products, from healthcare to fintech and enterprise.
         </p>
         <p className="ut-hero__cue" ref={cue} aria-hidden="true">Scroll to untangle</p>
       </div>
@@ -111,7 +118,7 @@ function Statement() {
   return (
     <section className="ut-statement" aria-label="Approach">
       <p className="ut-statement__text">
-        I start with the problem, not the pixels. Research first, then the simplest structure that works for the people using it <em>and</em> the business paying for it.
+        I start with the problem, not the pixels. Research first, then the simplest structure that works for the people using it <em>and</em> the business behind it.
       </p>
       <Media slot="portrait" className="ut-statement__portrait" />
     </section>
@@ -148,7 +155,7 @@ function Work() {
     <section className="ut-work" id="work" aria-labelledby="work-title">
       <div className="ut-work__head">
         <h2 id="work-title">Selected work</h2>
-        <p>Five products where the hard part was making many things feel like one.</p>
+        <p>Five case studies across healthcare, mental health, fintech and enterprise.</p>
       </div>
       <div className="ut-work__stage" ref={list} onPointerLeave={() => setActive(null)}>
       <ol className="ut-work__list">
@@ -187,9 +194,10 @@ function Featured() {
     <section className="ut-featured" aria-labelledby="featured-title">
       <Media slot="featured" className="ut-featured__image" />
       <div className="ut-featured__copy">
-        <p className="ut-featured__kicker">Oakstone CME, in numbers</p>
-        <h2 id="featured-title">Physicians found more, finished more, and stayed longer.</h2>
-        <a className="ut-arrow-link" href="/projects/oakstone">Read the case study</a>
+        <p className="ut-featured__kicker">Ebix Experience Design System, so far</p>
+        <h2 id="featured-title">One foundation for many experiences.</h2>
+        <p className="ut-featured__lead">Shared tokens, components and patterns for insurance, risk, health, payment, financial and travel products.</p>
+        <a className="ut-arrow-link" href="/projects/eds">Read the case study</a>
       </div>
       <dl className="ut-featured__metrics">
         {metrics.map(([n, label]) => (
@@ -203,19 +211,169 @@ function Featured() {
   )
 }
 
+// One small line drawing per step. Paths draw themselves in when a step is chosen.
+const sketches = [
+  // Understand: the tangle as it arrives
+  [['M40 170 C 70 70 160 60 150 140 C 140 220 70 220 90 170 C 110 110 230 80 240 150 C 250 220 160 240 170 180 C 180 120 300 90 300 160 C 300 220 230 220 240 170 C 250 120 330 130 360 150', 0]],
+  // Identify: the same tangle, one knot circled
+  [
+    ['M40 170 C 70 70 160 60 150 140 C 140 220 70 220 90 170 C 110 110 230 80 240 150 C 250 220 160 240 170 180 C 180 120 300 90 300 160 C 300 220 230 220 240 170 C 250 120 330 130 360 150', 'faint'],
+    ['M205 165 m -48 0 a 48 48 0 1 0 96 0 a 48 48 0 1 0 -96 0', 'accent'],
+  ],
+  // Define: a structure
+  [
+    ['M170 50 h60 v40 h-60 Z', 0],
+    ['M200 90 V130 M90 130 H310 M90 130 V160 M200 130 V160 M310 130 V160', 0],
+    ['M60 160 h60 v40 h-60 Z M170 160 h60 v40 h-60 Z', 0],
+    ['M280 160 h60 v40 h-60 Z', 'accent'],
+    ['M90 200 V230 M75 230 h30 M200 200 V230 M185 230 h30', 0],
+  ],
+  // Ideate: many directions, one chosen
+  [
+    ['M60 150 C 140 150, 180 60, 330 50 M60 150 C 150 150, 200 110, 330 100 M60 150 C 160 150, 220 200, 330 200 M60 150 C 140 150, 190 250, 330 250', 'faint'],
+    ['M60 150 C 150 150, 220 150, 340 150', 'accent'],
+  ],
+  // Design: a screen
+  [
+    ['M80 50 h240 a10 10 0 0 1 10 10 v180 a10 10 0 0 1 -10 10 h-240 a10 10 0 0 1 -10 -10 v-180 a10 10 0 0 1 10 -10 Z', 0],
+    ['M70 82 H330', 0],
+    ['M100 112 h120 M100 136 h180 M100 160 h150', 0],
+    ['M100 196 h90 a12 12 0 0 1 0 24 h-90 a12 12 0 0 1 0 -24 Z', 'accent'],
+  ],
+  // Analyze: measure, then loop back to the start
+  [
+    ['M60 220 V80 M60 220 H340', 0],
+    ['M80 200 L140 170 L200 180 L260 120 L320 100', 0],
+    ['M320 100 C 380 40, 120 20, 70 70', 'accent'],
+    ['M70 70 l4 -18 M70 70 l18 4', 'accent'],
+  ],
+]
+
+function Sketch({ index }) {
+  return (
+    <svg className="ut-steps__sketch" viewBox="0 0 400 300" aria-hidden="true" key={index}>
+      {sketches[index].map(([d, tone], i) => (
+        <path key={i} d={d} pathLength="1" className={tone ? `is-${tone}` : undefined} style={{ '--i': i }} />
+      ))}
+    </svg>
+  )
+}
+
+// Desktop with motion allowed: the section pins and scrolling walks the six stops.
+// Elsewhere (phones, short windows, reduced motion) the stops are chosen by tap.
+const SCROLL_MODE = '(min-width: 900px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)'
+
 function Process() {
+  const [active, setActive] = useState(0)
+  const [scrollMode, setScrollMode] = useState(() => window.matchMedia(SCROLL_MODE).matches)
+  const outer = useRef(null)
+  const tabs = useRef([])
+  const last = steps.length - 1
+
+  useEffect(() => {
+    const mq = window.matchMedia(SCROLL_MODE)
+    const onChange = () => setScrollMode(mq.matches)
+    mq.addEventListener('change', onChange)
+    return () => mq.removeEventListener('change', onChange)
+  }, [])
+
+  useEffect(() => {
+    if (!scrollMode) return undefined
+    let raf = 0
+    const update = () => {
+      raf = 0
+      const r = outer.current.getBoundingClientRect()
+      const range = r.height - window.innerHeight
+      const p = Math.min(1, Math.max(0, -r.top / range))
+      setActive(Math.min(last, Math.floor(p * steps.length)))
+    }
+    const onScroll = () => { if (!raf) raf = requestAnimationFrame(update) }
+    update()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('resize', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+      cancelAnimationFrame(raf)
+    }
+  }, [scrollMode, last])
+
+  // In scroll mode, choosing a stop scrolls to the middle of its stretch.
+  const choose = (i, focus = false) => {
+    if (scrollMode) {
+      const r = outer.current.getBoundingClientRect()
+      const range = r.height - window.innerHeight
+      const top = window.scrollY + r.top + ((i + 0.5) / steps.length) * range
+      window.scrollTo({ top, behavior: 'smooth' })
+    }
+    setActive(i)
+    if (focus) tabs.current[i]?.focus({ preventScroll: true })
+  }
+
+  const onKey = (e) => {
+    const map = { ArrowRight: active + 1, ArrowLeft: active - 1, Home: 0, End: last }
+    if (!(e.key in map)) return
+    e.preventDefault()
+    choose(Math.min(last, Math.max(0, map[e.key])), true)
+  }
+
+  const [title, text, methods] = steps[active]
+  const next = active === last ? 0 : active + 1
+
   return (
     <section className="ut-process" id="process" aria-labelledby="process-title">
-      <h2 id="process-title">One line from question to answer.</h2>
-      <ol className="ut-process__line">
-        {steps.map(([title, text, methods]) => (
-          <li key={title}>
-            <h3>{title}</h3>
-            <p>{text}</p>
-            <p className="ut-process__methods">{methods}</p>
-          </li>
-        ))}
-      </ol>
+      <div className="ut-process__head">
+        <h2 id="process-title">One line from question to answer.</h2>
+        <p>{scrollMode
+          ? 'Six stops, and the last one leads back to the first. Keep scrolling to move along the line.'
+          : 'Six stops, and the last one leads back to the first. Choose a step to see what happens there.'}</p>
+      </div>
+
+      <div
+        ref={outer}
+        className={`ut-steps${scrollMode ? ' is-scroll' : ''}`}
+        style={{ '--p': active / steps.length, '--n': steps.length }}
+      >
+        <div className="ut-steps__pin">
+          <div className="ut-steps__railwrap">
+            <div className="ut-steps__track" aria-hidden="true"><span /></div>
+            <div className="ut-steps__rail" role="tablist" aria-label="Design process" onKeyDown={onKey}>
+              {steps.map(([name], i) => (
+                <button
+                  key={name}
+                  ref={(el) => { tabs.current[i] = el }}
+                  type="button"
+                  role="tab"
+                  id={`step-tab-${i}`}
+                  aria-selected={i === active}
+                  aria-controls="step-panel"
+                  tabIndex={i === active ? 0 : -1}
+                  className={`ut-steps__stop${i < active ? ' is-done' : ''}${i === active ? ' is-active' : ''}`}
+                  onClick={() => choose(i)}
+                >
+                  <span className="ut-steps__dot" />
+                  <span className="ut-steps__name">{name}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="ut-steps__panel" id="step-panel" role="tabpanel" aria-labelledby={`step-tab-${active}`}>
+            <div className="ut-steps__copy" key={active}>
+              <h3>{title}</h3>
+              <p>{text}</p>
+              <ul className="ut-steps__methods" aria-label="Methods">
+                {methods.split(' · ').map((m) => <li key={m}>{m}</li>)}
+              </ul>
+              <button type="button" className="ut-steps__next" onClick={() => choose(next, true)}>
+                {active === last ? 'Back to the start' : `Next: ${steps[next][0]}`}
+                <span aria-hidden="true">{active === last ? ' ↺' : scrollMode ? ' ↓' : ' →'}</span>
+              </button>
+            </div>
+            <Sketch index={active} />
+          </div>
+        </div>
+      </div>
     </section>
   )
 }
@@ -238,7 +396,6 @@ function Partner() {
 function About() {
   return (
     <section className="ut-about" id="about" aria-labelledby="about-title">
-      <Media slot="aboutWide" className="ut-about__image" />
       <div className="ut-about__body">
         <h2 id="about-title">Prawin Jha</h2>
         <p className="ut-about__role">Product Design Lead at Zinnia</p>
@@ -248,7 +405,7 @@ function About() {
       <dl className="ut-about__skills">
         <div><dt>Research & strategy</dt><dd>UX research, interviews, journey mapping, information architecture</dd></div>
         <div><dt>Experience design</dt><dd>Interaction and UI design, prototyping, design systems, accessibility</dd></div>
-        <div><dt>Leadership</dt><dd>Product strategy, cross-functional collaboration, mentoring</dd></div>
+        <div><dt>Leadership</dt><dd>Product strategy, cross-functional collaboration, design mentoring</dd></div>
         <div><dt>Tools</dt><dd>Figma, FigJam, Adobe CC, Miro, Jira, Azure DevOps, VS Code, React</dd></div>
       </dl>
     </section>

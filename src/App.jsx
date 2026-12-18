@@ -204,7 +204,7 @@ function App() {
   useEffect(() => {
     document.title = project
       ? `${project.name} — Prawin Jha`
-      : 'Prawin Jha — Product Designer'
+      : 'Prawin Jha — Product Design Lead'
   }, [project])
 
   useMotion(path)
