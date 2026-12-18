@@ -2,11 +2,11 @@ import { useEffect } from 'react'
 import { ArrowUpRight } from 'lucide-react'
 import './App.css'
 import { useMotion } from './motion'
-import FreedomCaseStudy from './FreedomCaseStudy'
-import OakstoneCaseStudy from './OakstoneCaseStudy'
-import EbixCashCaseStudy from './EbixCashCaseStudy'
-import EbixIncCaseStudy from './EbixIncCaseStudy'
-import EdsCaseStudy from './EdsCaseStudy'
+import FreedomCase from './case/FreedomCase'
+import OakstoneCase from './case/OakstoneCase'
+import EbixCashCase from './case/EbixCashCase'
+import EbixCase from './case/EbixCase'
+import EdsCase from './case/EdsCase'
 import { projects } from './projects'
 import Home from './home/Home'
 
@@ -214,15 +214,15 @@ function App() {
       <div className="scroll-progress" aria-hidden="true" />
       {project
         ? project.slug === 'oakstone'
-          ? <OakstoneCaseStudy project={project} />
+          ? <OakstoneCase project={project} />
           : project.slug === 'freedom'
-            ? <FreedomCaseStudy />
+            ? <FreedomCase project={project} />
             : project.slug === 'ebixcash'
-              ? <EbixCashCaseStudy />
+              ? <EbixCashCase project={project} />
               : project.slug === 'ebix'
-                ? <EbixIncCaseStudy />
+                ? <EbixCase project={project} />
                 : project.slug === 'eds'
-                  ? <EdsCaseStudy />
+                  ? <EdsCase project={project} />
                   : <ProjectPage project={project} />
         : <Home />}
     </>

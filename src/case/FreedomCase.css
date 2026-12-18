@@ -1,0 +1,126 @@
+/* Freedom case study: only what Case.css doesn't already cover. Every rule sits under .cs-freedom. */
+
+.cs-freedom h4 { margin: 0; }
+.cs-freedom .fr-gap { margin-top: clamp(56px, 7vw, 104px); }
+.cs-freedom .fr-gap-sm { margin-top: 40px; }
+.cs-freedom .fr-strong { color: var(--ink); font-weight: 700; }
+
+/* Hero: the four ways to get support */
+.cs-freedom .fr-modes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 24px; max-width: 760px; margin-top: clamp(28px, 3vw, 40px); }
+.cs-freedom .fr-modes div { padding-top: 12px; border-top: 1.5px solid color-mix(in srgb, var(--ink) 14%, transparent); }
+.cs-freedom .fr-modes dt { font-family: var(--display); font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+.cs-freedom .fr-modes dd { margin: 2px 0 0; font-size: 15px; color: var(--ink-soft); }
+
+/* Three (or six) short title + line pairs */
+.cs-freedom .fr-trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 24px; }
+.cs-freedom .fr-trio div { padding-top: 16px; border-top: 1.5px solid color-mix(in srgb, var(--ink) 14%, transparent); }
+.cs-freedom .fr-trio dt { font-family: var(--display); font-size: clamp(21px, 1.9vw, 28px); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
+.cs-freedom .fr-trio dd { margin: 8px 0 0; font-size: 17px; color: var(--ink-soft); }
+
+/* Identify: dark stage, like the home page's dark band */
+.cs-freedom .fr-dark { color: var(--on-dark); background: var(--dark); }
+.cs-freedom .fr-dark .cs-stage__n { color: var(--accent-on-dark); }
+.cs-freedom .fr-dark .cs-stage__intro { color: color-mix(in srgb, var(--on-dark) 75%, transparent); }
+.cs-freedom .fr-challenges { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
+.cs-freedom .fr-challenges > h3 { grid-column: 1 / span 4; align-self: start; position: sticky; top: 48px; font-size: 15px; font-weight: 700; letter-spacing: 0; color: color-mix(in srgb, var(--on-dark) 70%, transparent); }
+.cs-freedom .fr-challenges h4 { font-size: clamp(24px, 2.2vw, 34px); font-weight: 700; line-height: 1.1; }
+
+/* Personas */
+.cs-freedom .fr-personas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.cs-freedom .fr-personas > li { display: grid; align-content: start; gap: 24px; padding: clamp(24px, 2.4vw, 36px); border-radius: 24px; background: var(--bg); }
+.cs-freedom .fr-personas__who { display: flex; align-items: center; gap: 16px; }
+.cs-freedom .fr-personas__who img { width: 64px; height: 64px; flex: none; border-radius: 50%; object-fit: cover; }
+.cs-freedom .fr-personas__name { font-family: var(--display); font-size: clamp(24px, 2.2vw, 32px); font-weight: var(--dw); line-height: 1; letter-spacing: -0.02em; }
+.cs-freedom .fr-personas__role { margin-top: 4px; color: var(--accent); font-weight: 600; }
+.cs-freedom .fr-personas dl { display: grid; gap: 16px; padding-top: 20px; border-top: 1.5px solid color-mix(in srgb, var(--ink) 12%, transparent); }
+.cs-freedom .fr-personas dt { font-size: 14px; font-weight: 700; }
+.cs-freedom .fr-personas dd { margin: 4px 0 0; color: var(--ink-soft); font-size: 16px; }
+
+/* Journey: four stages, every cell a short list */
+.cs-freedom .fr-journey__lead { max-width: 36em; margin: -4px 0 24px; color: var(--ink-soft); font-size: 18px; }
+.cs-freedom .fr-journey thead th span { display: block; margin-top: 4px; font-family: var(--body, inherit); font-size: 14px; font-weight: 500; letter-spacing: 0; color: var(--ink-soft); }
+.cs-freedom .fr-journey td li { position: relative; padding: 3px 0 3px 14px; }
+.cs-freedom .fr-journey td li::before { content: ''; position: absolute; left: 0; top: 0.85em; width: 6px; height: 2px; background: currentColor; opacity: 0.6; }
+
+/* Ideate */
+.cs-freedom .fr-approach { max-width: 900px; }
+.cs-freedom .fr-block { margin-top: clamp(72px, 9vw, 128px); }
+.cs-freedom .fr-block__title { font-size: clamp(32px, 3.4vw, 56px); font-weight: var(--dw); line-height: 0.96; }
+.cs-freedom .fr-block__lead { max-width: 36em; margin-top: 16px; color: var(--ink-soft); font-size: 18px; }
+.cs-freedom .fr-block__title + .fr-phones, .cs-freedom .fr-block__lead + .fr-phones { margin-top: clamp(32px, 4vw, 56px); }
+
+/* Many phone reels: four to a row on wide screens */
+.cs-freedom .fr-phones { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: none; row-gap: clamp(40px, 4vw, 64px); }
+
+/* Principles and continuous improvement reuse the outcome layout */
+.cs-freedom .fr-principles, .cs-freedom .fr-loop { grid-column: 6 / -1; }
+.cs-freedom .fr-principles div { padding: 16px 0; border-top: 1.5px solid color-mix(in srgb, var(--ink) 12%, transparent); }
+.cs-freedom .fr-principles div:last-child { border-bottom: 1.5px solid color-mix(in srgb, var(--ink) 12%, transparent); }
+.cs-freedom .fr-principles dt { font-family: var(--display); font-size: clamp(19px, 1.7vw, 24px); font-weight: 700; letter-spacing: -0.01em; }
+.cs-freedom .fr-principles dd { margin: 4px 0 0; color: var(--ink-soft); font-size: 17px; }
+
+/* Handoff */
+.cs-freedom .fr-handoff { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 48px 24px; }
+.cs-freedom .fr-handoff > :first-child { grid-column: 1 / span 6; }
+.cs-freedom .fr-handoff > :last-child { grid-column: 8 / -1; }
+.cs-freedom .fr-handoff__lead { font-family: var(--display); font-size: clamp(22px, 2.2vw, 32px); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; }
+.cs-freedom .fr-handoff__img { margin: 32px 0 0; padding: clamp(16px, 3vw, 40px); border-radius: 24px; background: #fff; }
+.cs-freedom .fr-handoff__img img { display: block; width: 100%; height: auto; }
+.cs-freedom .fr-steps { counter-reset: s; }
+.cs-freedom .fr-steps li { counter-increment: s; display: grid; grid-template-columns: 2.2em 1fr; padding: 18px 0; border-top: 1.5px solid color-mix(in srgb, var(--ink) 12%, transparent); }
+.cs-freedom .fr-steps li:last-child { border-bottom: 1.5px solid color-mix(in srgb, var(--ink) 12%, transparent); }
+.cs-freedom .fr-steps li::before { content: counter(s); grid-row: span 2; color: var(--accent); font-family: var(--display); font-size: clamp(20px, 1.8vw, 26px); font-weight: 700; }
+.cs-freedom .fr-steps h4 { font-size: clamp(20px, 1.8vw, 26px); font-weight: 700; line-height: 1.2; }
+.cs-freedom .fr-steps p { margin-top: 4px; color: var(--ink-soft); font-size: 17px; }
+
+/* Success metrics: targets, in the accent like Oakstone's results */
+.cs-freedom .fr-targets { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 48px 24px; }
+.cs-freedom .fr-targets > li { padding-top: 18px; border-top: 1.5px solid var(--ink); }
+.cs-freedom .fr-targets h3 { font-size: clamp(22px, 2vw, 28px); font-weight: 700; }
+.cs-freedom .fr-targets__desc { min-height: 3em; margin-top: 6px; color: var(--ink-soft); font-size: 16px; }
+.cs-freedom .fr-targets__label { margin-top: 24px; font-size: 14px; font-weight: 700; color: var(--ink-soft); }
+.cs-freedom .fr-targets__value { margin-top: 4px; color: var(--accent); font-family: var(--display); font-size: clamp(48px, 5vw, 84px); font-weight: var(--dw); line-height: 0.9; letter-spacing: -0.025em; }
+.cs-freedom .fr-targets__detail { margin-top: 8px; font-size: 15px; font-weight: 600; }
+.cs-freedom .fr-targets h4 { margin-top: 24px; font-size: 14px; font-weight: 700; letter-spacing: 0; color: var(--ink-soft); }
+.cs-freedom .fr-targets h4 + ul li { padding: 4px 0; font-size: 15px; }
+
+.cs-freedom .fr-loop > p { font-family: var(--display); font-size: clamp(20px, 1.9vw, 28px); font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
+.cs-freedom .fr-loop ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 32px; }
+.cs-freedom .fr-loop li { display: grid; gap: 4px; padding-top: 14px; border-top: 1.5px solid color-mix(in srgb, var(--ink) 14%, transparent); }
+.cs-freedom .fr-loop strong { font-family: var(--display); font-size: 20px; font-weight: 700; }
+.cs-freedom .fr-loop span { color: var(--ink-soft); font-size: 15px; }
+
+/* The final story: one big line */
+.cs-freedom .fr-story { padding: clamp(96px, 12vw, 180px) var(--pad); background: var(--accent-tint); }
+.cs-freedom .fr-story h2 { font-size: 15px; font-weight: 700; letter-spacing: 0; color: var(--accent); }
+.cs-freedom .fr-story p { max-width: 20em; margin-top: 20px; font-family: var(--display); font-size: clamp(32px, 4.4vw, 72px); font-weight: var(--dw); line-height: 1.02; letter-spacing: -0.03em; text-wrap: balance; }
+
+/* AI: four tools */
+.cs-freedom .fr-ai__sub { grid-column: 1 / -1; margin-top: clamp(16px, 3vw, 40px); font-size: 15px; font-weight: 700; letter-spacing: 0; color: color-mix(in srgb, var(--on-dark) 70%, transparent); }
+.cs-freedom .fr-ai dl { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 0; }
+
+@media (max-width: 1024px) {
+  .cs-freedom .fr-challenges > h3, .cs-freedom .fr-challenges .cs-challenge__list { grid-column: 1 / -1; }
+  .cs-freedom .fr-personas { grid-template-columns: 1fr 1fr; }
+  .cs-freedom .fr-phones { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cs-freedom .fr-principles, .cs-freedom .fr-loop { grid-column: 1 / -1; }
+  .cs-freedom .fr-handoff > :first-child, .cs-freedom .fr-handoff > :last-child { grid-column: 1 / -1; }
+  .cs-freedom .fr-handoff__img { max-width: 640px; }
+  .cs-freedom .fr-targets { grid-template-columns: 1fr 1fr; }
+  .cs-freedom .fr-ai dl { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 680px) {
+  .cs-freedom .fr-modes { grid-template-columns: 1fr 1fr; }
+  .cs-freedom .fr-journey { min-width: 760px; }
+  .cs-freedom .fr-journey thead td, .cs-freedom .fr-journey tbody th { width: 7.5em; }
+  .cs-freedom .fr-trio { grid-template-columns: 1fr; gap: 24px; }
+  .cs-freedom .fr-personas { grid-template-columns: 1fr; }
+  .cs-freedom .fr-personas > li { margin-inline: calc(-1 * var(--pad) + 8px); }
+  /* Rows of phones swipe sideways, as on Oakstone */
+  .cs-freedom .fr-phones { display: flex; }
+  .cs-freedom .fr-targets { grid-template-columns: 1fr; gap: 40px; }
+  .cs-freedom .fr-targets__desc { min-height: 0; }
+  .cs-freedom .fr-loop ol { grid-template-columns: 1fr 1fr; }
+  .cs-freedom .fr-ai dl { grid-template-columns: 1fr; }
+}
