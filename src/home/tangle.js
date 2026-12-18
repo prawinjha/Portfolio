@@ -15,7 +15,8 @@ import {
 // One black thread. At progress 0 it is a dense tangle; at 1 it is a straight line
 // running edge to edge. It unravels from the left, like a thread being pulled.
 
-const POINTS = 520
+// Fewer points on phones: the tube is rebuilt every frame while it moves
+const POINTS = typeof window !== 'undefined' && window.innerWidth < 700 ? 340 : 520
 const TAU = Math.PI * 2
 
 const smooth = (a, b, x) => {
@@ -113,7 +114,7 @@ export function mountTangle(canvas, { getProgress, reduced }) {
     }
 
     const old = mesh.geometry
-    mesh.geometry = new TubeGeometry(new CatmullRomCurve3(points), POINTS * 2, radius, 10, false)
+    mesh.geometry = new TubeGeometry(new CatmullRomCurve3(points), POINTS * 2, radius, POINTS < 500 ? 8 : 10, false)
     old?.dispose()
   }
 
@@ -125,13 +126,15 @@ export function mountTangle(canvas, { getProgress, reduced }) {
     const progress = getProgress()
     const color = getComputedStyle(canvas).getPropertyValue('--knot').trim() || '#141414'
     if (color !== knotColor) { knotColor = color; material.color.set(color); lastKey = '' }
-    const key = `${progress.toFixed(3)}|${reduced ? 'r' : Math.round(time / 16)}`
+    // Once the thread is straight nothing moves, so stop rebuilding it
+    const done = progress >= 0.999
+    const key = done ? 'done' : `${progress.toFixed(3)}|${reduced ? 'r' : Math.round(time / 16)}`
     if (key !== lastKey) {
       lastKey = key
       build(progress, time)
       renderer.render(scene, camera)
     }
-    if (!reduced) frame = requestAnimationFrame(render)
+    if (!reduced && !done) frame = requestAnimationFrame(render)
   }
 
   const onPointer = (e) => {
@@ -151,7 +154,7 @@ export function mountTangle(canvas, { getProgress, reduced }) {
   })
   ro.observe(canvas.parentElement)
 
-  const onScroll = () => { if (reduced && !frame) frame = requestAnimationFrame(render) }
+  const onScroll = () => { if (!frame) frame = requestAnimationFrame(render) }
   window.addEventListener('pointermove', onPointer, { passive: true })
   window.addEventListener('scroll', onScroll, { passive: true })
 

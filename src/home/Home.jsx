@@ -29,6 +29,10 @@ const metrics = [
 
 const YEAR = new Date().getFullYear()
 
+// Phones and touch tablets: no scroll pinning (it is unreliable with mobile browser bars)
+const AUTO_HERO = '(max-width: 680px), (hover: none) and (pointer: coarse)'
+const NAV = [['Work', '#work'], ['Process', '#process'], ['About', '#about'], ['Contact', '#contact']]
+
 const prefersReduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 function Media({ slot, className = '' }) {
@@ -50,6 +54,74 @@ function Media({ slot, className = '' }) {
   )
 }
 
+function MobileMenu() {
+  const [open, setOpen] = useState(false)
+  const wrap = useRef(null)
+  const btn = useRef(null)
+  const panel = useRef(null)
+
+  useEffect(() => {
+    if (!open) return undefined
+    const others = [...wrap.current.parentElement.children].filter((c) => c !== wrap.current)
+    others.forEach((c) => { c.inert = true })
+    document.documentElement.classList.add('ut-menu-open')
+    panel.current.querySelector('a').focus({ preventScroll: true })
+    const onKey = (e) => { if (e.key === 'Escape') setOpen(false) }
+    const wide = window.matchMedia('(min-width: 681px)')
+    const onWide = () => { if (wide.matches) setOpen(false) }
+    window.addEventListener('keydown', onKey)
+    wide.addEventListener('change', onWide)
+    const button = btn.current
+    return () => {
+      others.forEach((c) => { c.inert = false })
+      document.documentElement.classList.remove('ut-menu-open')
+      window.removeEventListener('keydown', onKey)
+      wide.removeEventListener('change', onWide)
+      button.focus({ preventScroll: true })
+    }
+  }, [open])
+
+  // Close first so the page can scroll again, then go to the section
+  const go = (e, href) => {
+    e.preventDefault()
+    setOpen(false)
+    requestAnimationFrame(() => {
+      document.querySelector(href)?.scrollIntoView()
+      history.replaceState(null, '', href)
+    })
+  }
+
+  return (
+    <div className="ut-menuwrap" ref={wrap}>
+      <button
+        ref={btn}
+        className={`ut-menubtn${open ? ' is-open' : ''}`}
+        type="button"
+        aria-expanded={open}
+        aria-controls="ut-menu"
+        aria-label={open ? 'Close menu' : 'Open menu'}
+        onClick={() => setOpen((o) => !o)}
+      >
+        <span /><span />
+      </button>
+      <div className={`ut-menu${open ? ' is-open' : ''}`} id="ut-menu" ref={panel}>
+        <p className="ut-menu__name">Prawin Jha</p>
+        <nav aria-label="Menu">
+          <ol>
+            {NAV.map(([label, href], i) => (
+              <li key={href} style={{ '--i': i }}><a href={href} onClick={(e) => go(e, href)}>{label}</a></li>
+            ))}
+          </ol>
+        </nav>
+        <div className="ut-menu__foot">
+          <a href="mailto:prawinjha@gmail.com">prawinjha@gmail.com</a>
+          <a href="https://www.linkedin.com/in/prawinjha/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 function Hero() {
   const wrap = useRef(null)
   const canvas = useRef(null)
@@ -57,22 +129,37 @@ function Hero() {
   const cue = useRef(null)
   const progress = useRef(0)
   const [reduced] = useState(prefersReduced)
+  // Phones: the knot untangles by itself after load instead of being pinned to scroll
+  const [auto] = useState(() => window.matchMedia(AUTO_HERO).matches)
 
   useEffect(() => {
     const el = wrap.current
+    const paint = (p) => {
+      progress.current = p
+      if (reduced) return
+      const show = Math.min(Math.max((p - 0.55) / 0.3, 0), 1)
+      lineTwo.current.style.opacity = String(show)
+      lineTwo.current.style.transform = `translateY(${(1 - show) * 40}px)`
+      cue.current.style.opacity = String(1 - Math.min(p * 4, 1))
+    }
     const update = () => {
+      if (auto) return
       const r = el.getBoundingClientRect()
       const travel = r.height - window.innerHeight
-      const p = travel > 0 ? Math.min(Math.max(-r.top / travel, 0), 1) : 0
-      progress.current = p
-      if (!reduced) {
-        const show = Math.min(Math.max((p - 0.55) / 0.3, 0), 1)
-        lineTwo.current.style.opacity = String(show)
-        lineTwo.current.style.transform = `translateY(${(1 - show) * 40}px)`
-        cue.current.style.opacity = String(1 - Math.min(p * 4, 1))
-      }
+      paint(travel > 0 ? Math.min(Math.max(-r.top / travel, 0), 1) : 0)
     }
-    update()
+    let tick = 0
+    if (auto && !reduced) {
+      const start = performance.now() + 700
+      const step = (now) => {
+        const t = Math.min(Math.max((now - start) / 2600, 0), 1)
+        paint(t)
+        tick = t < 1 ? requestAnimationFrame(step) : 0
+      }
+      tick = requestAnimationFrame(step)
+    } else {
+      update()
+    }
     window.addEventListener('scroll', update, { passive: true })
     window.addEventListener('resize', update)
     let stop = () => {}
@@ -82,23 +169,21 @@ function Hero() {
     })
     return () => {
       cancelled = true
+      cancelAnimationFrame(tick)
       window.removeEventListener('scroll', update)
       window.removeEventListener('resize', update)
       stop()
     }
-  }, [reduced])
+  }, [reduced, auto])
 
   return (
-    <section className={`ut-hero${reduced ? ' is-reduced' : ''}`} ref={wrap} aria-label="Introduction">
+    <section className={`ut-hero${reduced ? ' is-reduced' : ''}${auto ? ' is-auto' : ''}`} ref={wrap} aria-label="Introduction">
       <div className="ut-hero__stage">
         <canvas className="ut-hero__canvas" ref={canvas} aria-hidden="true" />
         <header className="ut-bar">
           <a className="ut-bar__name" href="/">Prawin Jha</a>
           <nav aria-label="Main navigation">
-            <a href="#work">Work</a>
-            <a href="#process">Process</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
+            {NAV.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
           </nav>
         </header>
         <h1 className="ut-hero__title">
@@ -261,7 +346,7 @@ function Sketch({ index }) {
 
 // Desktop with motion allowed: the section pins and scrolling walks the six stops.
 // Elsewhere (phones, short windows, reduced motion) the stops are chosen by tap.
-const SCROLL_MODE = '(min-width: 900px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)'
+const SCROLL_MODE = '(min-width: 900px) and (min-height: 640px) and (hover: hover) and (prefers-reduced-motion: no-preference)'
 
 function Process() {
   const [active, setActive] = useState(0)
@@ -435,6 +520,7 @@ export default function Home() {
 
   return (
     <main className="ut" id="home">
+      <MobileMenu />
       <Hero />
       <Statement />
       <Work />
