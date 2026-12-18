@@ -95,7 +95,7 @@ export default function OakstoneCase({ project }) {
         <p className="cs-kicker"><a href="/#work">Selected work</a><span aria-hidden="true">/</span>Oakstone CME · Healthcare · Web & mobile</p>
         <h1 id="cs-title">{project.title}</h1>
         <p className="cs-hero__intro">{project.intro}</p>
-        <Shot slot="oakstone" className="cs-hero__shot" />
+        <Shot slot="oakstone" className="cs-hero__shot" eager />
       </section>
 
       <section className="cs-glance" aria-labelledby="glance-title">
@@ -291,11 +291,11 @@ export default function OakstoneCase({ project }) {
           Based on user insights, I explored multiple solutions through low-fidelity wireframes to address key pain points and improve the overall learning experience.
         </StageHead>
         <div className="cs-reels">
-          <Reel kind="desktop" src="/oakstone-wireframe-stage.png" alt="Low-fidelity desktop web-app wireframes for Oakstone CME" caption="Low-fidelity wireframes · Web app (desktop)" />
+          <Reel kind="desktop" src="/oakstone-wireframe-stage.webp" alt="Low-fidelity desktop web-app wireframes for Oakstone CME" caption="Low-fidelity wireframes · Web app (desktop)" />
           <div className="cs-reels__phones">
-            <Reel kind="phone" src="/oakstone-wireframes-a.png" alt="Low-fidelity Oakstone mobile and tablet wireframes" caption="Mobile" />
-            <Reel kind="phone" src="/oakstone-wireframes-b.png" alt="Additional Oakstone course and video wireframes" caption="Courses and video" />
-            <Reel kind="phone" src="/oakstone-wireframes-c.png" alt="Additional Oakstone app wireframes" caption="App" />
+            <Reel kind="phone" src="/oakstone-wireframes-a.webp" alt="Low-fidelity Oakstone mobile and tablet wireframes" caption="Mobile" />
+            <Reel kind="phone" src="/oakstone-wireframes-b.webp" alt="Additional Oakstone course and video wireframes" caption="Courses and video" />
+            <Reel kind="phone" src="/oakstone-wireframes-c.webp" alt="Additional Oakstone app wireframes" caption="App" />
           </div>
         </div>
       </section>
@@ -306,11 +306,11 @@ export default function OakstoneCase({ project }) {
           I applied the visual language, components, and interactions to bring the experience to life.
         </StageHead>
         <div className="cs-reels">
-          <Reel kind="desktop" src="/oakstone-final-design-stage.png" alt="High-fidelity desktop Oakstone CME web-app screens" caption="High-fidelity design · Web app (desktop)" />
+          <Reel kind="desktop" src="/oakstone-final-design-stage.webp" alt="High-fidelity desktop Oakstone CME web-app screens" caption="High-fidelity design · Web app (desktop)" />
           <div className="cs-reels__phones">
-            <Reel kind="phone" src="/oakstone-final-screens-a.png" alt="Oakstone mobile experience screens" caption="Web app (mobile)" />
-            <Reel kind="phone" src="/oakstone-final-screens-b.png" alt="Oakstone mobile course and video screens" caption="Mobile app" />
-            <Reel kind="phone" src="/oakstone-final-screens-c.png" alt="Oakstone mobile learning and profile screens" caption="Playlist and player" />
+            <Reel kind="phone" src="/oakstone-final-screens-a.webp" alt="Oakstone mobile experience screens" caption="Web app (mobile)" />
+            <Reel kind="phone" src="/oakstone-final-screens-b.webp" alt="Oakstone mobile course and video screens" caption="Mobile app" />
+            <Reel kind="phone" src="/oakstone-final-screens-c.webp" alt="Oakstone mobile learning and profile screens" caption="Playlist and player" />
           </div>
         </div>
         <div className="cs-outcome">

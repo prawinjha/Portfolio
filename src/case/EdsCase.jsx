@@ -178,7 +178,7 @@ export default function EdsCase({ project }) {
           <p className="cs-hero__intro">
             <strong className="eds-strong">One system for clear, consistent experiences</strong> — from shared foundations to industry-ready domain components. A scalable design foundation bringing together principles, tokens, reusable components, enterprise patterns and governance, while respecting the needs of individual domains.
           </p>
-          <Shot slot="eds" className="cs-hero__shot" />
+          <Shot slot="eds" className="cs-hero__shot" eager />
         </section>
 
         <section className="cs-glance" aria-labelledby="glance-title">
@@ -292,7 +292,7 @@ export default function EdsCase({ project }) {
           <div className="eds-reel">
             <Reel
               kind="desktop"
-              src="/eds/case-tokens.jpg"
+              src="/eds/case-tokens.webp"
               alt="EDS Token Architecture page: token flow, collection map, naming, alias relationships, modes and consumption rules"
               caption="Token architecture · EDS Figma library"
             />
@@ -370,7 +370,7 @@ export default function EdsCase({ project }) {
             </div>
             <Reel
               kind="desktop"
-              src="/eds/case-financial.jpg"
+              src="/eds/case-financial.webp"
               alt="Financial Data usage guidelines: components, inventory, when to use, do and don't, anatomy, writing tips, accessibility, specs and related components"
               caption="Financial Data usage guidelines"
             />
@@ -388,21 +388,21 @@ export default function EdsCase({ project }) {
           <div className="eds-screens">
             <figure>
               <img
-                src="/eds/case-review.jpg"
+                src="/eds/case-review.webp"
                 alt="Data Review Workspace: summary metrics, filter bar with applied filters, saved views, bulk actions for 12 selected rows and a policy data table"
                 loading="lazy"
                 decoding="async"
               />
-              <figcaption><strong>Data Review Workspace.</strong> Monitor a dataset, narrow results, review records and take contextual actions. <a href="/eds/case-review.jpg" target="_blank" rel="noreferrer">Full screen</a></figcaption>
+              <figcaption><strong>Data Review Workspace.</strong> Monitor a dataset, narrow results, review records and take contextual actions. <a href="/eds/case-review.webp" target="_blank" rel="noreferrer">Full screen</a></figcaption>
             </figure>
             <figure>
               <img
-                src="/eds/case-record.jpg"
+                src="/eds/case-record.webp"
                 alt="Record Review: policy details, review summary, audit log and change details comparing previous and current values"
                 loading="lazy"
                 decoding="async"
               />
-              <figcaption><strong>Record Review.</strong> Inspect record details, compare current and previous values, and review the audit history. <a href="/eds/case-record.jpg" target="_blank" rel="noreferrer">Full screen</a></figcaption>
+              <figcaption><strong>Record Review.</strong> Inspect record details, compare current and previous values, and review the audit history. <a href="/eds/case-record.webp" target="_blank" rel="noreferrer">Full screen</a></figcaption>
             </figure>
           </div>
         </section>

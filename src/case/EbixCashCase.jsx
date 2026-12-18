@@ -7,17 +7,17 @@ const A = '/ebixcash/'
 
 // Logo slots keep the old page's crops: several source files carry padding or a second mark.
 const brands = [
-  ['challenge-logo-ebixcash-world-money.png', 'EbixCash World Money', 38, [107.58, 163.27, -3.95, -20.63]],
-  ['challenge-logo-smartclass.png', 'Smartclass', 21],
-  ['challenge-logo-aha-taxis.png', 'AHA Taxis', 13],
-  ['challenge-logo-mercury.png', 'Mercury', 11, [120, 250.29, -10.71, -79.53]],
-  ['challenge-logo-milessoft.png', 'MilesSoft', 11],
-  ['challenge-logo-indus.png', 'Indus', 33, [172.39, 542.47, -36.62, -221.23]],
-  ['challenge-logo-sasti.png', 'Sasti Ticket', 29, [107.58, 130.96, -4.04, -14.72]],
-  ['challenge-logo-via.png', 'Via.com', 38],
-  ['challenge-logo-lawson.png', 'Lawson Travel', 29, [182.72, 100, 0, 0]],
-  ['challenge-logo-routier.png', 'Routier', 16, [306.18, 1081.82, -101.82, -460]],
-  ['challenge-logo-ask-a-doctor.png', 'Ask A Doctor 24x7', 13],
+  ['challenge-logo-ebixcash-world-money.webp', 'EbixCash World Money', 38, [107.58, 163.27, -3.95, -20.63]],
+  ['challenge-logo-smartclass.webp', 'Smartclass', 21],
+  ['challenge-logo-aha-taxis.webp', 'AHA Taxis', 13],
+  ['challenge-logo-mercury.webp', 'Mercury', 11, [120, 250.29, -10.71, -79.53]],
+  ['challenge-logo-milessoft.webp', 'MilesSoft', 11],
+  ['challenge-logo-indus.webp', 'Indus', 33, [172.39, 542.47, -36.62, -221.23]],
+  ['challenge-logo-sasti.webp', 'Sasti Ticket', 29, [107.58, 130.96, -4.04, -14.72]],
+  ['challenge-logo-via.webp', 'Via.com', 38],
+  ['challenge-logo-lawson.webp', 'Lawson Travel', 29, [182.72, 100, 0, 0]],
+  ['challenge-logo-routier.webp', 'Routier', 16, [306.18, 1081.82, -101.82, -460]],
+  ['challenge-logo-ask-a-doctor.webp', 'Ask A Doctor 24x7', 13],
 ]
 
 const unified = ['Money Transfer', 'Flights', 'Hotels', 'Bus Tickets', 'Forex', 'Insurance', 'Bill Payments', 'Recharge', 'Gift Cards', 'Ask a Doctor', 'FASTag', '…and more']
@@ -75,10 +75,10 @@ const ecosystem = ['EbixCash World Money', 'Ebix Smartclass', 'AHA Taxis', 'Merc
 
 // The old page repeated "Operations & support teams" as the Internal User's goal; that row is left out.
 const personas = [
-  { img: 'discover-persona-retail.png', role: 'Retail User', summary: 'Individual using services for personal needs', rows: [['Goals', 'Easy access to multiple services'], ['Needs', 'Simple, trusted and quick experience'], ['Pain points', 'Multiple apps, repeated logins, confusing options']] },
-  { img: 'discover-persona-business.png', role: 'Business User', summary: 'SMEs & businesses using financial services', rows: [['Goals', 'Efficient collections, payouts and financial management'], ['Needs', 'Reliability, insights and control'], ['Pain points', 'Complex processes, scattered reports, limited visibility']] },
-  { img: 'discover-persona-partner.png', role: 'Channel Partner', summary: 'Agents/Partners serving customers', rows: [['Goals', 'Serve customers faster and grow business'], ['Needs', 'Easy tools, quick transactions, real-time status'], ['Pain points', 'Multiple systems, slow processes, inconsistent experience']] },
-  { img: 'discover-persona-internal.png', role: 'Internal User', summary: 'Operations & support teams', rows: [['Needs', 'Unified data, better tools and visibility'], ['Pain points', 'Siloed systems, manual work, context switching']] },
+  { img: 'discover-persona-retail.webp', role: 'Retail User', summary: 'Individual using services for personal needs', rows: [['Goals', 'Easy access to multiple services'], ['Needs', 'Simple, trusted and quick experience'], ['Pain points', 'Multiple apps, repeated logins, confusing options']] },
+  { img: 'discover-persona-business.webp', role: 'Business User', summary: 'SMEs & businesses using financial services', rows: [['Goals', 'Efficient collections, payouts and financial management'], ['Needs', 'Reliability, insights and control'], ['Pain points', 'Complex processes, scattered reports, limited visibility']] },
+  { img: 'discover-persona-partner.webp', role: 'Channel Partner', summary: 'Agents/Partners serving customers', rows: [['Goals', 'Serve customers faster and grow business'], ['Needs', 'Easy tools, quick transactions, real-time status'], ['Pain points', 'Multiple systems, slow processes, inconsistent experience']] },
+  { img: 'discover-persona-internal.webp', role: 'Internal User', summary: 'Operations & support teams', rows: [['Needs', 'Unified data, better tools and visibility'], ['Pain points', 'Siloed systems, manual work, context switching']] },
 ]
 
 const competitors = ['Paytm', 'Google Pay', 'PhonePe', 'MobiKwik']
@@ -123,19 +123,19 @@ const approach = [
 ]
 
 const webScreens = [
-  ['validate-lofi-1.jpg', 'Low-fidelity wireframe of the EbixCash home page', 'Low-fidelity wireframes · Home'],
-  ['validate-lofi-2.jpg', 'Low-fidelity wireframe of an EbixCash inner page', 'Low-fidelity wireframes · Inner page'],
-  ['validate-web-home.jpg', 'Hi-fidelity design of the EbixCash home page', 'Hi-fidelity wireframes (web) · Home'],
-  ['validate-web-business.jpg', 'Hi-fidelity design of the EbixCash for Business page', 'Hi-fidelity wireframes (web) · EbixCash for Business'],
+  ['validate-lofi-1.webp', 'Low-fidelity wireframe of the EbixCash home page', 'Low-fidelity wireframes · Home'],
+  ['validate-lofi-2.webp', 'Low-fidelity wireframe of an EbixCash inner page', 'Low-fidelity wireframes · Inner page'],
+  ['validate-web-home.webp', 'Hi-fidelity design of the EbixCash home page', 'Hi-fidelity wireframes (web) · Home'],
+  ['validate-web-business.webp', 'Hi-fidelity design of the EbixCash for Business page', 'Hi-fidelity wireframes (web) · EbixCash for Business'],
 ]
 
 const mobileScreens = [
-  ['validate-mobile-181.jpg', 'EbixCash app home screen', 'Home'],
-  ['validate-mobile-184.jpg', 'EbixCash app profile and QR screen', 'Profile and QR'],
-  ['validate-mobile-186.jpg', 'Recharge and bill payment screen', 'Recharge and bill payment'],
-  ['validate-mobile-188.jpg', 'Online forex store screen', 'Online forex store'],
-  ['validate-mobile-185.jpg', 'Add money to wallet screen', 'Add money to wallet'],
-  ['validate-mobile-189.jpg', 'Card verification code screen', 'Card verification code'],
+  ['validate-mobile-181.webp', 'EbixCash app home screen', 'Home'],
+  ['validate-mobile-184.webp', 'EbixCash app profile and QR screen', 'Profile and QR'],
+  ['validate-mobile-186.webp', 'Recharge and bill payment screen', 'Recharge and bill payment'],
+  ['validate-mobile-188.webp', 'Online forex store screen', 'Online forex store'],
+  ['validate-mobile-185.webp', 'Add money to wallet screen', 'Add money to wallet'],
+  ['validate-mobile-189.webp', 'Card verification code screen', 'Card verification code'],
 ]
 
 const insights = [
@@ -215,7 +215,7 @@ export default function EbixCashCase({ project }) {
         <p className="cs-kicker"><a href="/#work">Selected work</a><span aria-hidden="true">/</span>EbixCash · Fintech · Web & mobile</p>
         <h1 id="cs-title">{project.title}</h1>
         <p className="cs-hero__intro">{project.intro}</p>
-        <Shot slot="ebixcash" className="cs-hero__shot" />
+        <Shot slot="ebixcash" className="cs-hero__shot" eager />
       </section>
 
       <section className="cs-glance ec-glance" aria-labelledby="glance-title">
@@ -277,7 +277,7 @@ export default function EbixCashCase({ project }) {
           <span className="ec-shift__arrow" aria-hidden="true" />
           <div className="ec-shift__to">
             <h3 className="cs-sub"><span>To</span> One brand, one unified platform</h3>
-            <p className="ec-shift__brand"><img src={`${A}logo.png`} alt="EbixCash" width="212" height="63" loading="lazy" decoding="async" /></p>
+            <p className="ec-shift__brand"><img src={`${A}logo.webp`} alt="EbixCash" width="212" height="63" loading="lazy" decoding="async" /></p>
             <ul className="cs-tags">
               {unified.map((s) => <li key={s}>{s}</li>)}
             </ul>

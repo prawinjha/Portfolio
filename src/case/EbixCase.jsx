@@ -111,7 +111,7 @@ export default function EbixCase({ project }) {
         <p className="cs-kicker"><a href="/#work">Selected work</a><span aria-hidden="true">/</span>Ebix · Enterprise · Website</p>
         <h1 id="cs-title">{project.title}</h1>
         <p className="cs-hero__intro">{project.intro}</p>
-        <Shot slot="ebix" className="cs-hero__shot" />
+        <Shot slot="ebix" className="cs-hero__shot" eager />
       </section>
 
       <section className="cs-glance" aria-labelledby="glance-title">
@@ -253,7 +253,7 @@ export default function EbixCase({ project }) {
               ))}
             </dl>
           </div>
-          <Reel kind="desktop" src={`${A}homepage-screen.jpg`} alt="Redesigned Ebix homepage, full length" caption="Redesigned homepage" />
+          <Reel kind="desktop" src={`${A}homepage-screen.webp`} alt="Redesigned Ebix homepage, full length" caption="Redesigned homepage" />
         </div>
       </section>
 
@@ -279,7 +279,7 @@ export default function EbixCase({ project }) {
             {pages.map((id) => (
               <figure className="cs-reel eb-page" key={id}>
                 <div className="cs-reel__frame" data-reel="">
-                  <img src={`${A}responsive-shot-${id}.jpg`} width="720" alt="A page design from the redesigned Ebix website" loading="lazy" decoding="async" />
+                  <img src={`${A}responsive-shot-${id}.webp`} width="720" alt="A page design from the redesigned Ebix website" loading="lazy" decoding="async" />
                 </div>
               </figure>
             ))}

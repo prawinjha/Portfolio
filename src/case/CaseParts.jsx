@@ -19,11 +19,11 @@ const FIELDS = {
 const prefersReduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 // A project screen shown whole on its soft tint, the same image as on the home page
-export function Shot({ slot, className = '' }) {
+export function Shot({ slot, className = '', eager = false }) {
   const m = media[slot]
   return (
     <div className={`cs-shot cs-shot--${m.frame} ${className}`} style={{ background: m.bg }}>
-      <img src={m.src} alt={m.alt} loading="lazy" decoding="async" />
+      <img src={m.src} alt={m.alt} loading={eager ? 'eager' : 'lazy'} fetchPriority={eager ? 'high' : 'auto'} decoding="async" />
     </div>
   )
 }

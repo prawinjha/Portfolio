@@ -61,9 +61,9 @@ const research = [
 ]
 
 const personas = [
-  { name: 'Ankit, 28', role: 'Working Professional', image: '/freedom/persona-ankit.png', needs: 'Stress management, anxiety support', pain: 'Busy schedule, limited time, hard to find right expert' },
-  { name: 'Priya, 32', role: 'New Mother', image: '/freedom/persona-priya.png', needs: 'Emotional support, postpartum guidance', pain: 'Overwhelmed, needs privacy, judgment concerns' },
-  { name: 'Ramesh, 45', role: 'Family Person', image: '/freedom/persona-ramesh.png', needs: 'Relationship & family counseling', pain: 'Unsure where to start, cost transparency' },
+  { name: 'Ankit, 28', role: 'Working Professional', image: '/freedom/persona-ankit.webp', needs: 'Stress management, anxiety support', pain: 'Busy schedule, limited time, hard to find right expert' },
+  { name: 'Priya, 32', role: 'New Mother', image: '/freedom/persona-priya.webp', needs: 'Emotional support, postpartum guidance', pain: 'Overwhelmed, needs privacy, judgment concerns' },
+  { name: 'Ramesh, 45', role: 'Family Person', image: '/freedom/persona-ramesh.webp', needs: 'Relationship & family counseling', pain: 'Unsure where to start, cost transparency' },
 ]
 
 const journeyStages = [
@@ -133,34 +133,34 @@ const features = [
 ]
 
 const wireframes = [
-  ['/freedom/wireframe-01.png', 'Low-fidelity home and plan wireframe', 'Home and plan'],
-  ['/freedom/wireframe-02.png', 'Low-fidelity appointment and session type wireframe', 'Appointment and session type'],
-  ['/freedom/wireframe-03.png', 'Low-fidelity booking flow wireframe', 'Booking flow'],
-  ['/freedom/wireframe-04.png', 'Low-fidelity discover screen wireframe', 'Discover'],
-  ['/freedom/wireframe-05.png', 'Low-fidelity counsellor search wireframe', 'Counsellor search'],
-  ['/freedom/wireframe-06.png', 'Low-fidelity session and consultation wireframe', 'Session and consultation'],
-  ['/freedom/wireframe-07.png', 'Low-fidelity profile and preferences wireframe', 'Profile and preferences'],
-  ['/freedom/wireframe-08.png', 'Low-fidelity session summary wireframe', 'Session summary'],
+  ['/freedom/wireframe-01.webp', 'Low-fidelity home and plan wireframe', 'Home and plan'],
+  ['/freedom/wireframe-02.webp', 'Low-fidelity appointment and session type wireframe', 'Appointment and session type'],
+  ['/freedom/wireframe-03.webp', 'Low-fidelity booking flow wireframe', 'Booking flow'],
+  ['/freedom/wireframe-04.webp', 'Low-fidelity discover screen wireframe', 'Discover'],
+  ['/freedom/wireframe-05.webp', 'Low-fidelity counsellor search wireframe', 'Counsellor search'],
+  ['/freedom/wireframe-06.webp', 'Low-fidelity session and consultation wireframe', 'Session and consultation'],
+  ['/freedom/wireframe-07.webp', 'Low-fidelity profile and preferences wireframe', 'Profile and preferences'],
+  ['/freedom/wireframe-08.webp', 'Low-fidelity session summary wireframe', 'Session summary'],
 ]
 
 const screens = [
-  ['/freedom/screen-dashboard.png', 'Freedom app dashboard high-fidelity design', 'Dashboard'],
-  ['/freedom/screen-discover.png', 'Freedom app discover services high-fidelity design', 'Discover Services'],
-  ['/freedom/screen-session-details.png', 'Freedom app session details high-fidelity design', 'Session Details'],
-  ['/freedom/screen-session-summary.png', 'Freedom app session summary high-fidelity design', 'Session Summary'],
-  ['/freedom/screen-user-profile.png', 'Freedom app user profile high-fidelity design', 'User Profile'],
-  ['/freedom/screen-booking-counsellor.png', 'Freedom app counsellor booking high-fidelity design', 'Booking Counsellor'],
-  ['/freedom/screen-counsellor-profile.png', 'Freedom app counsellor profile high-fidelity design', 'Counsellor Profile'],
+  ['/freedom/screen-dashboard.webp', 'Freedom app dashboard high-fidelity design', 'Dashboard'],
+  ['/freedom/screen-discover.webp', 'Freedom app discover services high-fidelity design', 'Discover Services'],
+  ['/freedom/screen-session-details.webp', 'Freedom app session details high-fidelity design', 'Session Details'],
+  ['/freedom/screen-session-summary.webp', 'Freedom app session summary high-fidelity design', 'Session Summary'],
+  ['/freedom/screen-user-profile.webp', 'Freedom app user profile high-fidelity design', 'User Profile'],
+  ['/freedom/screen-booking-counsellor.webp', 'Freedom app counsellor booking high-fidelity design', 'Booking Counsellor'],
+  ['/freedom/screen-counsellor-profile.webp', 'Freedom app counsellor profile high-fidelity design', 'Counsellor Profile'],
 ]
 
 const coreScreens = [
-  '/freedom/screen-core-offering.png',
-  '/freedom/screen-core-offering-01.png',
-  '/freedom/screen-core-offering-04.png',
-  '/freedom/screen-core-offering-02.png',
-  '/freedom/screen-core-offering-05.png',
-  '/freedom/screen-core-offering-03.png',
-  '/freedom/screen-core-offering-06.png',
+  '/freedom/screen-core-offering.webp',
+  '/freedom/screen-core-offering-01.webp',
+  '/freedom/screen-core-offering-04.webp',
+  '/freedom/screen-core-offering-02.webp',
+  '/freedom/screen-core-offering-05.webp',
+  '/freedom/screen-core-offering-03.webp',
+  '/freedom/screen-core-offering-06.webp',
 ]
 
 const principles = [
@@ -227,7 +227,7 @@ export default function FreedomCase() {
               <div key={title}><dt>{title}</dt><dd>{detail}</dd></div>
             ))}
           </dl>
-          <Shot slot="freedom" className="cs-hero__shot" />
+          <Shot slot="freedom" className="cs-hero__shot" eager />
         </section>
 
         <section className="cs-glance" aria-labelledby="glance-title">
@@ -451,7 +451,7 @@ export default function FreedomCase() {
               <h3 className="cs-sub">Design deliverables</h3>
               <p className="fr-handoff__lead">A complete set of production-ready deliverables for development across all platforms.</p>
               <figure className="fr-handoff__img">
-                <img src="/freedom/handoff-devices.png" alt="Freedom mobile application screens prepared for handoff" width={693} height={401} loading="lazy" decoding="async" />
+                <img src="/freedom/handoff-devices.webp" alt="Freedom mobile application screens prepared for handoff" width={693} height={401} loading="lazy" decoding="async" />
               </figure>
               <h3 className="cs-sub fr-gap-sm">Assets delivered</h3>
               <ul className="cs-tags">
