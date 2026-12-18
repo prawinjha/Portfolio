@@ -149,11 +149,13 @@ function Hero() {
       paint(travel > 0 ? Math.min(Math.max(-r.top / travel, 0), 1) : 0)
     }
     let tick = 0
+    let flat = null // the 2D thread on touch screens, once loaded
     if (auto && !reduced) {
       const start = performance.now() + 700
       const step = (now) => {
         const t = Math.min(Math.max((now - start) / 2600, 0), 1)
         paint(t)
+        flat?.draw(t, now)
         tick = t < 1 ? requestAnimationFrame(step) : 0
       }
       tick = requestAnimationFrame(step)
@@ -164,9 +166,18 @@ function Hero() {
     window.addEventListener('resize', update)
     let stop = () => {}
     let cancelled = false
-    import('./tangle').then(({ mountTangle }) => {
-      if (!cancelled) stop = mountTangle(canvas.current, { getProgress: () => progress.current, reduced })
-    })
+    if (auto) {
+      import('./tangle2d').then(({ mountTangle2D }) => {
+        if (cancelled) return
+        flat = mountTangle2D(canvas.current)
+        flat.draw(reduced ? 0 : progress.current, performance.now())
+        stop = flat.stop
+      })
+    } else {
+      import('./tangle').then(({ mountTangle }) => {
+        if (!cancelled) stop = mountTangle(canvas.current, { getProgress: () => progress.current, reduced })
+      })
+    }
     return () => {
       cancelled = true
       cancelAnimationFrame(tick)
