@@ -502,7 +502,7 @@ function About() {
         <div><dt>Research & strategy</dt><dd>UX research, interviews, journey mapping, information architecture</dd></div>
         <div><dt>Experience design</dt><dd>Interaction and UI design, prototyping, design systems, accessibility</dd></div>
         <div><dt>Leadership</dt><dd>Product strategy, cross-functional collaboration, design mentoring</dd></div>
-        <div><dt>Tools</dt><dd>Figma, FigJam, Adobe CC, Miro, Jira, Azure DevOps, VS Code, React</dd></div>
+        <div><dt>Tools</dt><dd>Figma, FigJam, Figma AI, Adobe CC, Miro, Jira, Azure DevOps, VS Code, React, ChatGPT, Claude Code, Lovable</dd></div>
       </dl>
     </section>
   )
