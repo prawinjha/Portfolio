@@ -78,9 +78,9 @@ export function mountTangle(canvas, { getProgress, reduced }) {
       halfW,
       halfH,
       cx: wide ? halfW * 0.38 : 0,
-      cy: wide ? -halfH * 0.02 : -halfH * 0.28,
-      scale: wide ? Math.min(halfH * 0.78, halfW * 0.4) : Math.min(halfW * 0.82, halfH * 0.42),
-      lineY: wide ? -halfH * 0.5 : -halfH * 0.42,
+      cy: wide ? -halfH * 0.02 : -halfH * 0.14,
+      scale: wide ? Math.min(halfH * 0.78, halfW * 0.4) : Math.min(halfW * 0.78, halfH * 0.36),
+      lineY: wide ? -halfH * 0.5 : -halfH * 0.14,
       radius: wide ? 0.034 : 0.04,
     }
     lastKey = ''

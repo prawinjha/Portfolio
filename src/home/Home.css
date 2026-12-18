@@ -139,6 +139,11 @@
 
 .is-reduced .ut-hero__two { opacity: 1; }
 
+/* Portrait screens: the knot sits higher, so the straight line is at 57% */
+@media (max-aspect-ratio: 105 / 100) {
+  .ut-hero__two { bottom: calc(43% + 0.12em); }
+}
+
 .ut-hero__lead {
   position: absolute;
   z-index: 1;
@@ -579,8 +584,7 @@
 
 /* ---- Tablet ---------------------------------------------------------------- */
 @media (max-width: 1024px) {
-  .ut-row { grid-template-columns: minmax(0, 1fr) 13em; }
-  .ut-row__line { display: none; }
+  .ut-statement__portrait { grid-column: 10 / span 3; }
   .ut-ai h2 { grid-column: 1 / -1; }
   .ut-ai__uses, .ut-ai__tools { grid-column: 1 / span 9; }
   .ut-about__body { grid-column: 1 / span 7; }
@@ -594,6 +598,16 @@
   .ut-steps__copy { grid-column: 1 / span 6; }
 }
 
+/* ---- Tablets and touch screens: no hover, so each row shows its image --- */
+@media (max-width: 1024px), not ((hover: hover) and (pointer: fine)) {
+  .ut-row { grid-template-columns: minmax(0, 1fr) 28%; gap: 10px 24px; align-items: center; }
+  .ut-row__name { grid-column: 1; }
+  .ut-row__field { grid-column: 1; }
+  .ut-row__line { grid-column: 1; max-width: 30em; }
+  .ut-row__thumb { display: grid; grid-column: 2; grid-row: 1 / span 3; }
+  .ut-work__follower { display: none; }
+}
+
 /* ---- Phone ------------------------------------------------------------------- */
 @media (max-width: 680px) {
   .ut { font-size: 17px; }
@@ -601,7 +615,6 @@
   .ut-bar { flex-direction: column; gap: 10px; padding-top: 20px; }
   .ut-bar nav { gap: 22px; }
   .ut-hero__one { top: 128px; }
-  .ut-hero__two { bottom: calc(29svh + 0.15em); }
   .ut-hero__cue { display: none; }
 
   .ut-statement { grid-template-columns: 1fr 34%; gap: 28px 20px; }
@@ -610,9 +623,8 @@
 
   .ut-work__head { flex-direction: column; align-items: start; gap: 12px; }
   .ut-row { grid-template-columns: minmax(0, 1fr) 30%; gap: 6px 16px; }
-  .ut-row__name { grid-column: 1; }
-  .ut-row__field { grid-column: 1; }
-  .ut-row__thumb { display: grid; grid-column: 2; grid-row: 1 / span 2; }
+  .ut-row__line { display: none; }
+  .ut-row__thumb { grid-row: 1 / span 2; }
   .ut-row__thumb.ut-ph span { display: none; }
 
   .ut-featured__copy { grid-column: 1 / -1; }
@@ -631,3 +643,12 @@
   .ut-about__body, .ut-about__skills { grid-column: 1 / -1; }
 }
 
+
+/* ---- Touch: 44px tap areas without changing the visible layout ------------ */
+@media (max-width: 1024px), (pointer: coarse) {
+  .ut-bar__name { display: inline-block; padding: 7px 0; margin: -7px 0; }
+  .ut-bar nav a { display: inline-block; padding: 10px 2px; margin: -10px -2px; }
+  .ut-arrow-link { padding: 9px 0; margin-block: -9px; }
+  .ut-steps__next { padding: 9px 0; margin: -1px 0 -9px; }
+  .ut-contact__links a { display: inline-block; padding: 8px 0; margin-block: -8px; }
+}
