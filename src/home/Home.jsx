@@ -11,6 +11,7 @@ const work = [
   { slug: 'ebixcash', color: '#6435b5', name: 'EbixCash', field: 'Fintech · Web & mobile', line: 'Payments, travel and finance unified under one brand.' },
   { slug: 'ebix', color: '#2563eb', name: 'Ebix', field: 'Enterprise · Website', line: 'A global enterprise, explained as one connected story.' },
   { slug: 'eds', color: '#1d4ed8', name: 'Ebix EDS', field: 'Design system', line: 'A shared design system for Ebix products.' },
+  { slug: 'propelui', color: '#d83276', name: 'PropelUI', field: 'Education · Website', line: 'My own design academy and UX practice, on one website.' },
 ]
 
 const steps = [
@@ -183,7 +184,7 @@ function Work() {
     <section className="ut-work" id="work" aria-labelledby="work-title">
       <div className="ut-work__head">
         <h2 id="work-title">Selected work</h2>
-        <p>Five case studies across healthcare, mental health, fintech and enterprise.</p>
+        <p>Six case studies across healthcare, mental health, fintech, enterprise and education.</p>
       </div>
       <div className="ut-work__stage" ref={list} onPointerLeave={() => setActive(null)}>
       <ol className="ut-work__list">

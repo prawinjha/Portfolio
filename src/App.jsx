@@ -7,6 +7,7 @@ import OakstoneCase from './case/OakstoneCase'
 import EbixCashCase from './case/EbixCashCase'
 import EbixCase from './case/EbixCase'
 import EdsCase from './case/EdsCase'
+import PropelCase from './case/PropelCase'
 import { projects } from './projects'
 import Home from './home/Home'
 
@@ -223,7 +224,9 @@ function App() {
                 ? <EbixCase project={project} />
                 : project.slug === 'eds'
                   ? <EdsCase project={project} />
-                  : <ProjectPage project={project} />
+                  : project.slug === 'propelui'
+                    ? <PropelCase project={project} />
+                    : <ProjectPage project={project} />
         : <Home />}
     </>
   )

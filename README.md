@@ -1,6 +1,6 @@
 # Prawin Jha — Product Design Portfolio
 
-A responsive React portfolio based on the Figma design. It includes the home page and case studies for Oakstone CME, Freedom, EbixCash, Ebix Inc, and the Ebix Experience Design System.
+A responsive React portfolio based on the Figma design. It includes the home page and case studies for Oakstone CME, Freedom, EbixCash, Ebix Inc, the Ebix Experience Design System, and PropelUI.
 
 ## Run locally
 
@@ -22,5 +22,5 @@ npm run lint
 - Keep the blank vertical gap between consecutive sections at or below 100px. Preserve internal spacing within each section.
 - Keep illustrations transparent over colored backgrounds; add a white panel only when it is part of the design.
 
-Case studies are available at `/projects/oakstone`, `/projects/freedom`, `/projects/ebixcash`, `/projects/ebix`, and `/projects/eds`.
+Case studies are available at `/projects/oakstone`, `/projects/freedom`, `/projects/ebixcash`, `/projects/ebix`, `/projects/eds`, and `/projects/propelui`.
 # Portfolio

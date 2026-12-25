@@ -5,15 +5,16 @@ import { NAV } from '../site/nav'
 import '../home/Home.css'
 import './Case.css'
 
-const ORDER = ['oakstone', 'freedom', 'ebixcash', 'ebix', 'eds']
+const ORDER = ['oakstone', 'freedom', 'ebixcash', 'ebix', 'eds', 'propelui']
 // Short names, as in the home page's work list
-const NAMES = { oakstone: 'Oakstone CME', freedom: 'Freedom', ebixcash: 'EbixCash', ebix: 'Ebix', eds: 'Ebix EDS' }
+const NAMES = { oakstone: 'Oakstone CME', freedom: 'Freedom', ebixcash: 'EbixCash', ebix: 'Ebix', eds: 'Ebix EDS', propelui: 'PropelUI' }
 const FIELDS = {
   oakstone: 'Healthcare · Web & mobile',
   freedom: 'Mental health · Mobile',
   ebixcash: 'Fintech · Web & mobile',
   ebix: 'Enterprise · Website',
   eds: 'Design system',
+  propelui: 'Education · Website',
 }
 
 const prefersReduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches

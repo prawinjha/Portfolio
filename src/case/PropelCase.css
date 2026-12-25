@@ -1,0 +1,79 @@
+/* PropelUI case study: page-only layouts. Everything else comes from Case.css. */
+
+.cs .pu-visit {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 10px 0;
+  color: var(--accent);
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 6px;
+}
+
+/* Two audiences: two stops on one thread */
+.cs .pu-fork { padding: clamp(88px, 11vw, 160px) var(--pad); }
+.cs .pu-fork__paths { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 5vw, 80px); }
+.cs .pu-fork__paths::before {
+  content: '';
+  position: absolute;
+  top: 7px;
+  left: calc(-1 * var(--pad));
+  right: calc(-1 * var(--pad));
+  height: 6px;
+  background: var(--ink);
+}
+.cs .pu-fork__paths article { position: relative; }
+.cs .pu-fork__dot { display: block; width: 20px; height: 20px; margin-bottom: 28px; border: 5px solid var(--accent); border-radius: 50%; background: var(--bg); }
+.cs .pu-fork h3 { font-size: clamp(32px, 3.6vw, 58px); font-weight: var(--dw); line-height: 1; }
+.cs .pu-fork__promise { margin-top: 10px; color: var(--accent); font-size: 18px; font-weight: 600; }
+.cs .pu-fork dl { margin-top: 28px; }
+.cs .pu-fork dl div { padding: 16px 0; border-top: 1.5px solid color-mix(in srgb, var(--ink) 14%, transparent); }
+.cs .pu-fork dt { font-size: 15px; font-weight: 600; color: var(--ink-soft); }
+.cs .pu-fork dd { margin: 4px 0 0; font-size: 18px; font-weight: 500; }
+
+.cs .pu-goals { background: var(--bg-alt); }
+.cs .pu-goals h2 { text-wrap: balance; }
+
+/* Notes beside a long scrolling page */
+.cs .pu-screen { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 48px 24px; align-items: start; }
+.cs .pu-notes { grid-column: 1 / span 4; }
+.cs .pu-screen .cs-reel { grid-column: 6 / -1; }
+.cs .pu-screen--flip .pu-notes { grid-column: 9 / -1; grid-row: 1; }
+.cs .pu-screen--flip .cs-reel { grid-column: 1 / span 7; grid-row: 1; }
+.cs .pu-screen .cs-reel__frame { aspect-ratio: 4 / 3.4; }
+.cs .pu-notes div { padding: 18px 0 20px; border-top: 1.5px solid color-mix(in srgb, var(--ink) 14%, transparent); }
+.cs .pu-notes div:last-child { border-bottom: 1.5px solid color-mix(in srgb, var(--ink) 14%, transparent); }
+.cs .pu-notes dt { font-family: var(--display); font-size: clamp(21px, 1.8vw, 27px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; }
+.cs .pu-notes dd { margin: 6px 0 0; color: var(--ink-soft); font-size: 17px; }
+
+/* Desktop and phone wording side by side */
+.cs .pu-copy { width: 100%; margin-top: clamp(72px, 9vw, 128px); border-collapse: collapse; table-layout: fixed; }
+.cs .pu-copy caption { margin-bottom: 24px; text-align: left; font-family: var(--display); font-size: clamp(28px, 2.8vw, 44px); font-weight: var(--dw); letter-spacing: -0.02em; line-height: 1; }
+.cs .pu-copy th, .cs .pu-copy td { padding: 18px 24px 18px 0; border-top: 1.5px solid color-mix(in srgb, var(--ink) 14%, transparent); text-align: left; vertical-align: top; font-size: 18px; }
+.cs .pu-copy th { border-top: 0; padding-block: 0 12px; color: var(--ink-soft); font-size: 15px; font-weight: 600; }
+.cs .pu-copy td:first-child { color: var(--ink-soft); }
+.cs .pu-copy td:last-child { font-weight: 600; }
+
+/* Colours */
+.cs .pu-look { padding: clamp(88px, 11vw, 160px) var(--pad); background: var(--bg-alt); }
+.cs .pu-swatches { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 32px 24px; }
+.cs .pu-swatches__chip { display: block; aspect-ratio: 1; margin-bottom: 16px; border: 1px solid color-mix(in srgb, var(--ink) 12%, transparent); border-radius: 16px; }
+.cs .pu-swatches h3 { font-size: 21px; font-weight: 700; }
+.cs .pu-swatches p { margin-top: 4px; color: var(--ink-soft); font-size: 16px; }
+.cs .pu-swatches .pu-swatches__hex { color: var(--ink); font-weight: 600; }
+
+@media (max-width: 1024px) {
+  .cs .pu-screen .pu-notes, .cs .pu-screen .cs-reel { grid-column: 1 / -1; grid-row: auto; }
+  .cs .pu-swatches { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 680px) {
+  .cs .pu-fork__paths::before { display: none; }
+  .cs .pu-fork__paths article { padding-top: 24px; border-top: 6px solid var(--ink); }
+  .cs .pu-fork__dot { display: none; }
+  .cs .pu-fork__paths { grid-template-columns: 1fr; gap: 56px; }
+  .cs .pu-swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
+  .cs .pu-copy th, .cs .pu-copy td { padding-right: 16px; font-size: 16px; }
+}
