@@ -326,8 +326,6 @@ export default function OakstoneCase({ project }) {
             <h3>What’s working well</h3>
             <ul>
               <li>User feedback highlighted what’s working well and areas to improve.</li>
-              <li>Resume learning feature is widely used and appreciated.</li>
-              <li>Playlists and saved content organization improved engagement.</li>
               <li>Clean UI and consistent patterns enhanced overall usability.</li>
             </ul>
           </div>
