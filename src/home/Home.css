@@ -36,6 +36,12 @@
 :where(.ut) :where(ol, ul) { padding: 0; list-style: none; }
 :where(.ut) a { color: inherit; }
 .ut a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.ut [id='content']:focus { outline: none; }
+
+/* Hidden until reached with the Tab key */
+.ut-skip { position: absolute; z-index: 60; top: 12px; left: 12px; padding: 12px 20px; border-radius: 8px; background: var(--ink); font-weight: 600; text-decoration: none; transform: translateY(-200%); }
+.ut a.ut-skip { color: var(--on-dark); }
+.ut-skip:focus { transform: none; }
 
 /* ---- Placeholders ------------------------------------------------------ */
 .ut-media { display: block; width: 100%; object-fit: cover; }

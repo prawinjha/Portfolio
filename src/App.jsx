@@ -10,6 +10,8 @@ import EdsCase from './case/EdsCase'
 import PropelCase from './case/PropelCase'
 import { projects } from './projects'
 import Home from './home/Home'
+import NotFound from './site/NotFound'
+import { NOT_FOUND_TITLE, pages } from './seo'
 
 
 function ArrowIcon() {
@@ -203,10 +205,8 @@ function App() {
     : null
 
   useEffect(() => {
-    document.title = project
-      ? `${project.name} — Prawin Jha`
-      : 'Prawin Jha — Product Design Lead'
-  }, [project])
+    document.title = pages.find((page) => page.path === path)?.title ?? NOT_FOUND_TITLE
+  }, [path])
 
   useMotion(path)
 
@@ -227,7 +227,7 @@ function App() {
                   : project.slug === 'propelui'
                     ? <PropelCase project={project} />
                     : <ProjectPage project={project} />
-        : <Home />}
+        : path === '/' ? <Home /> : <NotFound />}
     </>
   )
 }

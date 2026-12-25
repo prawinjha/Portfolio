@@ -23,7 +23,7 @@ export const projects = [
     sections: [
       {
         eyebrow: '01 — THE PRODUCT',
-        title: 'About the Oakstone CME',
+        title: 'About Oakstone CME',
         body: 'Oakstone CMEInfo Insider is a digital learning platform designed for physicians, specialists, residents, and healthcare professionals to access accredited Continuing Medical Education content. It brings video lectures, board reviews, journal summaries, clinical updates, quizzes, and playlists together so users can earn CME credits anytime, anywhere.',
         cards: [
           ['Learn anywhere', 'Continue courses across web, iOS, and Android.'],
@@ -63,12 +63,6 @@ export const projects = [
         eyebrow: '05 — OUTCOMES',
         title: 'A clearer path through continuing education.',
         body: 'A consistent visual system, simpler content discovery, and improved learning controls brought the web and mobile experiences together.',
-        metrics: [
-          ['68%', 'Increase in content discovery'],
-          ['42%', 'Increase in course completions'],
-          ['33%', 'Increase in average session duration'],
-          ['57%', 'Increase in saves to playlist'],
-        ],
       },
     ],
   },
@@ -78,11 +72,11 @@ export const projects = [
     cardTitle: 'Freedom App',
     discipline: 'Mental health · Mobile',
     image: '/Freedom.webp',
-    alt: 'Freedom online counseling and appointment booking experience on mobile',
+    alt: 'Freedom online counselling and appointment booking experience on mobile',
     logo: '/freedom-wordmark.svg',
     kicker: 'Case Study — Mobile App',
     title: 'Get Paramarsh. Feel Free.',
-    intro: 'Freedom App is a mobile-first counseling platform designed to connect people with licensed counsellors and therapists through chat, audio, and video consultations.',
+    intro: 'Freedom App is a mobile-first counselling platform designed to connect people with licensed counsellors and therapists through chat, audio, and video consultations.',
     accent: '#28a67a',
     tint: '#ecfdf5',
     details: [
@@ -96,7 +90,7 @@ export const projects = [
       {
         eyebrow: '01 — THE PRODUCT',
         title: 'A trusted bridge to better mental wellbeing.',
-        body: 'Freedom connects people with qualified counselors through a simple, private experience. Clients can discover specialists, compare session options, book appointments, and get support in the way that feels right for them.',
+        body: 'Freedom connects people with qualified counsellors through a simple, private experience. Clients can discover specialists, compare session options, book appointments, and get support in the way that feels right for them.',
         cards: [
           ['Chat', 'Talk freely and privately.'],
           ['Audio', 'Speak your mind, wherever you are.'],
@@ -120,7 +114,7 @@ export const projects = [
         title: 'Understand what people need to feel supported.',
         body: 'Surveys, interviews, and competitor analysis uncovered the needs, pain points, and expectations of people seeking mental health support.',
         cards: [
-          ['Surveys', '120+ responses from counseling seekers.'],
+          ['Surveys', '120+ responses from counselling seekers.'],
           ['User interviews', 'In-depth conversations with 15+ users.'],
           ['Competitor analysis', 'Studied 8+ mental health apps and platforms.'],
           ['Personas', 'Mapped motivations, barriers, and support needs.'],
@@ -129,7 +123,7 @@ export const projects = [
       {
         eyebrow: '04 — EXPERIENCE DESIGN',
         title: 'A calm, compassionate experience.',
-        body: 'The design focused on accessible counselor discovery, transparent pricing and availability, simple booking, and a consistent mobile journey.',
+        body: 'The design focused on accessible counsellor discovery, transparent pricing and availability, simple booking, and a consistent mobile journey.',
         steps: ['Discover', 'Choose a counsellor', 'Book a session', 'Connect', 'Reflect'],
       },
       {

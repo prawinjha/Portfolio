@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { media } from './media'
-import { Contact, MobileMenu } from '../site/Chrome'
+import { Contact, MobileMenu, SkipLink } from '../site/Chrome'
 import { NAV } from '../site/nav'
 import './Home.css'
 
 // Project colours from the live site, darkened just enough to read as large text.
 const work = [
   { slug: 'oakstone', color: '#d4691c', name: 'Oakstone CME', field: 'Healthcare · Web & mobile', line: 'From MVP to a scalable learning platform for physicians.' },
-  { slug: 'freedom', color: '#2e9466', name: 'Freedom', field: 'Mental health · Mobile', line: 'A counseling experience people can trust from the first tap.' },
+  { slug: 'freedom', color: '#2e9466', name: 'Freedom', field: 'Mental health · Mobile', line: 'A counselling experience people can trust from the first tap.' },
   { slug: 'ebixcash', color: '#6435b5', name: 'EbixCash', field: 'Fintech · Web & mobile', line: 'Payments, travel and finance unified under one brand.' },
   { slug: 'ebix', color: '#2563eb', name: 'Ebix', field: 'Enterprise · Website', line: 'A global enterprise, explained as one connected story.' },
   { slug: 'eds', color: '#1d4ed8', name: 'Ebix EDS', field: 'Design system', line: 'A shared design system for Ebix products.' },
@@ -130,7 +130,7 @@ function Hero() {
             {NAV.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
           </nav>
         </header>
-        <h1 className="ut-hero__title">
+        <h1 className="ut-hero__title" id="content" tabIndex={-1}>
           <span className="ut-hero__one">Complex products,</span>
           <span className="ut-hero__two" ref={lineTwo}>made clear.</span>
         </h1>
@@ -450,16 +450,19 @@ export default function Home() {
   }, [])
 
   return (
-    <main className="ut" id="home">
+    <div className="ut" id="home">
+      <SkipLink />
       <MobileMenu />
-      <Hero />
-      <Statement />
-      <Work />
-      <Featured />
-      <Process />
-      <Partner />
-      <About />
+      <main>
+        <Hero />
+        <Statement />
+        <Work />
+        <Featured />
+        <Process />
+        <Partner />
+        <About />
+      </main>
       <Contact />
-    </main>
+    </div>
   )
 }

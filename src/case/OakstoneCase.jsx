@@ -51,18 +51,9 @@ const sitemap = [
   ['Videos', ['All Videos', 'Featured Videos', 'By Topic', 'By Duration', 'Latest Videos']],
   ['Journal Reviews', ['All Journal Reviews', 'Latest Reviews', 'By Specialty', 'By Publication', 'Clinical Updates']],
   ['Playlists', ['All Playlists', 'Featured Playlists', 'My Playlists', 'Create Playlist']],
-  ['Saved Content', ['Saved Courses', 'Saved Videos', 'Saved Journal Reviews', 'Saved Viewed']],
+  ['Saved Content', ['Saved Courses', 'Saved Videos', 'Saved Journal Reviews', 'Saved Pages']],
   ['CME Credits', ['My CME Dashboard', 'CME Certificates', 'Credits By Year', 'Credit History', 'Requirements']],
   ['Profile', ['Profile', 'Account Information', 'My Activity', 'Communication Preferences', 'Payment Method', 'Sign Out']],
-]
-
-const metrics = [
-  ['68%', 'Increase in content discovery'],
-  ['42%', 'Increase in course completions'],
-  ['33%', 'Increase in average session duration'],
-  ['57%', 'Increase in saves to playlist'],
-  ['4.6', 'User satisfaction score, out of 5'],
-  ['39%', 'Increase in resource downloads'],
 ]
 
 // A smooth line through the five moods: the thread again
@@ -108,7 +99,7 @@ export default function OakstoneCase({ project }) {
       </section>
 
       <section className="cs-about" aria-labelledby="about-title">
-        <h2 id="about-title">About the Oakstone CME</h2>
+        <h2 id="about-title">About Oakstone CME</h2>
         <p className="cs-about__lead">
           Oakstone CMEInfo Insider is a <em>digital learning platform</em> designed for physicians, specialists, residents, and healthcare professionals to access accredited Continuing Medical Education (CME) content.
         </p>
@@ -327,20 +318,14 @@ export default function OakstoneCase({ project }) {
       {/* 6 Analyze */}
       <section className="cs-stage cs-stage--alt" id="analyze" aria-labelledby="analyze-title">
         <StageHead id="analyze" n={6} title="Analyze">
-          I measured success through data, user feedback, and usability testing to refine the experience and drive continuous improvement.
+          I used user feedback and usability testing to refine the experience and drive continuous improvement.
         </StageHead>
-        <h3 className="cs-sub">Success metrics</h3>
-        <dl className="cs-metrics">
-          {metrics.map(([value, label]) => (
-            <div key={label}><dt>{label}</dt><dd>{value === '4.6' ? <>4.6<small>/5</small></> : value}</dd></div>
-          ))}
-        </dl>
-        <h3 className="cs-sub cs-learned__title">Key insights</h3>
+        <h3 className="cs-sub">Key insights</h3>
         <div className="cs-learned">
           <div>
             <h3>What’s working well</h3>
             <ul>
-              <li>Data and user feedback highlighted what’s working well and areas to improve.</li>
+              <li>User feedback highlighted what’s working well and areas to improve.</li>
               <li>Resume learning feature is widely used and appreciated.</li>
               <li>Playlists and saved content organization improved engagement.</li>
               <li>Clean UI and consistent patterns enhanced overall usability.</li>

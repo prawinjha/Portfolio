@@ -64,7 +64,7 @@
 .ec-scroll { overflow-x: auto; border-radius: 20px; background: var(--bg-alt); }
 .ec-scroll:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .ec-matrix, .ec-compare { width: 100%; border-collapse: collapse; table-layout: fixed; }
-.ec-matrix { min-width: 1040px; }
+.ec-matrix { min-width: 920px; }
 .ec-matrix th, .ec-matrix td, .ec-compare th, .ec-compare td { padding: 16px 14px; vertical-align: top; text-align: left; font-size: 15px; line-height: 1.4; }
 .ec-matrix thead th { font-family: var(--display); font-size: 17px; font-weight: 700; }
 .ec-matrix thead td, .ec-matrix tbody th { width: 10em; }
@@ -102,7 +102,7 @@
 .ec-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; counter-reset: ec-step; }
 .ec-steps li { counter-increment: ec-step; padding-top: 16px; border-top: 1.5px solid color-mix(in srgb, var(--ink) 16%, transparent); }
 .ec-steps li::before { content: counter(ec-step); display: block; margin-bottom: 12px; color: var(--accent); font-family: var(--display); font-size: 32px; font-weight: var(--dw); line-height: 1; }
-.ec-steps h4 { font-size: clamp(18px, 1.6vw, 22px); font-weight: 700; line-height: 1.2; }
+.ec-steps :is(h3, h4) { font-size: clamp(18px, 1.6vw, 22px); font-weight: 700; line-height: 1.2; }
 .ec-steps p { margin-top: 8px; color: var(--ink-soft); font-size: 15px; }
 
 /* Engage: who we worked with */
@@ -132,8 +132,6 @@
 /* Design: four web screens in two columns, six phones */
 .ec-reels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 4vw, 56px) clamp(20px, 3vw, 40px); }
 .ec-phones { max-width: none; }
-.ec-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.ec-metrics .ec-metrics__word { font-size: clamp(36px, 3.6vw, 60px); line-height: 1; }
 
 /* Refine */
 .ec-handoff { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
@@ -172,7 +170,6 @@
   .ec-flow::before { top: 0; bottom: 0; left: 7px; right: auto; width: 6px; height: auto; }
   .ec-flow li { display: grid; grid-template-columns: 20px minmax(0, 1fr); column-gap: 20px; padding: 0 0 28px; }
   .ec-flow__dot { grid-row: 1 / span 2; margin: 4px 0 0; }
-  .ec-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ec-handoff h3, .ec-handoff dl { grid-column: 1 / -1; }
   .ec-impact { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 36px; }
   .ec-takeaway__text { grid-column: 1 / span 10; }
@@ -196,7 +193,6 @@
   .ec-steps li::before { grid-row: 1 / span 2; margin: 0; font-size: 26px; }
   .ec-sitemap .cs-sitemap__branches { grid-template-columns: 1fr 1fr; }
   .ec-reels { grid-template-columns: 1fr; }
-  .ec-metrics { grid-template-columns: 1fr 1fr; }
   .ec-handoff dl div { grid-template-columns: 1fr; gap: 4px; }
   .ec-impact { grid-template-columns: 1fr 1fr; gap: 28px 16px; }
   .ec-names { gap: 6px 20px; }

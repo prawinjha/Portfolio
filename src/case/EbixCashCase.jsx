@@ -8,10 +8,10 @@ const A = '/ebixcash/'
 // Logo slots keep the old page's crops: several source files carry padding or a second mark.
 const brands = [
   ['challenge-logo-ebixcash-world-money.webp', 'EbixCash World Money', 38, [107.58, 163.27, -3.95, -20.63]],
-  ['challenge-logo-smartclass.webp', 'Smartclass', 21],
+  ['challenge-logo-smartclass.webp', 'SmartClass', 21],
   ['challenge-logo-aha-taxis.webp', 'AHA Taxis', 13],
   ['challenge-logo-mercury.webp', 'Mercury', 11, [120, 250.29, -10.71, -79.53]],
-  ['challenge-logo-milessoft.webp', 'MilesSoft', 11],
+  ['challenge-logo-milessoft.webp', 'Miles Software', 11],
   ['challenge-logo-indus.webp', 'Indus', 33, [172.39, 542.47, -36.62, -221.23]],
   ['challenge-logo-sasti.webp', 'Sasti Ticket', 29, [107.58, 130.96, -4.04, -14.72]],
   ['challenge-logo-via.webp', 'Via.com', 38],
@@ -40,7 +40,7 @@ const goals = [
 
 const stages = [
   { id: 'understand', label: 'Understand', title: 'Understand business needs', text: 'Reached out to the Business head to understand the vision, objectives and what exactly the unified platform needed to achieve.' },
-  { id: 'engage', label: 'Engage', title: 'Engage each business unit', text: 'Approached every business (Via, World Money, SmartClass, AHA Taxis, Indus, MilesSoftware and others) to understand their services, users, workflows and unique requirements in depth.' },
+  { id: 'engage', label: 'Engage', title: 'Engage each business unit', text: 'Approached every business (Via, World Money, SmartClass, AHA Taxis, Indus, Miles Software and others) to understand their services, users, workflows and unique requirements in depth.' },
   { id: 'discover', label: 'Discover', title: 'Discover competitors & users', text: 'Researched competitors and analyzed user behavior to identify core needs, gaps and opportunities.' },
   { id: 'define', label: 'Define', title: 'Define structure & strategy', text: 'Defined information architecture, user journeys and content strategy to bring all services together under one umbrella.' },
   { id: 'design', label: 'Design', title: 'Design & validate', text: 'Created wireframes, visual designs and interactive prototypes. Validated with stakeholders and users for feedback and alignment.' },
@@ -54,14 +54,14 @@ const activities = [
   ['Defined opportunities', 'Identified where a unified experience could create value for both users and the business.'],
 ]
 
-const services = ['Money Transfer', 'Flights', 'Hotels', 'Forex', 'Insurance', 'Bill Payments', 'Recharge']
+const services = ['Flights', 'Hotels', 'Forex', 'Insurance', 'Bill Payments', 'Recharge']
 
 const questionRows = [
-  ['Business objectives', ['What are your priorities?', 'What drives bookings?', 'What drives occupancy?', 'What drives transactions?', 'What drives policy sales?', 'What improves payments?', 'What drives recharges?']],
-  ['User needs', ['What are your priorities?', 'What makes booking easy?', 'What makes users choose you?', 'What builds trust?', 'What simplifies purchase?', 'What makes payment effortless?', 'What makes recharge seamless?']],
-  ['Current challenges', ['What are your priorities?', 'What prevents conversion?', 'What frustrates users?', 'Where is trust lost?', 'Where do users drop?', 'What causes failures?', 'What causes abandonment?']],
-  ['Cross-sell potential', ['What are your priorities?', 'What can be offered next?', 'What complementary services exist?', 'What else can users need?', 'What can be bundled?', 'What other services fit?', 'What else can users discover?']],
-  ['Success metrics', ['What are your priorities?', 'What KPIs matter?', 'Which metrics matter?', 'What defines success?', 'What indicates growth?', 'What defines improvement?', 'What indicates retention?']],
+  ['Business objectives', ['What drives bookings?', 'What drives occupancy?', 'What drives transactions?', 'What drives policy sales?', 'What improves payments?', 'What drives recharges?']],
+  ['User needs', ['What makes booking easy?', 'What makes users choose you?', 'What builds trust?', 'What simplifies purchase?', 'What makes payment effortless?', 'What makes recharge seamless?']],
+  ['Current challenges', ['What prevents conversion?', 'What frustrates users?', 'Where is trust lost?', 'Where do users drop?', 'What causes failures?', 'What causes abandonment?']],
+  ['Cross-sell potential', ['What can be offered next?', 'What complementary services exist?', 'What else can users need?', 'What can be bundled?', 'What other services fit?', 'What else can users discover?']],
+  ['Success metrics', ['What KPIs matter?', 'Which metrics matter?', 'What defines success?', 'What indicates growth?', 'What defines improvement?', 'What indicates retention?']],
 ]
 
 const engageSteps = [
@@ -71,7 +71,7 @@ const engageSteps = [
   ['Identify synergies', 'Found overlaps and opportunities to connect services.'],
 ]
 
-const ecosystem = ['EbixCash World Money', 'Ebix Smartclass', 'AHA Taxis', 'Mercury', 'MilesSoft', 'Indus', 'Sasti Ticket', 'Via.com', 'Lawson Travel', 'Routier', 'Ask A Doctor 24x7', '… and others']
+const ecosystem = ['EbixCash World Money', 'Ebix SmartClass', 'AHA Taxis', 'Mercury', 'Miles Software', 'Indus', 'Sasti Ticket', 'Via.com', 'Lawson Travel', 'Routier', 'Ask A Doctor 24x7', '… and others']
 
 // The old page repeated "Operations & support teams" as the Internal User's goal; that row is left out.
 const personas = [
@@ -125,8 +125,8 @@ const approach = [
 const webScreens = [
   ['validate-lofi-1.webp', 'Low-fidelity wireframe of the EbixCash home page', 'Low-fidelity wireframes · Home'],
   ['validate-lofi-2.webp', 'Low-fidelity wireframe of an EbixCash inner page', 'Low-fidelity wireframes · Inner page'],
-  ['validate-web-home.webp', 'Hi-fidelity design of the EbixCash home page', 'Hi-fidelity wireframes (web) · Home'],
-  ['validate-web-business.webp', 'Hi-fidelity design of the EbixCash for Business page', 'Hi-fidelity wireframes (web) · EbixCash for Business'],
+  ['validate-web-home.webp', 'High-fidelity design of the EbixCash home page', 'High-fidelity designs (web) · Home'],
+  ['validate-web-business.webp', 'High-fidelity design of the EbixCash for Business page', 'High-fidelity designs (web) · EbixCash for Business'],
 ]
 
 const mobileScreens = [
@@ -136,13 +136,6 @@ const mobileScreens = [
   ['validate-mobile-188.webp', 'Online forex store screen', 'Online forex store'],
   ['validate-mobile-185.webp', 'Add money to wallet screen', 'Add money to wallet'],
   ['validate-mobile-189.webp', 'Card verification code screen', 'Card verification code'],
-]
-
-const insights = [
-  ['80%', 'Users found services easy to discover'],
-  ['85%', 'Users found the experience clear & intuitive'],
-  ['72%', 'Users completed key tasks faster than before'],
-  ['Higher trust', 'Improved confidence in brand & platform'],
 ]
 
 const refineSteps = [
@@ -163,11 +156,11 @@ const handoff = [
 ]
 
 const impact = [
-  ['Higher adoption', 'Increase in platform engagement'],
-  ['Improved satisfaction', 'Better user satisfaction across key journeys'],
-  ['Time saved', 'Reduced time to complete transactions'],
-  ['More trust', 'Stronger trust and confidence in platform'],
-  ['Scalable growth', 'A ready foundation to support future services'],
+  ['Easier discovery', 'Services grouped so people can find what they need'],
+  ['Clearer journeys', 'One consistent experience across key journeys'],
+  ['Fewer steps', 'Simplified flows for everyday transactions'],
+  ['More trust', 'Consistent, transparent screens for payments and services'],
+  ['Room to grow', 'A foundation that can support future services'],
 ]
 
 function StageHead({ id, n, title, children }) {
@@ -198,10 +191,10 @@ function Flow({ items, label }) {
   )
 }
 
-function Steps({ items, label }) {
+function Steps({ items, label, as: Title = 'h4' }) {
   return (
     <ol className="ec-steps" aria-label={label}>
-      {items.map(([title, text]) => <li key={title}><h4>{title}</h4><p>{text}</p></li>)}
+      {items.map(([title, text]) => <li key={title}><Title>{title}</Title><p>{text}</p></li>)}
     </ol>
   )
 }
@@ -325,7 +318,7 @@ export default function EbixCashCase({ project }) {
         <div className="ec-block">
           <h3 className="cs-sub">Key interview questions</h3>
           <p className="ec-block__lead">We spoke with stakeholders from each business unit using a consistent set of questions to capture their needs.</p>
-          <p className="ec-hint">Swipe to see all seven services</p>
+          <p className="ec-hint">Swipe to see all six services</p>
           <div className="ec-scroll" tabIndex={0} role="region" aria-label="Key interview questions by service, scrollable">
             <table className="ec-matrix">
               <thead>
@@ -408,7 +401,7 @@ export default function EbixCashCase({ project }) {
           Translating insights into a unified information architecture, service structure and navigation strategy that connects multiple businesses under one seamless experience.
         </StageHead>
         <p className="cs-purpose ec-intent"><span>Our design intent</span> One platform. Multiple services. Simple to discover. Easy to use. Built to grow.</p>
-        <Steps items={strategy} label="Structure and strategy" />
+        <Steps items={strategy} label="Structure and strategy" as="h3" />
 
         <div className="cs-sitemap ec-sitemap" aria-label="EbixCash sitemap">
           <p className="cs-sitemap__root"><span>EbixCash</span></p>
@@ -443,21 +436,12 @@ export default function EbixCashCase({ project }) {
         </div>
 
         <div className="ec-block">
-          <h3 className="cs-sub">Hi-fidelity wireframes (mobile application)</h3>
+          <h3 className="cs-sub">High-fidelity designs (mobile application)</h3>
           <div className="cs-reels__phones ec-phones">
             {mobileScreens.map(([src, alt, caption]) => (
               <Reel key={src} kind="phone" src={`${A}${src}`} alt={alt} caption={caption} />
             ))}
           </div>
-        </div>
-
-        <div className="ec-block">
-          <h3 className="cs-sub">Validation insights</h3>
-          <dl className="cs-metrics ec-metrics">
-            {insights.map(([value, label]) => (
-              <div key={label}><dt>{label}</dt><dd className={value.endsWith('%') ? undefined : 'ec-metrics__word'}>{value}</dd></div>
-            ))}
-          </dl>
         </div>
       </section>
 
@@ -477,7 +461,7 @@ export default function EbixCashCase({ project }) {
         </div>
 
         <div className="ec-block">
-          <h3 className="cs-sub">Impact &amp; outcomes</h3>
+          <h3 className="cs-sub">What the design aimed for</h3>
           <dl className="ec-impact">
             {impact.map(([title, text]) => <div key={title}><dt>{title}</dt><dd>{text}</dd></div>)}
           </dl>

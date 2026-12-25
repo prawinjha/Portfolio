@@ -140,7 +140,7 @@ const releases = [
 ]
 
 // Domains listed as "coming next" on the Figma cover
-const domains = ['Insurance', 'Risk', 'Financial', 'Health', 'Travel', 'Payment', 'Education']
+const domains = ['Insurance', 'Risk', 'Financial', 'Health', 'Travel', 'Payments', 'Education']
 
 const options = [
   ['Option 1', 'default'],
@@ -292,9 +292,9 @@ export default function EdsCase({ project }) {
           <div className="eds-reel">
             <Reel
               kind="desktop"
-              src="/eds/case-tokens.webp"
-              alt="EDS Token Architecture page: token flow, collection map, naming, alias relationships, modes and consumption rules"
-              caption="Token architecture · EDS Figma library"
+              src="/eds/case-token-rules.webp"
+              alt="EDS Token Architecture page: token naming, alias relationships, modes and themes, and consumption rules"
+              caption="Token naming and rules · EDS Figma library"
             />
           </div>
         </section>
@@ -393,7 +393,7 @@ export default function EdsCase({ project }) {
                 loading="lazy"
                 decoding="async"
               />
-              <figcaption><strong>Data Review Workspace.</strong> Monitor a dataset, narrow results, review records and take contextual actions. <a href="/eds/case-review.webp" target="_blank" rel="noreferrer">Full screen</a></figcaption>
+              <figcaption><strong>Data Review Workspace.</strong> Monitor a dataset, narrow results, review records and take contextual actions. <a href="/eds/case-review.webp" target="_blank" rel="noreferrer">Full screen<span className="cs-sr">: Data Review Workspace</span></a></figcaption>
             </figure>
             <figure>
               <img
@@ -402,7 +402,7 @@ export default function EdsCase({ project }) {
                 loading="lazy"
                 decoding="async"
               />
-              <figcaption><strong>Record Review.</strong> Inspect record details, compare current and previous values, and review the audit history. <a href="/eds/case-record.webp" target="_blank" rel="noreferrer">Full screen</a></figcaption>
+              <figcaption><strong>Record Review.</strong> Inspect record details, compare current and previous values, and review the audit history. <a href="/eds/case-record.webp" target="_blank" rel="noreferrer">Full screen<span className="cs-sr">: Record Review</span></a></figcaption>
             </figure>
           </div>
         </section>
@@ -459,7 +459,7 @@ export default function EdsCase({ project }) {
 
         <section className="eds-close" aria-labelledby="close-title">
           <h2 id="close-title">One shared foundation. <em>Experiences shaped for every domain.</em></h2>
-          <p>EDS brings governance, foundations, tokens, components and enterprise patterns together, ready for Insurance, Risk, Financial, Health, Travel, Payment and Education.</p>
+          <p>EDS brings governance, foundations, tokens, components and enterprise patterns together, ready for Insurance, Risk, Financial, Health, Travel, Payments and Education.</p>
         </section>
       </div>
     </CaseShell>

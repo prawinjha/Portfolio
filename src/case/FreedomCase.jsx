@@ -15,6 +15,7 @@ const role = [
   ['Platforms', 'Mobile — iOS & Android'],
   ['Team size', '7 Members (Product-1, Designers-2, Dev-2, QA-1, PM-1)'],
   ['Timeline', '6 Months'],
+  ['Status', 'Designed, not launched yet'],
 ]
 
 const stages = [
@@ -42,7 +43,7 @@ const offerings = [
 ]
 
 const stakeholders = [
-  ['Clients / Counseling Seekers', 'Find support and feel better'],
+  ['Clients / Counselling Seekers', 'Find support and feel better'],
   ['Counsellors / Therapists', 'Manage practice and grow impact'],
   ['Admin Team', 'Ensure quality, safety and operations'],
 ]
@@ -55,7 +56,7 @@ const challenges = [
 ]
 
 const research = [
-  ['Surveys', '120+ responses from counseling seekers'],
+  ['Surveys', '120+ responses from counselling seekers'],
   ['User Interviews', 'In-depth conversations with 15+ users'],
   ['Competitor Analysis', 'Studied 8+ mental health apps & platforms'],
 ]
@@ -63,7 +64,7 @@ const research = [
 const personas = [
   { name: 'Ankit, 28', role: 'Working Professional', image: '/freedom/persona-ankit.webp', needs: 'Stress management, anxiety support', pain: 'Busy schedule, limited time, hard to find right expert' },
   { name: 'Priya, 32', role: 'New Mother', image: '/freedom/persona-priya.webp', needs: 'Emotional support, postpartum guidance', pain: 'Overwhelmed, needs privacy, judgment concerns' },
-  { name: 'Ramesh, 45', role: 'Family Person', image: '/freedom/persona-ramesh.webp', needs: 'Relationship & family counseling', pain: 'Unsure where to start, cost transparency' },
+  { name: 'Ramesh, 45', role: 'Family Person', image: '/freedom/persona-ramesh.webp', needs: 'Relationship & family counselling', pain: 'Unsure where to start, cost transparency' },
 ]
 
 const journeyStages = [
@@ -154,13 +155,13 @@ const screens = [
 ]
 
 const coreScreens = [
-  '/freedom/screen-core-offering.webp',
-  '/freedom/screen-core-offering-01.webp',
-  '/freedom/screen-core-offering-04.webp',
-  '/freedom/screen-core-offering-02.webp',
-  '/freedom/screen-core-offering-05.webp',
-  '/freedom/screen-core-offering-03.webp',
-  '/freedom/screen-core-offering-06.webp',
+  ['/freedom/screen-core-offering.webp', 'Choose a category'],
+  ['/freedom/screen-core-offering-01.webp', 'Career counselling'],
+  ['/freedom/screen-core-offering-04.webp', 'Workplace counselling'],
+  ['/freedom/screen-core-offering-02.webp', 'Mental health counselling'],
+  ['/freedom/screen-core-offering-05.webp', 'People counselling'],
+  ['/freedom/screen-core-offering-03.webp', 'Relationship counselling'],
+  ['/freedom/screen-core-offering-06.webp', 'Workplace counselling, green theme'],
 ]
 
 const principles = [
@@ -220,7 +221,7 @@ export default function FreedomCase() {
           <p className="cs-kicker"><a href="/#work">Selected work</a><span aria-hidden="true">/</span>Freedom · Mental health · Mobile</p>
           <h1 id="cs-title">Get Paramarsh. Feel Free.</h1>
           <p className="cs-hero__intro">
-            Freedom App is a mobile-first counseling platform designed to connect people with licensed counsellors and therapists through chat, audio and video consultations.
+            Freedom App is a mobile-first counselling platform designed to connect people with licensed counsellors and therapists through chat, audio and video consultations.
           </p>
           <dl className="fr-modes" aria-label="Ways to get support">
             {modes.map(([title, detail]) => (
@@ -242,10 +243,10 @@ export default function FreedomCase() {
         <section className="cs-about" aria-labelledby="about-title">
           <h2 id="about-title">About my role</h2>
           <p className="cs-about__lead">
-            I led the end-to-end UX design of Freedom App, a <em>mobile-first counseling platform</em> that connects people with trusted therapists for guidance, support and better mental well-being.
+            I led the end-to-end UX design of Freedom App, a <em>mobile-first counselling platform</em> that connects people with trusted therapists for guidance, support and better mental well-being.
           </p>
           <div className="cs-about__more">
-            <p><strong className="fr-strong">My design mission.</strong> To design a simple, empathetic and trustworthy experience that makes counseling accessible, private and effective for everyone.</p>
+            <p><strong className="fr-strong">My design mission.</strong> To design a simple, empathetic and trustworthy experience that makes counselling accessible, private and effective for everyone.</p>
           </div>
         </section>
 
@@ -424,8 +425,8 @@ export default function FreedomCase() {
           <div className="fr-block">
             <h3 className="fr-block__title">Core offering</h3>
             <div className="cs-reels__phones fr-phones">
-              {coreScreens.map((src, i) => (
-                <Reel key={src} kind="phone" src={src} alt={`Freedom app core offering screen ${i + 1}`} caption={`Screen ${i + 1}`} />
+              {coreScreens.map(([src, caption]) => (
+                <Reel key={src} kind="phone" src={src} alt={`Freedom app screen: ${caption}`} caption={caption} />
               ))}
             </div>
           </div>
@@ -472,8 +473,8 @@ export default function FreedomCase() {
         {/* Success metrics */}
         <section className="cs-stage" aria-labelledby="metrics-title">
           <header className="cs-stage__head">
-            <h2 id="metrics-title">Success metrics</h2>
-            <p className="cs-stage__intro">The success of Freedom App will be measured across key adoption, engagement, revenue and retention metrics aligned to the business goals defined in the BRD.</p>
+            <h2 id="metrics-title">Success targets</h2>
+            <p className="cs-stage__intro">Freedom App has not launched yet. These are the adoption, engagement, revenue and retention targets it will be measured against after launch, based on the business goals in the BRD.</p>
           </header>
           <ul className="fr-targets">
             {targets.map((t) => (
@@ -496,7 +497,7 @@ export default function FreedomCase() {
           <div className="cs-outcome">
             <h3>Continuous improvement</h3>
             <div className="fr-loop">
-              <p>We will continuously track, learn and iterate to improve user experience, increase engagement and deliver sustainable business growth.</p>
+              <p>After launch, we will continuously track, learn and iterate to improve user experience, increase engagement and deliver sustainable business growth.</p>
               <ol>
                 {loop.map(([title, body]) => (
                   <li key={title}><strong>{title}</strong><span>{body}</span></li>

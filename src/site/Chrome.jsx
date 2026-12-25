@@ -5,6 +5,11 @@ import { NAV } from './nav'
 
 const YEAR = new Date().getFullYear()
 
+// First stop for keyboard users: jumps past the menu
+export function SkipLink() {
+  return <a className="ut-skip" href="#content">Skip to content</a>
+}
+
 export function MobileMenu({ base = '' }) {
   const [open, setOpen] = useState(false)
   const wrap = useRef(null)
@@ -77,7 +82,7 @@ export function MobileMenu({ base = '' }) {
 
 export function Contact() {
   return (
-    <section className="ut-contact" id="contact" aria-labelledby="contact-title">
+    <footer className="ut-contact" id="contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Got something tangled?</h2>
       <a className="ut-contact__mail" href="mailto:prawinjha@gmail.com">prawinjha<wbr />@gmail.com</a>
       <div className="ut-contact__links">
@@ -85,6 +90,6 @@ export function Contact() {
         <a href="https://www.linkedin.com/in/prawinjha/" target="_blank" rel="noreferrer">LinkedIn</a>
       </div>
       <p className="ut-contact__foot">© {YEAR} Prawin Jha</p>
-    </section>
+    </footer>
   )
 }

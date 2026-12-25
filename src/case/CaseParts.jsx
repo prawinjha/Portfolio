@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { media } from '../home/media'
-import { Contact, MobileMenu } from '../site/Chrome'
+import { Contact, MobileMenu, SkipLink } from '../site/Chrome'
 import { NAV } from '../site/nav'
 import '../home/Home.css'
 import './Case.css'
@@ -39,7 +39,7 @@ export function Reel({ src, alt, kind = 'desktop', caption }) {
       {caption && (
         <figcaption>
           {caption}
-          <a href={src} target="_blank" rel="noreferrer">Full screen</a>
+          <a href={src} target="_blank" rel="noreferrer">Full screen<span className="cs-sr">: {caption}</span></a>
         </figcaption>
       )}
     </figure>
@@ -173,7 +173,8 @@ export function CaseShell({ slug, children }) {
   }, [])
 
   return (
-    <main className={`ut cs${reduced ? ' is-reduced' : ''}`} id="top">
+    <div className={`ut cs${reduced ? ' is-reduced' : ''}`} id="top">
+      <SkipLink />
       <MobileMenu base="/" />
       <header className="ut-bar cs-bar">
         <a className="ut-bar__name" href="/">Prawin Jha</a>
@@ -181,10 +182,12 @@ export function CaseShell({ slug, children }) {
           {NAV.map(([label, hash]) => <a key={hash} href={`/${hash}`}>{label}</a>)}
         </nav>
       </header>
-      {children}
-      <NextCase current={slug} />
+      <main id="content" tabIndex={-1}>
+        {children}
+        <NextCase current={slug} />
+      </main>
       <Contact />
-    </main>
+    </div>
   )
 }
 
